@@ -1,0 +1,148 @@
+\doxysection{Riferimenti per la classe gestione\+Prestiti.\+Prestito}
+\hypertarget{classgestione_prestiti_1_1_prestito}{}\label{classgestione_prestiti_1_1_prestito}\index{gestionePrestiti.Prestito@{gestionePrestiti.Prestito}}
+Diagramma delle classi per gestione\+Prestiti.\+Prestito\begin{figure}[H]
+\begin{center}
+\leavevmode
+\includegraphics[height=2.000000cm]{classgestione_prestiti_1_1_prestito}
+\end{center}
+\end{figure}
+\doxysubsubsection*{Membri pubblici}
+\begin{DoxyCompactItemize}
+\item 
+\mbox{\hyperlink{classgestione_prestiti_1_1_prestito_ade8893799b490e716506da68a04ea743}{Prestito}} (String matricola, String ISBN, Local\+Date data\+Prevista\+Restituzione)
+\begin{DoxyCompactList}\small\item\em Costruttore del prestito. \end{DoxyCompactList}\item 
+String \mbox{\hyperlink{classgestione_prestiti_1_1_prestito_a86c0dca37a67aa3ce20a1403abdd24d8}{get\+Matricola}} ()
+\begin{DoxyCompactList}\small\item\em Getter per la matricola. \end{DoxyCompactList}\item 
+String \mbox{\hyperlink{classgestione_prestiti_1_1_prestito_a7199b5cc53df4360fc306dadbc15c48d}{get\+ISBN}} ()
+\begin{DoxyCompactList}\small\item\em Getter per il codice ISBN. \end{DoxyCompactList}\item 
+Local\+Date \mbox{\hyperlink{classgestione_prestiti_1_1_prestito_a18d24df2dcd61a210235f7a4d9379c5c}{get\+Data\+Prevista\+Restituzione}} ()
+\begin{DoxyCompactList}\small\item\em Getter per la data prevista per la restituzione del libro. \end{DoxyCompactList}\item 
+void \mbox{\hyperlink{classgestione_prestiti_1_1_prestito_ac4e3a2903bda080cf279a5b68f0a23a6}{set\+Matricola}} (String matricola)
+\begin{DoxyCompactList}\small\item\em Setter per la matricola. \end{DoxyCompactList}\item 
+void \mbox{\hyperlink{classgestione_prestiti_1_1_prestito_a2fa470d611bb5d99c7b0b7cc6e7a3925}{set\+ISBN}} (String ISBN)
+\begin{DoxyCompactList}\small\item\em Setter per il codice ISBN del libro prestato. \end{DoxyCompactList}\item 
+void \mbox{\hyperlink{classgestione_prestiti_1_1_prestito_acde1c5bd2cf88cea7efcf4f75d6bb222}{set\+Data\+Prevista\+Restituzione}} (Local\+Date data\+Prevista\+Restituzione)
+\begin{DoxyCompactList}\small\item\em Setter per la data prevista per la restituzione del libro. \end{DoxyCompactList}\item 
+int \mbox{\hyperlink{classgestione_prestiti_1_1_prestito_ac36d00fd69737336c85847014fac0d8a}{compare\+To}} (Object obj)
+\begin{DoxyCompactList}\small\item\em Metodo che serve per ordinare secondo data prevista di restituzione crescente. \end{DoxyCompactList}\end{DoxyCompactItemize}
+
+
+\doxysubsection{Descrizione dettagliata}
+Classe per contenere i dati (Matricola, ISBN e data prevista di restituzione) di ogni prestito. Ha la funzionalità di modificare i dati relativi ad un singolo prestito 
+
+\label{doc-constructors}
+\Hypertarget{classgestione_prestiti_1_1_prestito_doc-constructors}
+\doxysubsection{Documentazione dei costruttori e dei distruttori}
+\Hypertarget{classgestione_prestiti_1_1_prestito_ade8893799b490e716506da68a04ea743}\index{gestionePrestiti.Prestito@{gestionePrestiti.Prestito}!Prestito@{Prestito}}
+\index{Prestito@{Prestito}!gestionePrestiti.Prestito@{gestionePrestiti.Prestito}}
+\doxysubsubsection{\texorpdfstring{Prestito()}{Prestito()}}
+{\footnotesize\ttfamily \label{classgestione_prestiti_1_1_prestito_ade8893799b490e716506da68a04ea743} 
+gestione\+Prestiti.\+Prestito.\+Prestito (\begin{DoxyParamCaption}\item[{String}]{matricola}{, }\item[{String}]{ISBN}{, }\item[{Local\+Date}]{data\+Prevista\+Restituzione}{}\end{DoxyParamCaption})\hspace{0.3cm}{\ttfamily [inline]}}
+
+
+
+Costruttore del prestito. 
+
+
+\begin{DoxyParams}[1]{Parametri}
+\mbox{\texttt{in}}  & {\em matricola} & String che corrisponde alla matricola dello studente a cui viene registrato un prestito \\
+\hline
+\mbox{\texttt{in}}  & {\em ISBN} & String che corrisponde al codice ISBN del libro che viene prestato allo studente di cui è fornita la matricola come parametro \\
+\hline
+\mbox{\texttt{in}}  & {\em data\+Prevista\+Restituzione} & Local\+Date che corrisponde alla data in cui è prevista la restituzione del libro \\
+\hline
+\end{DoxyParams}
+
+
+\label{doc-func-members}
+\Hypertarget{classgestione_prestiti_1_1_prestito_doc-func-members}
+\doxysubsection{Documentazione delle funzioni membro}
+\Hypertarget{classgestione_prestiti_1_1_prestito_ac36d00fd69737336c85847014fac0d8a}\index{gestionePrestiti.Prestito@{gestionePrestiti.Prestito}!compareTo@{compareTo}}
+\index{compareTo@{compareTo}!gestionePrestiti.Prestito@{gestionePrestiti.Prestito}}
+\doxysubsubsection{\texorpdfstring{compareTo()}{compareTo()}}
+{\footnotesize\ttfamily \label{classgestione_prestiti_1_1_prestito_ac36d00fd69737336c85847014fac0d8a} 
+int gestione\+Prestiti.\+Prestito.\+compare\+To (\begin{DoxyParamCaption}\item[{Object}]{obj}{}\end{DoxyParamCaption})\hspace{0.3cm}{\ttfamily [inline]}}
+
+
+
+Metodo che serve per ordinare secondo data prevista di restituzione crescente. 
+
+
+\begin{DoxyParams}[1]{Parametri}
+\mbox{\texttt{in}}  & {\em obj} & Oggetto di classe Object \\
+\hline
+\end{DoxyParams}
+\Hypertarget{classgestione_prestiti_1_1_prestito_a18d24df2dcd61a210235f7a4d9379c5c}\index{gestionePrestiti.Prestito@{gestionePrestiti.Prestito}!getDataPrevistaRestituzione@{getDataPrevistaRestituzione}}
+\index{getDataPrevistaRestituzione@{getDataPrevistaRestituzione}!gestionePrestiti.Prestito@{gestionePrestiti.Prestito}}
+\doxysubsubsection{\texorpdfstring{getDataPrevistaRestituzione()}{getDataPrevistaRestituzione()}}
+{\footnotesize\ttfamily \label{classgestione_prestiti_1_1_prestito_a18d24df2dcd61a210235f7a4d9379c5c} 
+Local\+Date gestione\+Prestiti.\+Prestito.\+get\+Data\+Prevista\+Restituzione (\begin{DoxyParamCaption}{}{}\end{DoxyParamCaption})\hspace{0.3cm}{\ttfamily [inline]}}
+
+
+
+Getter per la data prevista per la restituzione del libro. 
+
+\begin{DoxyReturn}{Restituisce}
+la data prevista per la restituzione del libro in formato Local\+Date 
+\end{DoxyReturn}
+\Hypertarget{classgestione_prestiti_1_1_prestito_a7199b5cc53df4360fc306dadbc15c48d}\index{gestionePrestiti.Prestito@{gestionePrestiti.Prestito}!getISBN@{getISBN}}
+\index{getISBN@{getISBN}!gestionePrestiti.Prestito@{gestionePrestiti.Prestito}}
+\doxysubsubsection{\texorpdfstring{getISBN()}{getISBN()}}
+{\footnotesize\ttfamily \label{classgestione_prestiti_1_1_prestito_a7199b5cc53df4360fc306dadbc15c48d} 
+String gestione\+Prestiti.\+Prestito.\+get\+ISBN (\begin{DoxyParamCaption}{}{}\end{DoxyParamCaption})\hspace{0.3cm}{\ttfamily [inline]}}
+
+
+
+Getter per il codice ISBN. 
+
+\begin{DoxyReturn}{Restituisce}
+il codice isbn del libro in formato Stringa 
+\end{DoxyReturn}
+\Hypertarget{classgestione_prestiti_1_1_prestito_a86c0dca37a67aa3ce20a1403abdd24d8}\index{gestionePrestiti.Prestito@{gestionePrestiti.Prestito}!getMatricola@{getMatricola}}
+\index{getMatricola@{getMatricola}!gestionePrestiti.Prestito@{gestionePrestiti.Prestito}}
+\doxysubsubsection{\texorpdfstring{getMatricola()}{getMatricola()}}
+{\footnotesize\ttfamily \label{classgestione_prestiti_1_1_prestito_a86c0dca37a67aa3ce20a1403abdd24d8} 
+String gestione\+Prestiti.\+Prestito.\+get\+Matricola (\begin{DoxyParamCaption}{}{}\end{DoxyParamCaption})\hspace{0.3cm}{\ttfamily [inline]}}
+
+
+
+Getter per la matricola. 
+
+\begin{DoxyReturn}{Restituisce}
+la matricola dello studente in formato Stringa 
+\end{DoxyReturn}
+\Hypertarget{classgestione_prestiti_1_1_prestito_acde1c5bd2cf88cea7efcf4f75d6bb222}\index{gestionePrestiti.Prestito@{gestionePrestiti.Prestito}!setDataPrevistaRestituzione@{setDataPrevistaRestituzione}}
+\index{setDataPrevistaRestituzione@{setDataPrevistaRestituzione}!gestionePrestiti.Prestito@{gestionePrestiti.Prestito}}
+\doxysubsubsection{\texorpdfstring{setDataPrevistaRestituzione()}{setDataPrevistaRestituzione()}}
+{\footnotesize\ttfamily \label{classgestione_prestiti_1_1_prestito_acde1c5bd2cf88cea7efcf4f75d6bb222} 
+void gestione\+Prestiti.\+Prestito.\+set\+Data\+Prevista\+Restituzione (\begin{DoxyParamCaption}\item[{Local\+Date}]{data\+Prevista\+Restituzione}{}\end{DoxyParamCaption})\hspace{0.3cm}{\ttfamily [inline]}}
+
+
+
+Setter per la data prevista per la restituzione del libro. 
+
+\Hypertarget{classgestione_prestiti_1_1_prestito_a2fa470d611bb5d99c7b0b7cc6e7a3925}\index{gestionePrestiti.Prestito@{gestionePrestiti.Prestito}!setISBN@{setISBN}}
+\index{setISBN@{setISBN}!gestionePrestiti.Prestito@{gestionePrestiti.Prestito}}
+\doxysubsubsection{\texorpdfstring{setISBN()}{setISBN()}}
+{\footnotesize\ttfamily \label{classgestione_prestiti_1_1_prestito_a2fa470d611bb5d99c7b0b7cc6e7a3925} 
+void gestione\+Prestiti.\+Prestito.\+set\+ISBN (\begin{DoxyParamCaption}\item[{String}]{ISBN}{}\end{DoxyParamCaption})\hspace{0.3cm}{\ttfamily [inline]}}
+
+
+
+Setter per il codice ISBN del libro prestato. 
+
+\Hypertarget{classgestione_prestiti_1_1_prestito_ac4e3a2903bda080cf279a5b68f0a23a6}\index{gestionePrestiti.Prestito@{gestionePrestiti.Prestito}!setMatricola@{setMatricola}}
+\index{setMatricola@{setMatricola}!gestionePrestiti.Prestito@{gestionePrestiti.Prestito}}
+\doxysubsubsection{\texorpdfstring{setMatricola()}{setMatricola()}}
+{\footnotesize\ttfamily \label{classgestione_prestiti_1_1_prestito_ac4e3a2903bda080cf279a5b68f0a23a6} 
+void gestione\+Prestiti.\+Prestito.\+set\+Matricola (\begin{DoxyParamCaption}\item[{String}]{matricola}{}\end{DoxyParamCaption})\hspace{0.3cm}{\ttfamily [inline]}}
+
+
+
+Setter per la matricola. 
+
+
+
+La documentazione per questa classe è stata generata a partire dal seguente file\+:\begin{DoxyCompactItemize}
+\item 
+src/main/java/gestione\+Prestiti/\mbox{\hyperlink{_prestito_8java}{Prestito.\+java}}\end{DoxyCompactItemize}

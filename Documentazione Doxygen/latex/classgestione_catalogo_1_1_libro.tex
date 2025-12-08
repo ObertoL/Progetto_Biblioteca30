@@ -1,0 +1,306 @@
+\doxysection{Riferimenti per la classe gestione\+Catalogo.\+Libro}
+\hypertarget{classgestione_catalogo_1_1_libro}{}\label{classgestione_catalogo_1_1_libro}\index{gestioneCatalogo.Libro@{gestioneCatalogo.Libro}}
+Diagramma delle classi per gestione\+Catalogo.\+Libro\begin{figure}[H]
+\begin{center}
+\leavevmode
+\includegraphics[height=2.000000cm]{classgestione_catalogo_1_1_libro}
+\end{center}
+\end{figure}
+\doxysubsubsection*{Membri pubblici}
+\begin{DoxyCompactItemize}
+\item 
+\mbox{\hyperlink{classgestione_catalogo_1_1_libro_a7601e73a711d1b56d8607a1a8789ff4f}{Libro}} (String ISBN, String titolo, List$<$ \mbox{\hyperlink{classgestione_catalogo_1_1_autore}{Autore}} $>$ autori, Local\+Date anno\+Pubblicazione, int copie\+Disponibili, int max\+Copie)
+\begin{DoxyCompactList}\small\item\em Costruttore della classe libro. \end{DoxyCompactList}\item 
+String \mbox{\hyperlink{classgestione_catalogo_1_1_libro_a87fbc422bbc98b9f329303ad10a8750b}{get\+ISBN}} ()
+\begin{DoxyCompactList}\small\item\em Getter per il codice ISBN. \end{DoxyCompactList}\item 
+String \mbox{\hyperlink{classgestione_catalogo_1_1_libro_ad9b2b5e244537ac563b9a14081627701}{get\+Titolo}} ()
+\begin{DoxyCompactList}\small\item\em Getter per il titolo. \end{DoxyCompactList}\item 
+List$<$ \mbox{\hyperlink{classgestione_catalogo_1_1_autore}{Autore}} $>$ \mbox{\hyperlink{classgestione_catalogo_1_1_libro_a0178bd4f9b6c57fd442372b24cf27f98}{get\+Autori}} ()
+\begin{DoxyCompactList}\small\item\em Getter per l\textquotesingle{}autore o gli autori del libro. \end{DoxyCompactList}\item 
+Local\+Date \mbox{\hyperlink{classgestione_catalogo_1_1_libro_acc19a6bd5b95686c48a3d5463e1835f7}{get\+Anno\+Pubblicazione}} ()
+\begin{DoxyCompactList}\small\item\em Getter per l\textquotesingle{}anno di pubblicazione del libro. \end{DoxyCompactList}\item 
+int \mbox{\hyperlink{classgestione_catalogo_1_1_libro_a670ee6e357be40f2ffa6f03e355659dd}{get\+Numero\+Copie\+Disponibili}} ()
+\begin{DoxyCompactList}\small\item\em Getter per il numero di copie del libro disponibili. \end{DoxyCompactList}\item 
+int \mbox{\hyperlink{classgestione_catalogo_1_1_libro_a0b99b932da80fdbb902c576c3f750118}{get\+Max\+Copie}} ()
+\begin{DoxyCompactList}\small\item\em Getter per il numero di copie del libro conservate in biblioteca. \end{DoxyCompactList}\item 
+void \mbox{\hyperlink{classgestione_catalogo_1_1_libro_a99b9649bf37172904a00de5aa89c986a}{set\+ISBN}} (String ISBN)
+\begin{DoxyCompactList}\small\item\em Setter per il codice ISBN. \end{DoxyCompactList}\item 
+void \mbox{\hyperlink{classgestione_catalogo_1_1_libro_a3af2e53eb5117e0b0744a28f070a404c}{set\+Titolo}} (String titolo)
+\begin{DoxyCompactList}\small\item\em Setter per il titolo. \end{DoxyCompactList}\item 
+void \mbox{\hyperlink{classgestione_catalogo_1_1_libro_a7d77e33f1fb7e507512a7b2979db9697}{set\+Autori}} (List$<$ \mbox{\hyperlink{classgestione_catalogo_1_1_autore}{Autore}} $>$ autori)
+\begin{DoxyCompactList}\small\item\em Setter per la lista di autori del libro. \end{DoxyCompactList}\item 
+void \mbox{\hyperlink{classgestione_catalogo_1_1_libro_a7e57be105eead080e4c1ba15e6122484}{set\+Anno\+Pubblicazione}} (Local\+Date anno\+Pubblicazione)
+\begin{DoxyCompactList}\small\item\em Setter per l\textquotesingle{}anno di pubblicazione del libro. \end{DoxyCompactList}\item 
+void \mbox{\hyperlink{classgestione_catalogo_1_1_libro_a249ae2240272130580b75498cf720954}{set\+Copie\+Disponibili}} (int copie\+Disponibili)
+\begin{DoxyCompactList}\small\item\em Setter per il numero di copie disponibili del libro, ovvero il numero di copie non prestate. \end{DoxyCompactList}\item 
+void \mbox{\hyperlink{classgestione_catalogo_1_1_libro_a23b0aa4c208b7ec19818a4e9b5be5a28}{set\+Max\+Copie}} (int max\+Copie)
+\begin{DoxyCompactList}\small\item\em Setter per il numero di copie del libro conservate in biblioteca. \end{DoxyCompactList}\item 
+boolean \mbox{\hyperlink{classgestione_catalogo_1_1_libro_ad191f6872241cd9c5fcb181c9b6b6b4f}{equals}} (Object obj)
+\begin{DoxyCompactList}\small\item\em Funzione che determina quando due libro sono uguali. \end{DoxyCompactList}\item 
+void \mbox{\hyperlink{classgestione_catalogo_1_1_libro_a24321b8ec7845337f40e5f1e6dc7ea76}{aumenta\+Copie}} ()
+\begin{DoxyCompactList}\small\item\em Aumenta il numero di copie disponibili. \end{DoxyCompactList}\item 
+void \mbox{\hyperlink{classgestione_catalogo_1_1_libro_a3be60c9c8e4c016c8fcfb8366848d393}{diminuisci\+Copie}} ()
+\begin{DoxyCompactList}\small\item\em Diminuisce il numero di copie disponibili. \end{DoxyCompactList}\item 
+void \mbox{\hyperlink{classgestione_catalogo_1_1_libro_a430eaed1e5b8d66230aeebde7e8e3ea7}{aggiungi\+Autore}} (\mbox{\hyperlink{classgestione_catalogo_1_1_autore}{Autore}} aut)
+\begin{DoxyCompactList}\small\item\em Aggiunge un autore ad un libro. \end{DoxyCompactList}\item 
+int \mbox{\hyperlink{classgestione_catalogo_1_1_libro_a985996e3d96f0b36a9da76c708ee145d}{compare\+To}} (\mbox{\hyperlink{classgestione_catalogo_1_1_libro}{Libro}} altro)
+\begin{DoxyCompactList}\small\item\em Funzione utilizzata per confrontare due libri e contorllare l\textquotesingle{}uguaglianza. \end{DoxyCompactList}\item 
+String \mbox{\hyperlink{classgestione_catalogo_1_1_libro_af2281133ec8886a97618b165e70e104b}{to\+String}} ()
+\begin{DoxyCompactList}\small\item\em Funzione per stampare come String le informazioni del libro. \end{DoxyCompactList}\end{DoxyCompactItemize}
+
+
+\doxysubsection{Descrizione dettagliata}
+Classe contenente le informazioni sui singoli libri 
+
+\label{doc-constructors}
+\Hypertarget{classgestione_catalogo_1_1_libro_doc-constructors}
+\doxysubsection{Documentazione dei costruttori e dei distruttori}
+\Hypertarget{classgestione_catalogo_1_1_libro_a7601e73a711d1b56d8607a1a8789ff4f}\index{gestioneCatalogo.Libro@{gestioneCatalogo.Libro}!Libro@{Libro}}
+\index{Libro@{Libro}!gestioneCatalogo.Libro@{gestioneCatalogo.Libro}}
+\doxysubsubsection{\texorpdfstring{Libro()}{Libro()}}
+{\footnotesize\ttfamily \label{classgestione_catalogo_1_1_libro_a7601e73a711d1b56d8607a1a8789ff4f} 
+gestione\+Catalogo.\+Libro.\+Libro (\begin{DoxyParamCaption}\item[{String}]{ISBN}{, }\item[{String}]{titolo}{, }\item[{List$<$ \mbox{\hyperlink{classgestione_catalogo_1_1_autore}{Autore}} $>$}]{autori}{, }\item[{Local\+Date}]{anno\+Pubblicazione}{, }\item[{int}]{copie\+Disponibili}{, }\item[{int}]{max\+Copie}{}\end{DoxyParamCaption})\hspace{0.3cm}{\ttfamily [inline]}}
+
+
+
+Costruttore della classe libro. 
+
+
+
+\label{doc-func-members}
+\Hypertarget{classgestione_catalogo_1_1_libro_doc-func-members}
+\doxysubsection{Documentazione delle funzioni membro}
+\Hypertarget{classgestione_catalogo_1_1_libro_a430eaed1e5b8d66230aeebde7e8e3ea7}\index{gestioneCatalogo.Libro@{gestioneCatalogo.Libro}!aggiungiAutore@{aggiungiAutore}}
+\index{aggiungiAutore@{aggiungiAutore}!gestioneCatalogo.Libro@{gestioneCatalogo.Libro}}
+\doxysubsubsection{\texorpdfstring{aggiungiAutore()}{aggiungiAutore()}}
+{\footnotesize\ttfamily \label{classgestione_catalogo_1_1_libro_a430eaed1e5b8d66230aeebde7e8e3ea7} 
+void gestione\+Catalogo.\+Libro.\+aggiungi\+Autore (\begin{DoxyParamCaption}\item[{\mbox{\hyperlink{classgestione_catalogo_1_1_autore}{Autore}}}]{aut}{}\end{DoxyParamCaption})\hspace{0.3cm}{\ttfamily [inline]}}
+
+
+
+Aggiunge un autore ad un libro. 
+
+\begin{DoxyPostcond}{Postcondizione}
+L\textquotesingle{}autore viene aggiunto alla lista di autori del libro
+\end{DoxyPostcond}
+
+\begin{DoxyParams}[1]{Parametri}
+\mbox{\texttt{in}}  & {\em aut} & Che contiene le informazioni relative all\textquotesingle{}autore che vogliamo collegare al libro \\
+\hline
+\end{DoxyParams}
+\Hypertarget{classgestione_catalogo_1_1_libro_a24321b8ec7845337f40e5f1e6dc7ea76}\index{gestioneCatalogo.Libro@{gestioneCatalogo.Libro}!aumentaCopie@{aumentaCopie}}
+\index{aumentaCopie@{aumentaCopie}!gestioneCatalogo.Libro@{gestioneCatalogo.Libro}}
+\doxysubsubsection{\texorpdfstring{aumentaCopie()}{aumentaCopie()}}
+{\footnotesize\ttfamily \label{classgestione_catalogo_1_1_libro_a24321b8ec7845337f40e5f1e6dc7ea76} 
+void gestione\+Catalogo.\+Libro.\+aumenta\+Copie (\begin{DoxyParamCaption}{}{}\end{DoxyParamCaption})\hspace{0.3cm}{\ttfamily [inline]}}
+
+
+
+Aumenta il numero di copie disponibili. 
+
+\begin{DoxyPrecond}{Precondizione}
+Il numero di copie disponibili non deve essere uguale al numero di copie conservate dalla biblioteca 
+\end{DoxyPrecond}
+\begin{DoxyPostcond}{Postcondizione}
+Il numero di copie disponibili viene aggiornato 
+\end{DoxyPostcond}
+\Hypertarget{classgestione_catalogo_1_1_libro_a985996e3d96f0b36a9da76c708ee145d}\index{gestioneCatalogo.Libro@{gestioneCatalogo.Libro}!compareTo@{compareTo}}
+\index{compareTo@{compareTo}!gestioneCatalogo.Libro@{gestioneCatalogo.Libro}}
+\doxysubsubsection{\texorpdfstring{compareTo()}{compareTo()}}
+{\footnotesize\ttfamily \label{classgestione_catalogo_1_1_libro_a985996e3d96f0b36a9da76c708ee145d} 
+int gestione\+Catalogo.\+Libro.\+compare\+To (\begin{DoxyParamCaption}\item[{\mbox{\hyperlink{classgestione_catalogo_1_1_libro}{Libro}}}]{altro}{}\end{DoxyParamCaption})\hspace{0.3cm}{\ttfamily [inline]}}
+
+
+
+Funzione utilizzata per confrontare due libri e contorllare l\textquotesingle{}uguaglianza. 
+
+\Hypertarget{classgestione_catalogo_1_1_libro_a3be60c9c8e4c016c8fcfb8366848d393}\index{gestioneCatalogo.Libro@{gestioneCatalogo.Libro}!diminuisciCopie@{diminuisciCopie}}
+\index{diminuisciCopie@{diminuisciCopie}!gestioneCatalogo.Libro@{gestioneCatalogo.Libro}}
+\doxysubsubsection{\texorpdfstring{diminuisciCopie()}{diminuisciCopie()}}
+{\footnotesize\ttfamily \label{classgestione_catalogo_1_1_libro_a3be60c9c8e4c016c8fcfb8366848d393} 
+void gestione\+Catalogo.\+Libro.\+diminuisci\+Copie (\begin{DoxyParamCaption}{}{}\end{DoxyParamCaption})\hspace{0.3cm}{\ttfamily [inline]}}
+
+
+
+Diminuisce il numero di copie disponibili. 
+
+\begin{DoxyPrecond}{Precondizione}
+Il numero di copie disponibili deve essere maggiore di 0 
+\end{DoxyPrecond}
+\begin{DoxyPostcond}{Postcondizione}
+Il numero di copie disponibili viene aggiornato 
+\end{DoxyPostcond}
+\Hypertarget{classgestione_catalogo_1_1_libro_ad191f6872241cd9c5fcb181c9b6b6b4f}\index{gestioneCatalogo.Libro@{gestioneCatalogo.Libro}!equals@{equals}}
+\index{equals@{equals}!gestioneCatalogo.Libro@{gestioneCatalogo.Libro}}
+\doxysubsubsection{\texorpdfstring{equals()}{equals()}}
+{\footnotesize\ttfamily \label{classgestione_catalogo_1_1_libro_ad191f6872241cd9c5fcb181c9b6b6b4f} 
+boolean gestione\+Catalogo.\+Libro.\+equals (\begin{DoxyParamCaption}\item[{Object}]{obj}{}\end{DoxyParamCaption})\hspace{0.3cm}{\ttfamily [inline]}}
+
+
+
+Funzione che determina quando due libro sono uguali. 
+
+
+\begin{DoxyParams}[1]{Parametri}
+\mbox{\texttt{in}}  & {\em obj} & Il libro che si intende confrontare con un altro libro\\
+\hline
+\end{DoxyParams}
+\begin{DoxyReturn}{Restituisce}
+boolean booleano che rappresenta l\textquotesingle{}uguaglianza o meno tra i due libri (true = i libri sono uguali, false = i libri sono diversi) 
+\end{DoxyReturn}
+\Hypertarget{classgestione_catalogo_1_1_libro_acc19a6bd5b95686c48a3d5463e1835f7}\index{gestioneCatalogo.Libro@{gestioneCatalogo.Libro}!getAnnoPubblicazione@{getAnnoPubblicazione}}
+\index{getAnnoPubblicazione@{getAnnoPubblicazione}!gestioneCatalogo.Libro@{gestioneCatalogo.Libro}}
+\doxysubsubsection{\texorpdfstring{getAnnoPubblicazione()}{getAnnoPubblicazione()}}
+{\footnotesize\ttfamily \label{classgestione_catalogo_1_1_libro_acc19a6bd5b95686c48a3d5463e1835f7} 
+Local\+Date gestione\+Catalogo.\+Libro.\+get\+Anno\+Pubblicazione (\begin{DoxyParamCaption}{}{}\end{DoxyParamCaption})\hspace{0.3cm}{\ttfamily [inline]}}
+
+
+
+Getter per l\textquotesingle{}anno di pubblicazione del libro. 
+
+\begin{DoxyReturn}{Restituisce}
+Local\+Date contenente l\textquotesingle{}anno id pubblicazione del libro 
+\end{DoxyReturn}
+\Hypertarget{classgestione_catalogo_1_1_libro_a0178bd4f9b6c57fd442372b24cf27f98}\index{gestioneCatalogo.Libro@{gestioneCatalogo.Libro}!getAutori@{getAutori}}
+\index{getAutori@{getAutori}!gestioneCatalogo.Libro@{gestioneCatalogo.Libro}}
+\doxysubsubsection{\texorpdfstring{getAutori()}{getAutori()}}
+{\footnotesize\ttfamily \label{classgestione_catalogo_1_1_libro_a0178bd4f9b6c57fd442372b24cf27f98} 
+List$<$ \mbox{\hyperlink{classgestione_catalogo_1_1_autore}{Autore}} $>$ gestione\+Catalogo.\+Libro.\+get\+Autori (\begin{DoxyParamCaption}{}{}\end{DoxyParamCaption})\hspace{0.3cm}{\ttfamily [inline]}}
+
+
+
+Getter per l\textquotesingle{}autore o gli autori del libro. 
+
+\begin{DoxyReturn}{Restituisce}
+Lista contenente gli autori, oggetti di classe \doxylink{classgestione_catalogo_1_1_autore}{Autore}, del libro 
+\end{DoxyReturn}
+\Hypertarget{classgestione_catalogo_1_1_libro_a87fbc422bbc98b9f329303ad10a8750b}\index{gestioneCatalogo.Libro@{gestioneCatalogo.Libro}!getISBN@{getISBN}}
+\index{getISBN@{getISBN}!gestioneCatalogo.Libro@{gestioneCatalogo.Libro}}
+\doxysubsubsection{\texorpdfstring{getISBN()}{getISBN()}}
+{\footnotesize\ttfamily \label{classgestione_catalogo_1_1_libro_a87fbc422bbc98b9f329303ad10a8750b} 
+String gestione\+Catalogo.\+Libro.\+get\+ISBN (\begin{DoxyParamCaption}{}{}\end{DoxyParamCaption})\hspace{0.3cm}{\ttfamily [inline]}}
+
+
+
+Getter per il codice ISBN. 
+
+\begin{DoxyReturn}{Restituisce}
+Stringa contenente il codice ISBN del libro 
+\end{DoxyReturn}
+\Hypertarget{classgestione_catalogo_1_1_libro_a0b99b932da80fdbb902c576c3f750118}\index{gestioneCatalogo.Libro@{gestioneCatalogo.Libro}!getMaxCopie@{getMaxCopie}}
+\index{getMaxCopie@{getMaxCopie}!gestioneCatalogo.Libro@{gestioneCatalogo.Libro}}
+\doxysubsubsection{\texorpdfstring{getMaxCopie()}{getMaxCopie()}}
+{\footnotesize\ttfamily \label{classgestione_catalogo_1_1_libro_a0b99b932da80fdbb902c576c3f750118} 
+int gestione\+Catalogo.\+Libro.\+get\+Max\+Copie (\begin{DoxyParamCaption}{}{}\end{DoxyParamCaption})\hspace{0.3cm}{\ttfamily [inline]}}
+
+
+
+Getter per il numero di copie del libro conservate in biblioteca. 
+
+\begin{DoxyReturn}{Restituisce}
+int che rappresenta il numero di copie del libro che sono a carico della biblioteca 
+\end{DoxyReturn}
+\Hypertarget{classgestione_catalogo_1_1_libro_a670ee6e357be40f2ffa6f03e355659dd}\index{gestioneCatalogo.Libro@{gestioneCatalogo.Libro}!getNumeroCopieDisponibili@{getNumeroCopieDisponibili}}
+\index{getNumeroCopieDisponibili@{getNumeroCopieDisponibili}!gestioneCatalogo.Libro@{gestioneCatalogo.Libro}}
+\doxysubsubsection{\texorpdfstring{getNumeroCopieDisponibili()}{getNumeroCopieDisponibili()}}
+{\footnotesize\ttfamily \label{classgestione_catalogo_1_1_libro_a670ee6e357be40f2ffa6f03e355659dd} 
+int gestione\+Catalogo.\+Libro.\+get\+Numero\+Copie\+Disponibili (\begin{DoxyParamCaption}{}{}\end{DoxyParamCaption})\hspace{0.3cm}{\ttfamily [inline]}}
+
+
+
+Getter per il numero di copie del libro disponibili. 
+
+\begin{DoxyReturn}{Restituisce}
+int che rappresenta il numero di copie del libro disponibili, ovver il numero di copie non prestate e conservate in biblioteca 
+\end{DoxyReturn}
+\Hypertarget{classgestione_catalogo_1_1_libro_ad9b2b5e244537ac563b9a14081627701}\index{gestioneCatalogo.Libro@{gestioneCatalogo.Libro}!getTitolo@{getTitolo}}
+\index{getTitolo@{getTitolo}!gestioneCatalogo.Libro@{gestioneCatalogo.Libro}}
+\doxysubsubsection{\texorpdfstring{getTitolo()}{getTitolo()}}
+{\footnotesize\ttfamily \label{classgestione_catalogo_1_1_libro_ad9b2b5e244537ac563b9a14081627701} 
+String gestione\+Catalogo.\+Libro.\+get\+Titolo (\begin{DoxyParamCaption}{}{}\end{DoxyParamCaption})\hspace{0.3cm}{\ttfamily [inline]}}
+
+
+
+Getter per il titolo. 
+
+\begin{DoxyReturn}{Restituisce}
+Stringa contenente il titolo del libro 
+\end{DoxyReturn}
+\Hypertarget{classgestione_catalogo_1_1_libro_a7e57be105eead080e4c1ba15e6122484}\index{gestioneCatalogo.Libro@{gestioneCatalogo.Libro}!setAnnoPubblicazione@{setAnnoPubblicazione}}
+\index{setAnnoPubblicazione@{setAnnoPubblicazione}!gestioneCatalogo.Libro@{gestioneCatalogo.Libro}}
+\doxysubsubsection{\texorpdfstring{setAnnoPubblicazione()}{setAnnoPubblicazione()}}
+{\footnotesize\ttfamily \label{classgestione_catalogo_1_1_libro_a7e57be105eead080e4c1ba15e6122484} 
+void gestione\+Catalogo.\+Libro.\+set\+Anno\+Pubblicazione (\begin{DoxyParamCaption}\item[{Local\+Date}]{anno\+Pubblicazione}{}\end{DoxyParamCaption})\hspace{0.3cm}{\ttfamily [inline]}}
+
+
+
+Setter per l\textquotesingle{}anno di pubblicazione del libro. 
+
+\Hypertarget{classgestione_catalogo_1_1_libro_a7d77e33f1fb7e507512a7b2979db9697}\index{gestioneCatalogo.Libro@{gestioneCatalogo.Libro}!setAutori@{setAutori}}
+\index{setAutori@{setAutori}!gestioneCatalogo.Libro@{gestioneCatalogo.Libro}}
+\doxysubsubsection{\texorpdfstring{setAutori()}{setAutori()}}
+{\footnotesize\ttfamily \label{classgestione_catalogo_1_1_libro_a7d77e33f1fb7e507512a7b2979db9697} 
+void gestione\+Catalogo.\+Libro.\+set\+Autori (\begin{DoxyParamCaption}\item[{List$<$ \mbox{\hyperlink{classgestione_catalogo_1_1_autore}{Autore}} $>$}]{autori}{}\end{DoxyParamCaption})\hspace{0.3cm}{\ttfamily [inline]}}
+
+
+
+Setter per la lista di autori del libro. 
+
+\Hypertarget{classgestione_catalogo_1_1_libro_a249ae2240272130580b75498cf720954}\index{gestioneCatalogo.Libro@{gestioneCatalogo.Libro}!setCopieDisponibili@{setCopieDisponibili}}
+\index{setCopieDisponibili@{setCopieDisponibili}!gestioneCatalogo.Libro@{gestioneCatalogo.Libro}}
+\doxysubsubsection{\texorpdfstring{setCopieDisponibili()}{setCopieDisponibili()}}
+{\footnotesize\ttfamily \label{classgestione_catalogo_1_1_libro_a249ae2240272130580b75498cf720954} 
+void gestione\+Catalogo.\+Libro.\+set\+Copie\+Disponibili (\begin{DoxyParamCaption}\item[{int}]{copie\+Disponibili}{}\end{DoxyParamCaption})\hspace{0.3cm}{\ttfamily [inline]}}
+
+
+
+Setter per il numero di copie disponibili del libro, ovvero il numero di copie non prestate. 
+
+\Hypertarget{classgestione_catalogo_1_1_libro_a99b9649bf37172904a00de5aa89c986a}\index{gestioneCatalogo.Libro@{gestioneCatalogo.Libro}!setISBN@{setISBN}}
+\index{setISBN@{setISBN}!gestioneCatalogo.Libro@{gestioneCatalogo.Libro}}
+\doxysubsubsection{\texorpdfstring{setISBN()}{setISBN()}}
+{\footnotesize\ttfamily \label{classgestione_catalogo_1_1_libro_a99b9649bf37172904a00de5aa89c986a} 
+void gestione\+Catalogo.\+Libro.\+set\+ISBN (\begin{DoxyParamCaption}\item[{String}]{ISBN}{}\end{DoxyParamCaption})\hspace{0.3cm}{\ttfamily [inline]}}
+
+
+
+Setter per il codice ISBN. 
+
+\Hypertarget{classgestione_catalogo_1_1_libro_a23b0aa4c208b7ec19818a4e9b5be5a28}\index{gestioneCatalogo.Libro@{gestioneCatalogo.Libro}!setMaxCopie@{setMaxCopie}}
+\index{setMaxCopie@{setMaxCopie}!gestioneCatalogo.Libro@{gestioneCatalogo.Libro}}
+\doxysubsubsection{\texorpdfstring{setMaxCopie()}{setMaxCopie()}}
+{\footnotesize\ttfamily \label{classgestione_catalogo_1_1_libro_a23b0aa4c208b7ec19818a4e9b5be5a28} 
+void gestione\+Catalogo.\+Libro.\+set\+Max\+Copie (\begin{DoxyParamCaption}\item[{int}]{max\+Copie}{}\end{DoxyParamCaption})\hspace{0.3cm}{\ttfamily [inline]}}
+
+
+
+Setter per il numero di copie del libro conservate in biblioteca. 
+
+\Hypertarget{classgestione_catalogo_1_1_libro_a3af2e53eb5117e0b0744a28f070a404c}\index{gestioneCatalogo.Libro@{gestioneCatalogo.Libro}!setTitolo@{setTitolo}}
+\index{setTitolo@{setTitolo}!gestioneCatalogo.Libro@{gestioneCatalogo.Libro}}
+\doxysubsubsection{\texorpdfstring{setTitolo()}{setTitolo()}}
+{\footnotesize\ttfamily \label{classgestione_catalogo_1_1_libro_a3af2e53eb5117e0b0744a28f070a404c} 
+void gestione\+Catalogo.\+Libro.\+set\+Titolo (\begin{DoxyParamCaption}\item[{String}]{titolo}{}\end{DoxyParamCaption})\hspace{0.3cm}{\ttfamily [inline]}}
+
+
+
+Setter per il titolo. 
+
+\Hypertarget{classgestione_catalogo_1_1_libro_af2281133ec8886a97618b165e70e104b}\index{gestioneCatalogo.Libro@{gestioneCatalogo.Libro}!toString@{toString}}
+\index{toString@{toString}!gestioneCatalogo.Libro@{gestioneCatalogo.Libro}}
+\doxysubsubsection{\texorpdfstring{toString()}{toString()}}
+{\footnotesize\ttfamily \label{classgestione_catalogo_1_1_libro_af2281133ec8886a97618b165e70e104b} 
+String gestione\+Catalogo.\+Libro.\+to\+String (\begin{DoxyParamCaption}{}{}\end{DoxyParamCaption})\hspace{0.3cm}{\ttfamily [inline]}}
+
+
+
+Funzione per stampare come String le informazioni del libro. 
+
+\begin{DoxyReturn}{Restituisce}
+Stringa contenente tutte le informazioni del libro 
+\end{DoxyReturn}
+
+
+La documentazione per questa classe è stata generata a partire dal seguente file\+:\begin{DoxyCompactItemize}
+\item 
+src/main/java/gestione\+Catalogo/\mbox{\hyperlink{_libro_8java}{Libro.\+java}}\end{DoxyCompactItemize}

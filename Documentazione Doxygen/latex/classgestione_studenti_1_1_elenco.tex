@@ -1,0 +1,162 @@
+\doxysection{Riferimenti per la classe gestione\+Studenti.\+Elenco}
+\hypertarget{classgestione_studenti_1_1_elenco}{}\label{classgestione_studenti_1_1_elenco}\index{gestioneStudenti.Elenco@{gestioneStudenti.Elenco}}
+\doxysubsubsection*{Membri pubblici}
+\begin{DoxyCompactItemize}
+\item 
+\mbox{\hyperlink{classgestione_studenti_1_1_elenco_a95bb925adf07b3717967ae00c53a4cd4}{Elenco}} ()
+\begin{DoxyCompactList}\small\item\em Costruttore dell\textquotesingle{}elenco che conterrà tutti i dati dei singoli studenti. \end{DoxyCompactList}\item 
+void \mbox{\hyperlink{classgestione_studenti_1_1_elenco_a1a57bb104bca5eace78602f149307559}{registra\+Studente}} (\mbox{\hyperlink{classgestione_studenti_1_1_studente}{Studente}} studente)
+\begin{DoxyCompactList}\small\item\em Registra uno studente nel sistema. \end{DoxyCompactList}\item 
+void \mbox{\hyperlink{classgestione_studenti_1_1_elenco_ab2e35aeb6b76e3da2a514dfb6336a321}{elimina\+Studente}} (\mbox{\hyperlink{classgestione_studenti_1_1_studente}{Studente}} studente)
+\begin{DoxyCompactList}\small\item\em Elimina i dati di uno studente dal sistema. \end{DoxyCompactList}\item 
+void \mbox{\hyperlink{classgestione_studenti_1_1_elenco_a3b09e32bc55889bdda37fcaffa79f65a}{modifica\+Studente}} (\mbox{\hyperlink{classgestione_studenti_1_1_studente}{Studente}} studente\+Nuovo, \mbox{\hyperlink{classgestione_studenti_1_1_studente}{Studente}} studente\+Vecchio)
+\begin{DoxyCompactList}\small\item\em Modifica i dati di uno studente registrato nel sistema. \end{DoxyCompactList}\item 
+String \mbox{\hyperlink{classgestione_studenti_1_1_elenco_adb8c3422eb8b45f28962dbafe233c709}{to\+String}} ()
+\begin{DoxyCompactList}\small\item\em Funzione che traduce le informazioni degli studenti in String. \end{DoxyCompactList}\item 
+void \mbox{\hyperlink{classgestione_studenti_1_1_elenco_af36b4d155c5c17e930e84e0e4a4dd769}{stampa\+Su\+File}} (String nome\+File)
+\begin{DoxyCompactList}\small\item\em Stampa su file l\textquotesingle{}elenco degli studenti. \end{DoxyCompactList}\item 
+void \mbox{\hyperlink{classgestione_studenti_1_1_elenco_a9a54af5cf5d2b22dc87fa82b6a52935e}{leggi\+Da\+File}} (String nome\+File)
+\begin{DoxyCompactList}\small\item\em Legge il file su cui sono salvati gli studenti registrati. \end{DoxyCompactList}\end{DoxyCompactItemize}
+
+
+\doxysubsection{Descrizione dettagliata}
+Classe che gestisce la lista di studenti registrati nel sistema. Utilizza la classelink \doxylink{classgestione_studenti_1_1_studente}{Studente}\} che si occupa di organizzare i dati degli studenti registrati in classi \doxylink{classgestione_studenti_1_1_studente}{Studente} 
+
+\label{doc-constructors}
+\Hypertarget{classgestione_studenti_1_1_elenco_doc-constructors}
+\doxysubsection{Documentazione dei costruttori e dei distruttori}
+\Hypertarget{classgestione_studenti_1_1_elenco_a95bb925adf07b3717967ae00c53a4cd4}\index{gestioneStudenti.Elenco@{gestioneStudenti.Elenco}!Elenco@{Elenco}}
+\index{Elenco@{Elenco}!gestioneStudenti.Elenco@{gestioneStudenti.Elenco}}
+\doxysubsubsection{\texorpdfstring{Elenco()}{Elenco()}}
+{\footnotesize\ttfamily \label{classgestione_studenti_1_1_elenco_a95bb925adf07b3717967ae00c53a4cd4} 
+gestione\+Studenti.\+Elenco.\+Elenco (\begin{DoxyParamCaption}{}{}\end{DoxyParamCaption})\hspace{0.3cm}{\ttfamily [inline]}}
+
+
+
+Costruttore dell\textquotesingle{}elenco che conterrà tutti i dati dei singoli studenti. 
+
+
+
+\label{doc-func-members}
+\Hypertarget{classgestione_studenti_1_1_elenco_doc-func-members}
+\doxysubsection{Documentazione delle funzioni membro}
+\Hypertarget{classgestione_studenti_1_1_elenco_ab2e35aeb6b76e3da2a514dfb6336a321}\index{gestioneStudenti.Elenco@{gestioneStudenti.Elenco}!eliminaStudente@{eliminaStudente}}
+\index{eliminaStudente@{eliminaStudente}!gestioneStudenti.Elenco@{gestioneStudenti.Elenco}}
+\doxysubsubsection{\texorpdfstring{eliminaStudente()}{eliminaStudente()}}
+{\footnotesize\ttfamily \label{classgestione_studenti_1_1_elenco_ab2e35aeb6b76e3da2a514dfb6336a321} 
+void gestione\+Studenti.\+Elenco.\+elimina\+Studente (\begin{DoxyParamCaption}\item[{\mbox{\hyperlink{classgestione_studenti_1_1_studente}{Studente}}}]{studente}{}\end{DoxyParamCaption})\hspace{0.3cm}{\ttfamily [inline]}}
+
+
+
+Elimina i dati di uno studente dal sistema. 
+
+Lo studente passato come parametro in input viene rimosso dall\textquotesingle{}Array\+List che contiene tutti gli studenti registrati
+
+\begin{DoxyPrecond}{Precondizione}
+Lo studente non deve avere prestiti attivi 
+
+Lo studente deve essere registrato nel sistema
+\end{DoxyPrecond}
+\begin{DoxyPostcond}{Postcondizione}
+I dati dello studente vengono rimossi dal sistema
+\end{DoxyPostcond}
+
+\begin{DoxyParams}[1]{Parametri}
+\mbox{\texttt{in}}  & {\em studente} & Oggetto della classe \doxylink{classgestione_studenti_1_1_studente}{Studente} che bisogna rimuovere \\
+\hline
+\end{DoxyParams}
+\Hypertarget{classgestione_studenti_1_1_elenco_a9a54af5cf5d2b22dc87fa82b6a52935e}\index{gestioneStudenti.Elenco@{gestioneStudenti.Elenco}!leggiDaFile@{leggiDaFile}}
+\index{leggiDaFile@{leggiDaFile}!gestioneStudenti.Elenco@{gestioneStudenti.Elenco}}
+\doxysubsubsection{\texorpdfstring{leggiDaFile()}{leggiDaFile()}}
+{\footnotesize\ttfamily \label{classgestione_studenti_1_1_elenco_a9a54af5cf5d2b22dc87fa82b6a52935e} 
+void gestione\+Studenti.\+Elenco.\+leggi\+Da\+File (\begin{DoxyParamCaption}\item[{String}]{nome\+File}{}\end{DoxyParamCaption})\hspace{0.3cm}{\ttfamily [inline]}}
+
+
+
+Legge il file su cui sono salvati gli studenti registrati. 
+
+Accede al file dove sono conservati i dati delgi studenti registrati e li organizza in modo da poterli salvare nell\textquotesingle{}Array\+List elenco
+
+
+\begin{DoxyParams}[1]{Parametri}
+\mbox{\texttt{in}}  & {\em nome\+File} & Stringa che contiene il nome del file dove sono salvati i dati degli studenti registrati \\
+\hline
+\end{DoxyParams}
+\Hypertarget{classgestione_studenti_1_1_elenco_a3b09e32bc55889bdda37fcaffa79f65a}\index{gestioneStudenti.Elenco@{gestioneStudenti.Elenco}!modificaStudente@{modificaStudente}}
+\index{modificaStudente@{modificaStudente}!gestioneStudenti.Elenco@{gestioneStudenti.Elenco}}
+\doxysubsubsection{\texorpdfstring{modificaStudente()}{modificaStudente()}}
+{\footnotesize\ttfamily \label{classgestione_studenti_1_1_elenco_a3b09e32bc55889bdda37fcaffa79f65a} 
+void gestione\+Studenti.\+Elenco.\+modifica\+Studente (\begin{DoxyParamCaption}\item[{\mbox{\hyperlink{classgestione_studenti_1_1_studente}{Studente}}}]{studente\+Nuovo}{, }\item[{\mbox{\hyperlink{classgestione_studenti_1_1_studente}{Studente}}}]{studente\+Vecchio}{}\end{DoxyParamCaption})\hspace{0.3cm}{\ttfamily [inline]}}
+
+
+
+Modifica i dati di uno studente registrato nel sistema. 
+
+Accede all\textquotesingle{}Array\+List contenente tutti gli studenti e modifica i dati di uno studente.
+
+\begin{DoxyPrecond}{Precondizione}
+Lo studente, di cui si vogliono modificare le informazioni, deve essere registrato nel sistema
+\end{DoxyPrecond}
+\begin{DoxyPostcond}{Postcondizione}
+I dati dello studente vengono aggiornati
+\end{DoxyPostcond}
+
+\begin{DoxyParams}[1]{Parametri}
+\mbox{\texttt{in}}  & {\em studente\+Nuovo} & Oggetto della classe studente che contiene le informazioni che sovrascriveranno le vecchie informazioni \\
+\hline
+\mbox{\texttt{in}}  & {\em studente\+Vecchio} & Oggetto della classe studente che contiene le vecchie informazioni che verranno sovrascritte \\
+\hline
+\end{DoxyParams}
+\Hypertarget{classgestione_studenti_1_1_elenco_a1a57bb104bca5eace78602f149307559}\index{gestioneStudenti.Elenco@{gestioneStudenti.Elenco}!registraStudente@{registraStudente}}
+\index{registraStudente@{registraStudente}!gestioneStudenti.Elenco@{gestioneStudenti.Elenco}}
+\doxysubsubsection{\texorpdfstring{registraStudente()}{registraStudente()}}
+{\footnotesize\ttfamily \label{classgestione_studenti_1_1_elenco_a1a57bb104bca5eace78602f149307559} 
+void gestione\+Studenti.\+Elenco.\+registra\+Studente (\begin{DoxyParamCaption}\item[{\mbox{\hyperlink{classgestione_studenti_1_1_studente}{Studente}}}]{studente}{}\end{DoxyParamCaption})\hspace{0.3cm}{\ttfamily [inline]}}
+
+
+
+Registra uno studente nel sistema. 
+
+Lo studente passato come parametro in input viene aggiunto all\textquotesingle{}Array\+List che contiene tutti gli studenti registrati
+
+\begin{DoxyPrecond}{Precondizione}
+La matricola dello studente da registrare non è presente nel sistema, cioè la matricola deve identificare univocamente un solo utente
+\end{DoxyPrecond}
+\begin{DoxyPostcond}{Postcondizione}
+Lo studente viene registrato nel sistema
+\end{DoxyPostcond}
+
+\begin{DoxyParams}[1]{Parametri}
+\mbox{\texttt{in}}  & {\em studente} & Oggetto della classe \doxylink{classgestione_studenti_1_1_studente}{Studente} che bisogna aggiungere \\
+\hline
+\end{DoxyParams}
+\Hypertarget{classgestione_studenti_1_1_elenco_af36b4d155c5c17e930e84e0e4a4dd769}\index{gestioneStudenti.Elenco@{gestioneStudenti.Elenco}!stampaSuFile@{stampaSuFile}}
+\index{stampaSuFile@{stampaSuFile}!gestioneStudenti.Elenco@{gestioneStudenti.Elenco}}
+\doxysubsubsection{\texorpdfstring{stampaSuFile()}{stampaSuFile()}}
+{\footnotesize\ttfamily \label{classgestione_studenti_1_1_elenco_af36b4d155c5c17e930e84e0e4a4dd769} 
+void gestione\+Studenti.\+Elenco.\+stampa\+Su\+File (\begin{DoxyParamCaption}\item[{String}]{nome\+File}{}\end{DoxyParamCaption})\hspace{0.3cm}{\ttfamily [inline]}}
+
+
+
+Stampa su file l\textquotesingle{}elenco degli studenti. 
+
+
+\begin{DoxyParams}[1]{Parametri}
+\mbox{\texttt{in}}  & {\em nome\+File} & il nome del file su cui verranno salvati i dati degli studenti registrati \\
+\hline
+\end{DoxyParams}
+\Hypertarget{classgestione_studenti_1_1_elenco_adb8c3422eb8b45f28962dbafe233c709}\index{gestioneStudenti.Elenco@{gestioneStudenti.Elenco}!toString@{toString}}
+\index{toString@{toString}!gestioneStudenti.Elenco@{gestioneStudenti.Elenco}}
+\doxysubsubsection{\texorpdfstring{toString()}{toString()}}
+{\footnotesize\ttfamily \label{classgestione_studenti_1_1_elenco_adb8c3422eb8b45f28962dbafe233c709} 
+String gestione\+Studenti.\+Elenco.\+to\+String (\begin{DoxyParamCaption}{}{}\end{DoxyParamCaption})\hspace{0.3cm}{\ttfamily [inline]}}
+
+
+
+Funzione che traduce le informazioni degli studenti in String. 
+
+
+
+La documentazione per questa classe è stata generata a partire dal seguente file\+:\begin{DoxyCompactItemize}
+\item 
+src/main/java/gestione\+Studenti/\mbox{\hyperlink{_elenco_8java}{Elenco.\+java}}\end{DoxyCompactItemize}

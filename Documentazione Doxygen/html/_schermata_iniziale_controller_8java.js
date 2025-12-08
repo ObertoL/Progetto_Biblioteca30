@@ -1,0 +1,4 @@
+var _schermata_iniziale_controller_8java =
+[
+    [ "com.mycompany.progettogestionebiblioteca.SchermataInizialeController", "classcom_1_1mycompany_1_1progettogestionebiblioteca_1_1_schermata_iniziale_controller.html", "classcom_1_1mycompany_1_1progettogestionebiblioteca_1_1_schermata_iniziale_controller" ]
+];

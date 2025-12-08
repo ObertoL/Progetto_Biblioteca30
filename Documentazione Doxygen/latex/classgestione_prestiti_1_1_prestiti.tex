@@ -1,0 +1,129 @@
+\doxysection{Riferimenti per la classe gestione\+Prestiti.\+Prestiti}
+\hypertarget{classgestione_prestiti_1_1_prestiti}{}\label{classgestione_prestiti_1_1_prestiti}\index{gestionePrestiti.Prestiti@{gestionePrestiti.Prestiti}}
+\doxysubsubsection*{Membri pubblici}
+\begin{DoxyCompactItemize}
+\item 
+\mbox{\hyperlink{classgestione_prestiti_1_1_prestiti_a0efb1eb75b0e4ba2ac2b5a1323e2ffe5}{Prestiti}} ()
+\begin{DoxyCompactList}\small\item\em Costruttore per prestiti. \end{DoxyCompactList}\item 
+void \mbox{\hyperlink{classgestione_prestiti_1_1_prestiti_a1aad2c9ff54ebad90b58f565730c400b}{registra\+Prestito}} (\mbox{\hyperlink{classgestione_prestiti_1_1_prestito}{Prestito}} p)
+\begin{DoxyCompactList}\small\item\em Registra un prestito. \end{DoxyCompactList}\item 
+void \mbox{\hyperlink{classgestione_prestiti_1_1_prestiti_a5707dbff49072b0ccd5d38b08f21113d}{elimina\+Prestito}} (\mbox{\hyperlink{classgestione_prestiti_1_1_prestito}{Prestito}} p)
+\begin{DoxyCompactList}\small\item\em Elimina un prestito. \end{DoxyCompactList}\item 
+void \mbox{\hyperlink{classgestione_prestiti_1_1_prestiti_a5f7ce1a5566317f82a9de577acdaeaf2}{stampa\+Su\+File}} (String nome\+File)
+\begin{DoxyCompactList}\small\item\em Stampa sul file tutti i prestiti. \end{DoxyCompactList}\item 
+void \mbox{\hyperlink{classgestione_prestiti_1_1_prestiti_acee720d608c705afc072e9804f77cfec}{leggi\+Da\+File}} (String nome\+File)
+\begin{DoxyCompactList}\small\item\em Legge da file i prestiti attivi. \end{DoxyCompactList}\end{DoxyCompactItemize}
+
+
+\doxysubsection{Descrizione dettagliata}
+Questa classe, che rappresenta l\textquotesingle{}insieme dei prestiti registrati, lavora con la classe {\ttfamily \doxylink{classgestione_prestiti_1_1_prestito}{Prestito}} che contiene tutte le informazioni relative al singolo prestito. Principalmente gestisce le operazioni sulla lista contenente i prestiti attivi. 
+
+\label{doc-constructors}
+\Hypertarget{classgestione_prestiti_1_1_prestiti_doc-constructors}
+\doxysubsection{Documentazione dei costruttori e dei distruttori}
+\Hypertarget{classgestione_prestiti_1_1_prestiti_a0efb1eb75b0e4ba2ac2b5a1323e2ffe5}\index{gestionePrestiti.Prestiti@{gestionePrestiti.Prestiti}!Prestiti@{Prestiti}}
+\index{Prestiti@{Prestiti}!gestionePrestiti.Prestiti@{gestionePrestiti.Prestiti}}
+\doxysubsubsection{\texorpdfstring{Prestiti()}{Prestiti()}}
+{\footnotesize\ttfamily \label{classgestione_prestiti_1_1_prestiti_a0efb1eb75b0e4ba2ac2b5a1323e2ffe5} 
+gestione\+Prestiti.\+Prestiti.\+Prestiti (\begin{DoxyParamCaption}{}{}\end{DoxyParamCaption})\hspace{0.3cm}{\ttfamily [inline]}}
+
+
+
+Costruttore per prestiti. 
+
+
+
+\label{doc-func-members}
+\Hypertarget{classgestione_prestiti_1_1_prestiti_doc-func-members}
+\doxysubsection{Documentazione delle funzioni membro}
+\Hypertarget{classgestione_prestiti_1_1_prestiti_a5707dbff49072b0ccd5d38b08f21113d}\index{gestionePrestiti.Prestiti@{gestionePrestiti.Prestiti}!eliminaPrestito@{eliminaPrestito}}
+\index{eliminaPrestito@{eliminaPrestito}!gestionePrestiti.Prestiti@{gestionePrestiti.Prestiti}}
+\doxysubsubsection{\texorpdfstring{eliminaPrestito()}{eliminaPrestito()}}
+{\footnotesize\ttfamily \label{classgestione_prestiti_1_1_prestiti_a5707dbff49072b0ccd5d38b08f21113d} 
+void gestione\+Prestiti.\+Prestiti.\+elimina\+Prestito (\begin{DoxyParamCaption}\item[{\mbox{\hyperlink{classgestione_prestiti_1_1_prestito}{Prestito}}}]{p}{}\end{DoxyParamCaption})\hspace{0.3cm}{\ttfamily [inline]}}
+
+
+
+Elimina un prestito. 
+
+Rimuove il prestito dalla lista dei prestiti attivi
+
+\begin{DoxyPrecond}{Precondizione}
+Deve esistere il prestito attivo che si intende eliminare
+\end{DoxyPrecond}
+\begin{DoxyPostcond}{Postcondizione}
+Il numero di copie idsponibili del libro restituito viene aumentato di 1 
+
+Lo studente non risulta più assegnatario del prestito eliminato
+\end{DoxyPostcond}
+
+\begin{DoxyParams}[1]{Parametri}
+\mbox{\texttt{in}}  & {\em p} & Il prestito da eliminare sotto forma di classe \doxylink{classgestione_prestiti_1_1_prestito}{Prestito} \\
+\hline
+\end{DoxyParams}
+\Hypertarget{classgestione_prestiti_1_1_prestiti_acee720d608c705afc072e9804f77cfec}\index{gestionePrestiti.Prestiti@{gestionePrestiti.Prestiti}!leggiDaFile@{leggiDaFile}}
+\index{leggiDaFile@{leggiDaFile}!gestionePrestiti.Prestiti@{gestionePrestiti.Prestiti}}
+\doxysubsubsection{\texorpdfstring{leggiDaFile()}{leggiDaFile()}}
+{\footnotesize\ttfamily \label{classgestione_prestiti_1_1_prestiti_acee720d608c705afc072e9804f77cfec} 
+void gestione\+Prestiti.\+Prestiti.\+leggi\+Da\+File (\begin{DoxyParamCaption}\item[{String}]{nome\+File}{}\end{DoxyParamCaption})\hspace{0.3cm}{\ttfamily [inline]}}
+
+
+
+Legge da file i prestiti attivi. 
+
+Accede al file dove sono registrati i prestiti attivi e li copia sull\textquotesingle{}Array\+List prestiti in modo da poter essere modificabile.
+
+
+\begin{DoxyParams}[1]{Parametri}
+\mbox{\texttt{in}}  & {\em nome\+File} & Il nome del file su cui sono registrati i prestiti \\
+\hline
+\end{DoxyParams}
+\Hypertarget{classgestione_prestiti_1_1_prestiti_a1aad2c9ff54ebad90b58f565730c400b}\index{gestionePrestiti.Prestiti@{gestionePrestiti.Prestiti}!registraPrestito@{registraPrestito}}
+\index{registraPrestito@{registraPrestito}!gestionePrestiti.Prestiti@{gestionePrestiti.Prestiti}}
+\doxysubsubsection{\texorpdfstring{registraPrestito()}{registraPrestito()}}
+{\footnotesize\ttfamily \label{classgestione_prestiti_1_1_prestiti_a1aad2c9ff54ebad90b58f565730c400b} 
+void gestione\+Prestiti.\+Prestiti.\+registra\+Prestito (\begin{DoxyParamCaption}\item[{\mbox{\hyperlink{classgestione_prestiti_1_1_prestito}{Prestito}}}]{p}{}\end{DoxyParamCaption})\hspace{0.3cm}{\ttfamily [inline]}}
+
+
+
+Registra un prestito. 
+
+Aggiunge un prestito alla lista dei prestiti attivi
+
+\begin{DoxyPrecond}{Precondizione}
+Lo studente deve essere registrato cioè deve essere presente nella lsita degli studenti registrati 
+
+Il libro deve essere registrato cioè deve essere presente nella lsita dei libri custoditi in biblioteca 
+
+Le copie disonibili del libro da prestare devono essere maggiori di 0 
+
+Lo studente non deve avere piu di 3 prestiti attivi
+\end{DoxyPrecond}
+\begin{DoxyPostcond}{Postcondizione}
+Il prestito viene registrato nel sistema e aggiunto alla lista dei prestiti attivi
+\end{DoxyPostcond}
+
+\begin{DoxyParams}[1]{Parametri}
+\mbox{\texttt{in}}  & {\em p} & Il prestito da registrare sotto forma di classe \doxylink{classgestione_prestiti_1_1_prestito}{Prestito} \\
+\hline
+\end{DoxyParams}
+\Hypertarget{classgestione_prestiti_1_1_prestiti_a5f7ce1a5566317f82a9de577acdaeaf2}\index{gestionePrestiti.Prestiti@{gestionePrestiti.Prestiti}!stampaSuFile@{stampaSuFile}}
+\index{stampaSuFile@{stampaSuFile}!gestionePrestiti.Prestiti@{gestionePrestiti.Prestiti}}
+\doxysubsubsection{\texorpdfstring{stampaSuFile()}{stampaSuFile()}}
+{\footnotesize\ttfamily \label{classgestione_prestiti_1_1_prestiti_a5f7ce1a5566317f82a9de577acdaeaf2} 
+void gestione\+Prestiti.\+Prestiti.\+stampa\+Su\+File (\begin{DoxyParamCaption}\item[{String}]{nome\+File}{}\end{DoxyParamCaption})\hspace{0.3cm}{\ttfamily [inline]}}
+
+
+
+Stampa sul file tutti i prestiti. 
+
+
+\begin{DoxyParams}[1]{Parametri}
+\mbox{\texttt{in}}  & {\em nome\+File} & Il nome del file su cui sono registrati i prestiti \\
+\hline
+\end{DoxyParams}
+
+
+La documentazione per questa classe è stata generata a partire dal seguente file\+:\begin{DoxyCompactItemize}
+\item 
+src/main/java/gestione\+Prestiti/\mbox{\hyperlink{_prestiti_8java}{Prestiti.\+java}}\end{DoxyCompactItemize}

@@ -1,0 +1,19 @@
+var searchData=
+[
+  ['setannopubblicazione_0',['setAnnoPubblicazione',['../classgestione_catalogo_1_1_libro.html#a7e57be105eead080e4c1ba15e6122484',1,'gestioneCatalogo::Libro']]],
+  ['setautori_1',['setAutori',['../classgestione_catalogo_1_1_libro.html#a7d77e33f1fb7e507512a7b2979db9697',1,'gestioneCatalogo::Libro']]],
+  ['setcognome_2',['setCognome',['../classgestione_catalogo_1_1_autore.html#a7be07c7ee28fa52f871968d58f94174d',1,'gestioneCatalogo.Autore.setCognome()'],['../classgestione_studenti_1_1_studente.html#aa6d793ab2f2d255738f3f841715baf9f',1,'gestioneStudenti.Studente.setCognome()']]],
+  ['setcopiedisponibili_3',['setCopieDisponibili',['../classgestione_catalogo_1_1_libro.html#a249ae2240272130580b75498cf720954',1,'gestioneCatalogo::Libro']]],
+  ['setdataprevistarestituzione_4',['setDataPrevistaRestituzione',['../classgestione_prestiti_1_1_prestito.html#acde1c5bd2cf88cea7efcf4f75d6bb222',1,'gestionePrestiti::Prestito']]],
+  ['setemail_5',['setEmail',['../classgestione_studenti_1_1_studente.html#a0e2216cd79afd094b8c854eaa59c47e1',1,'gestioneStudenti::Studente']]],
+  ['setisbn_6',['setISBN',['../classgestione_catalogo_1_1_libro.html#a99b9649bf37172904a00de5aa89c986a',1,'gestioneCatalogo.Libro.setISBN()'],['../classgestione_prestiti_1_1_prestito.html#a2fa470d611bb5d99c7b0b7cc6e7a3925',1,'gestionePrestiti.Prestito.setISBN()']]],
+  ['setlibriinprestito_7',['setLibriInPrestito',['../classgestione_studenti_1_1_studente.html#a0a5765a2c56f6ddd7ad7c1412240d42a',1,'gestioneStudenti::Studente']]],
+  ['setmatricola_8',['setMatricola',['../classgestione_prestiti_1_1_prestito.html#ac4e3a2903bda080cf279a5b68f0a23a6',1,'gestionePrestiti.Prestito.setMatricola()'],['../classgestione_studenti_1_1_studente.html#a217c61a38b4910df6fe23d450ea98a52',1,'gestioneStudenti.Studente.setMatricola()']]],
+  ['setmaxcopie_9',['setMaxCopie',['../classgestione_catalogo_1_1_libro.html#a23b0aa4c208b7ec19818a4e9b5be5a28',1,'gestioneCatalogo::Libro']]],
+  ['setnome_10',['setNome',['../classgestione_studenti_1_1_studente.html#af0ed2da6fb18f8d261cf2296e5835f26',1,'gestioneStudenti::Studente']]],
+  ['setnomi_11',['setNomi',['../classgestione_catalogo_1_1_autore.html#a471754fa6a2c2cf97a68f42290c6db7f',1,'gestioneCatalogo::Autore']]],
+  ['settitolo_12',['setTitolo',['../classgestione_catalogo_1_1_libro.html#a3af2e53eb5117e0b0744a28f070a404c',1,'gestioneCatalogo::Libro']]],
+  ['stampasufile_13',['stampaSuFile',['../classgestione_catalogo_1_1_catalogo.html#aabafb4c067204e76b2807a6a0ffcacbd',1,'gestioneCatalogo.Catalogo.stampaSuFile()'],['../classgestione_prestiti_1_1_prestiti.html#a5f7ce1a5566317f82a9de577acdaeaf2',1,'gestionePrestiti.Prestiti.stampaSuFile()'],['../classgestione_studenti_1_1_elenco.html#af36b4d155c5c17e930e84e0e4a4dd769',1,'gestioneStudenti.Elenco.stampaSuFile()']]],
+  ['start_14',['start',['../classcom_1_1mycompany_1_1progettogestionebiblioteca_1_1_app.html#ac87428119ed7f8fe41db0c1ad56f7328',1,'com::mycompany::progettogestionebiblioteca::App']]],
+  ['studente_15',['Studente',['../classgestione_studenti_1_1_studente.html#a760bf6fb2c7cfa1596dae05c5d0312fe',1,'gestioneStudenti::Studente']]]
+];

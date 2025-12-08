@@ -1,0 +1,151 @@
+\@ifundefined {etoctocstyle}{\let \etoc@startlocaltoc \@gobble \let \etoc@settocdepth \@gobble \let \etoc@depthtag \@gobble \let \etoc@setlocaltop \@gobble }{}
+\babel@toc {italian}{}\relax 
+\babel@toc {italian}{}\relax 
+\contentsline {chapter}{\numberline {1}Indice dei namespace}{1}{chapter.1}%
+\contentsline {section}{\numberline {1.1}Lista dei namespace}{1}{section.1.1}%
+\contentsline {chapter}{\numberline {2}Indice della gerarchia}{3}{chapter.2}%
+\contentsline {section}{\numberline {2.1}Gerarchia delle classi}{3}{section.2.1}%
+\contentsline {chapter}{\numberline {3}Indice dei tipi composti}{5}{chapter.3}%
+\contentsline {section}{\numberline {3.1}Elenco dei tipi composti}{5}{section.3.1}%
+\contentsline {chapter}{\numberline {4}Indice dei file}{7}{chapter.4}%
+\contentsline {section}{\numberline {4.1}Elenco dei file}{7}{section.4.1}%
+\contentsline {chapter}{\numberline {5}Documentazione dei namespace}{9}{chapter.5}%
+\contentsline {section}{\numberline {5.1}Package com.\discretionary {\mbox {\scriptsize $\hookleftarrow $}}{}{}mycompany.\discretionary {\mbox {\scriptsize $\hookleftarrow $}}{}{}progettogestionebiblioteca}{9}{section.5.1}%
+\contentsline {section}{\numberline {5.2}Package gestione\discretionary {\mbox {\scriptsize $\hookleftarrow $}}{}{}Catalogo}{9}{section.5.2}%
+\contentsline {section}{\numberline {5.3}Package gestione\discretionary {\mbox {\scriptsize $\hookleftarrow $}}{}{}Prestiti}{9}{section.5.3}%
+\contentsline {section}{\numberline {5.4}Package gestione\discretionary {\mbox {\scriptsize $\hookleftarrow $}}{}{}Studenti}{9}{section.5.4}%
+\contentsline {section}{\numberline {5.5}Package main}{9}{section.5.5}%
+\contentsline {chapter}{\numberline {6}Documentazione delle classi}{11}{chapter.6}%
+\contentsline {section}{\numberline {6.1}Riferimenti per la classe com.\discretionary {\mbox {\scriptsize $\hookleftarrow $}}{}{}mycompany.\discretionary {\mbox {\scriptsize $\hookleftarrow $}}{}{}progettogestionebiblioteca.\discretionary {\mbox {\scriptsize $\hookleftarrow $}}{}{}App}{11}{section.6.1}%
+\contentsline {subsection}{\numberline {6.1.1}Descrizione dettagliata}{11}{subsection.6.1.1}%
+\contentsline {subsection}{\numberline {6.1.2}Documentazione delle funzioni membro}{11}{subsection.6.1.2}%
+\contentsline {subsubsection}{\numberline {6.1.2.1}main()}{11}{subsubsection.6.1.2.1}%
+\contentsline {subsubsection}{\numberline {6.1.2.2}start()}{12}{subsubsection.6.1.2.2}%
+\contentsline {section}{\numberline {6.2}Riferimenti per la classe gestione\discretionary {\mbox {\scriptsize $\hookleftarrow $}}{}{}Catalogo.\discretionary {\mbox {\scriptsize $\hookleftarrow $}}{}{}Autore}{12}{section.6.2}%
+\contentsline {subsection}{\numberline {6.2.1}Descrizione dettagliata}{12}{subsection.6.2.1}%
+\contentsline {subsection}{\numberline {6.2.2}Documentazione dei costruttori e dei distruttori}{12}{subsection.6.2.2}%
+\contentsline {subsubsection}{\numberline {6.2.2.1}Autore()}{12}{subsubsection.6.2.2.1}%
+\contentsline {subsection}{\numberline {6.2.3}Documentazione delle funzioni membro}{13}{subsection.6.2.3}%
+\contentsline {subsubsection}{\numberline {6.2.3.1}equals()}{13}{subsubsection.6.2.3.1}%
+\contentsline {subsubsection}{\numberline {6.2.3.2}getCognome()}{13}{subsubsection.6.2.3.2}%
+\contentsline {subsubsection}{\numberline {6.2.3.3}getNomi()}{13}{subsubsection.6.2.3.3}%
+\contentsline {subsubsection}{\numberline {6.2.3.4}setCognome()}{13}{subsubsection.6.2.3.4}%
+\contentsline {subsubsection}{\numberline {6.2.3.5}setNomi()}{13}{subsubsection.6.2.3.5}%
+\contentsline {subsubsection}{\numberline {6.2.3.6}toString()}{14}{subsubsection.6.2.3.6}%
+\contentsline {section}{\numberline {6.3}Riferimenti per la classe gestione\discretionary {\mbox {\scriptsize $\hookleftarrow $}}{}{}Catalogo.\discretionary {\mbox {\scriptsize $\hookleftarrow $}}{}{}Catalogo}{14}{section.6.3}%
+\contentsline {subsection}{\numberline {6.3.1}Descrizione dettagliata}{14}{subsection.6.3.1}%
+\contentsline {subsection}{\numberline {6.3.2}Documentazione dei costruttori e dei distruttori}{14}{subsection.6.3.2}%
+\contentsline {subsubsection}{\numberline {6.3.2.1}Catalogo()}{14}{subsubsection.6.3.2.1}%
+\contentsline {subsection}{\numberline {6.3.3}Documentazione delle funzioni membro}{15}{subsection.6.3.3}%
+\contentsline {subsubsection}{\numberline {6.3.3.1}aggiungiLibro()}{15}{subsubsection.6.3.3.1}%
+\contentsline {subsubsection}{\numberline {6.3.3.2}cercaLibro()}{15}{subsubsection.6.3.3.2}%
+\contentsline {subsubsection}{\numberline {6.3.3.3}leggiDaFile()}{15}{subsubsection.6.3.3.3}%
+\contentsline {subsubsection}{\numberline {6.3.3.4}modificaLibro()}{16}{subsubsection.6.3.3.4}%
+\contentsline {subsubsection}{\numberline {6.3.3.5}rimuoviLibro()}{16}{subsubsection.6.3.3.5}%
+\contentsline {subsubsection}{\numberline {6.3.3.6}stampaSuFile()}{16}{subsubsection.6.3.3.6}%
+\contentsline {subsubsection}{\numberline {6.3.3.7}toString()}{17}{subsubsection.6.3.3.7}%
+\contentsline {section}{\numberline {6.4}Riferimenti per la classe gestione\discretionary {\mbox {\scriptsize $\hookleftarrow $}}{}{}Studenti.\discretionary {\mbox {\scriptsize $\hookleftarrow $}}{}{}Elenco}{17}{section.6.4}%
+\contentsline {subsection}{\numberline {6.4.1}Descrizione dettagliata}{17}{subsection.6.4.1}%
+\contentsline {subsection}{\numberline {6.4.2}Documentazione dei costruttori e dei distruttori}{18}{subsection.6.4.2}%
+\contentsline {subsubsection}{\numberline {6.4.2.1}Elenco()}{18}{subsubsection.6.4.2.1}%
+\contentsline {subsection}{\numberline {6.4.3}Documentazione delle funzioni membro}{18}{subsection.6.4.3}%
+\contentsline {subsubsection}{\numberline {6.4.3.1}eliminaStudente()}{18}{subsubsection.6.4.3.1}%
+\contentsline {subsubsection}{\numberline {6.4.3.2}leggiDaFile()}{18}{subsubsection.6.4.3.2}%
+\contentsline {subsubsection}{\numberline {6.4.3.3}modificaStudente()}{19}{subsubsection.6.4.3.3}%
+\contentsline {subsubsection}{\numberline {6.4.3.4}registraStudente()}{19}{subsubsection.6.4.3.4}%
+\contentsline {subsubsection}{\numberline {6.4.3.5}stampaSuFile()}{19}{subsubsection.6.4.3.5}%
+\contentsline {subsubsection}{\numberline {6.4.3.6}toString()}{20}{subsubsection.6.4.3.6}%
+\contentsline {section}{\numberline {6.5}Riferimenti per la classe com.\discretionary {\mbox {\scriptsize $\hookleftarrow $}}{}{}mycompany.\discretionary {\mbox {\scriptsize $\hookleftarrow $}}{}{}progettogestionebiblioteca.\discretionary {\mbox {\scriptsize $\hookleftarrow $}}{}{}Elenco\discretionary {\mbox {\scriptsize $\hookleftarrow $}}{}{}Controller}{20}{section.6.5}%
+\contentsline {subsection}{\numberline {6.5.1}Descrizione dettagliata}{20}{subsection.6.5.1}%
+\contentsline {subsection}{\numberline {6.5.2}Documentazione delle funzioni membro}{21}{subsection.6.5.2}%
+\contentsline {subsubsection}{\numberline {6.5.2.1}handleIndietroBTN()}{21}{subsubsection.6.5.2.1}%
+\contentsline {subsubsection}{\numberline {6.5.2.2}initialize()}{21}{subsubsection.6.5.2.2}%
+\contentsline {subsection}{\numberline {6.5.3}Documentazione dei membri dato}{21}{subsection.6.5.3}%
+\contentsline {subsubsection}{\numberline {6.5.3.1}elencoStudentiList}{21}{subsubsection.6.5.3.1}%
+\contentsline {subsubsection}{\numberline {6.5.3.2}eliminaDatiBTN}{21}{subsubsection.6.5.3.2}%
+\contentsline {subsubsection}{\numberline {6.5.3.3}indietroBTN}{21}{subsubsection.6.5.3.3}%
+\contentsline {subsubsection}{\numberline {6.5.3.4}modificaDatiBTN}{21}{subsubsection.6.5.3.4}%
+\contentsline {subsubsection}{\numberline {6.5.3.5}registraNuovoStudenteBTN}{22}{subsubsection.6.5.3.5}%
+\contentsline {subsubsection}{\numberline {6.5.3.6}ricercaStudenteBTN}{22}{subsubsection.6.5.3.6}%
+\contentsline {section}{\numberline {6.6}Riferimenti per la classe gestione\discretionary {\mbox {\scriptsize $\hookleftarrow $}}{}{}Catalogo.\discretionary {\mbox {\scriptsize $\hookleftarrow $}}{}{}Libro}{22}{section.6.6}%
+\contentsline {subsection}{\numberline {6.6.1}Descrizione dettagliata}{23}{subsection.6.6.1}%
+\contentsline {subsection}{\numberline {6.6.2}Documentazione dei costruttori e dei distruttori}{23}{subsection.6.6.2}%
+\contentsline {subsubsection}{\numberline {6.6.2.1}Libro()}{23}{subsubsection.6.6.2.1}%
+\contentsline {subsection}{\numberline {6.6.3}Documentazione delle funzioni membro}{23}{subsection.6.6.3}%
+\contentsline {subsubsection}{\numberline {6.6.3.1}aggiungiAutore()}{23}{subsubsection.6.6.3.1}%
+\contentsline {subsubsection}{\numberline {6.6.3.2}aumentaCopie()}{24}{subsubsection.6.6.3.2}%
+\contentsline {subsubsection}{\numberline {6.6.3.3}compareTo()}{24}{subsubsection.6.6.3.3}%
+\contentsline {subsubsection}{\numberline {6.6.3.4}diminuisciCopie()}{24}{subsubsection.6.6.3.4}%
+\contentsline {subsubsection}{\numberline {6.6.3.5}equals()}{24}{subsubsection.6.6.3.5}%
+\contentsline {subsubsection}{\numberline {6.6.3.6}getAnnoPubblicazione()}{25}{subsubsection.6.6.3.6}%
+\contentsline {subsubsection}{\numberline {6.6.3.7}getAutori()}{25}{subsubsection.6.6.3.7}%
+\contentsline {subsubsection}{\numberline {6.6.3.8}getISBN()}{25}{subsubsection.6.6.3.8}%
+\contentsline {subsubsection}{\numberline {6.6.3.9}getMaxCopie()}{25}{subsubsection.6.6.3.9}%
+\contentsline {subsubsection}{\numberline {6.6.3.10}getNumeroCopieDisponibili()}{26}{subsubsection.6.6.3.10}%
+\contentsline {subsubsection}{\numberline {6.6.3.11}getTitolo()}{26}{subsubsection.6.6.3.11}%
+\contentsline {subsubsection}{\numberline {6.6.3.12}setAnnoPubblicazione()}{26}{subsubsection.6.6.3.12}%
+\contentsline {subsubsection}{\numberline {6.6.3.13}setAutori()}{26}{subsubsection.6.6.3.13}%
+\contentsline {subsubsection}{\numberline {6.6.3.14}setCopieDisponibili()}{26}{subsubsection.6.6.3.14}%
+\contentsline {subsubsection}{\numberline {6.6.3.15}setISBN()}{26}{subsubsection.6.6.3.15}%
+\contentsline {subsubsection}{\numberline {6.6.3.16}setMaxCopie()}{27}{subsubsection.6.6.3.16}%
+\contentsline {subsubsection}{\numberline {6.6.3.17}setTitolo()}{27}{subsubsection.6.6.3.17}%
+\contentsline {subsubsection}{\numberline {6.6.3.18}toString()}{27}{subsubsection.6.6.3.18}%
+\contentsline {section}{\numberline {6.7}Riferimenti per la classe main.\discretionary {\mbox {\scriptsize $\hookleftarrow $}}{}{}Main}{27}{section.6.7}%
+\contentsline {subsection}{\numberline {6.7.1}Descrizione dettagliata}{27}{subsection.6.7.1}%
+\contentsline {subsection}{\numberline {6.7.2}Documentazione delle funzioni membro}{27}{subsection.6.7.2}%
+\contentsline {subsubsection}{\numberline {6.7.2.1}main()}{27}{subsubsection.6.7.2.1}%
+\contentsline {section}{\numberline {6.8}Riferimenti per la classe gestione\discretionary {\mbox {\scriptsize $\hookleftarrow $}}{}{}Prestiti.\discretionary {\mbox {\scriptsize $\hookleftarrow $}}{}{}Prestiti}{28}{section.6.8}%
+\contentsline {subsection}{\numberline {6.8.1}Descrizione dettagliata}{28}{subsection.6.8.1}%
+\contentsline {subsection}{\numberline {6.8.2}Documentazione dei costruttori e dei distruttori}{28}{subsection.6.8.2}%
+\contentsline {subsubsection}{\numberline {6.8.2.1}Prestiti()}{28}{subsubsection.6.8.2.1}%
+\contentsline {subsection}{\numberline {6.8.3}Documentazione delle funzioni membro}{28}{subsection.6.8.3}%
+\contentsline {subsubsection}{\numberline {6.8.3.1}eliminaPrestito()}{28}{subsubsection.6.8.3.1}%
+\contentsline {subsubsection}{\numberline {6.8.3.2}leggiDaFile()}{29}{subsubsection.6.8.3.2}%
+\contentsline {subsubsection}{\numberline {6.8.3.3}registraPrestito()}{29}{subsubsection.6.8.3.3}%
+\contentsline {subsubsection}{\numberline {6.8.3.4}stampaSuFile()}{29}{subsubsection.6.8.3.4}%
+\contentsline {section}{\numberline {6.9}Riferimenti per la classe gestione\discretionary {\mbox {\scriptsize $\hookleftarrow $}}{}{}Prestiti.\discretionary {\mbox {\scriptsize $\hookleftarrow $}}{}{}Prestito}{30}{section.6.9}%
+\contentsline {subsection}{\numberline {6.9.1}Descrizione dettagliata}{30}{subsection.6.9.1}%
+\contentsline {subsection}{\numberline {6.9.2}Documentazione dei costruttori e dei distruttori}{30}{subsection.6.9.2}%
+\contentsline {subsubsection}{\numberline {6.9.2.1}Prestito()}{30}{subsubsection.6.9.2.1}%
+\contentsline {subsection}{\numberline {6.9.3}Documentazione delle funzioni membro}{31}{subsection.6.9.3}%
+\contentsline {subsubsection}{\numberline {6.9.3.1}compareTo()}{31}{subsubsection.6.9.3.1}%
+\contentsline {subsubsection}{\numberline {6.9.3.2}getDataPrevistaRestituzione()}{31}{subsubsection.6.9.3.2}%
+\contentsline {subsubsection}{\numberline {6.9.3.3}getISBN()}{31}{subsubsection.6.9.3.3}%
+\contentsline {subsubsection}{\numberline {6.9.3.4}getMatricola()}{31}{subsubsection.6.9.3.4}%
+\contentsline {subsubsection}{\numberline {6.9.3.5}setDataPrevistaRestituzione()}{32}{subsubsection.6.9.3.5}%
+\contentsline {subsubsection}{\numberline {6.9.3.6}setISBN()}{32}{subsubsection.6.9.3.6}%
+\contentsline {subsubsection}{\numberline {6.9.3.7}setMatricola()}{32}{subsubsection.6.9.3.7}%
+\contentsline {section}{\numberline {6.10}Riferimenti per la classe com.\discretionary {\mbox {\scriptsize $\hookleftarrow $}}{}{}mycompany.\discretionary {\mbox {\scriptsize $\hookleftarrow $}}{}{}progettogestionebiblioteca.\discretionary {\mbox {\scriptsize $\hookleftarrow $}}{}{}Schermata\discretionary {\mbox {\scriptsize $\hookleftarrow $}}{}{}Iniziale\discretionary {\mbox {\scriptsize $\hookleftarrow $}}{}{}Controller}{32}{section.6.10}%
+\contentsline {subsection}{\numberline {6.10.1}Descrizione dettagliata}{32}{subsection.6.10.1}%
+\contentsline {subsection}{\numberline {6.10.2}Documentazione delle funzioni membro}{33}{subsection.6.10.2}%
+\contentsline {subsubsection}{\numberline {6.10.2.1}initialize()}{33}{subsubsection.6.10.2.1}%
+\contentsline {section}{\numberline {6.11}Riferimenti per la classe gestione\discretionary {\mbox {\scriptsize $\hookleftarrow $}}{}{}Studenti.\discretionary {\mbox {\scriptsize $\hookleftarrow $}}{}{}Studente}{33}{section.6.11}%
+\contentsline {subsection}{\numberline {6.11.1}Descrizione dettagliata}{34}{subsection.6.11.1}%
+\contentsline {subsection}{\numberline {6.11.2}Documentazione dei costruttori e dei distruttori}{34}{subsection.6.11.2}%
+\contentsline {subsubsection}{\numberline {6.11.2.1}Studente()}{34}{subsubsection.6.11.2.1}%
+\contentsline {subsection}{\numberline {6.11.3}Documentazione delle funzioni membro}{34}{subsection.6.11.3}%
+\contentsline {subsubsection}{\numberline {6.11.3.1}compareTo()}{34}{subsubsection.6.11.3.1}%
+\contentsline {subsubsection}{\numberline {6.11.3.2}getCognome()}{34}{subsubsection.6.11.3.2}%
+\contentsline {subsubsection}{\numberline {6.11.3.3}getEmail()}{34}{subsubsection.6.11.3.3}%
+\contentsline {subsubsection}{\numberline {6.11.3.4}getLibriInPrestito()}{35}{subsubsection.6.11.3.4}%
+\contentsline {subsubsection}{\numberline {6.11.3.5}getMatricola()}{35}{subsubsection.6.11.3.5}%
+\contentsline {subsubsection}{\numberline {6.11.3.6}getNome()}{35}{subsubsection.6.11.3.6}%
+\contentsline {subsubsection}{\numberline {6.11.3.7}setCognome()}{35}{subsubsection.6.11.3.7}%
+\contentsline {subsubsection}{\numberline {6.11.3.8}setEmail()}{35}{subsubsection.6.11.3.8}%
+\contentsline {subsubsection}{\numberline {6.11.3.9}setLibriInPrestito()}{36}{subsubsection.6.11.3.9}%
+\contentsline {subsubsection}{\numberline {6.11.3.10}setMatricola()}{36}{subsubsection.6.11.3.10}%
+\contentsline {subsubsection}{\numberline {6.11.3.11}setNome()}{36}{subsubsection.6.11.3.11}%
+\contentsline {subsubsection}{\numberline {6.11.3.12}toString()}{36}{subsubsection.6.11.3.12}%
+\contentsline {chapter}{\numberline {7}Documentazione dei file}{37}{chapter.7}%
+\contentsline {section}{\numberline {7.1}Riferimenti per il file src/main/java/com/mycompany/progettogestionebiblioteca/\discretionary {\mbox {\scriptsize $\hookleftarrow $}}{}{}App.java}{37}{section.7.1}%
+\contentsline {section}{\numberline {7.2}Riferimenti per il file src/main/java/com/mycompany/progettogestionebiblioteca/\discretionary {\mbox {\scriptsize $\hookleftarrow $}}{}{}Elenco\discretionary {\mbox {\scriptsize $\hookleftarrow $}}{}{}Controller.java}{37}{section.7.2}%
+\contentsline {section}{\numberline {7.3}Riferimenti per il file src/main/java/com/mycompany/progettogestionebiblioteca/\discretionary {\mbox {\scriptsize $\hookleftarrow $}}{}{}Schermata\discretionary {\mbox {\scriptsize $\hookleftarrow $}}{}{}Iniziale\discretionary {\mbox {\scriptsize $\hookleftarrow $}}{}{}Controller.java}{38}{section.7.3}%
+\contentsline {section}{\numberline {7.4}Riferimenti per il file src/main/java/gestione\discretionary {\mbox {\scriptsize $\hookleftarrow $}}{}{}Catalogo/\discretionary {\mbox {\scriptsize $\hookleftarrow $}}{}{}Autore.java}{38}{section.7.4}%
+\contentsline {section}{\numberline {7.5}Riferimenti per il file src/main/java/gestione\discretionary {\mbox {\scriptsize $\hookleftarrow $}}{}{}Catalogo/\discretionary {\mbox {\scriptsize $\hookleftarrow $}}{}{}Catalogo.java}{39}{section.7.5}%
+\contentsline {section}{\numberline {7.6}Riferimenti per il file src/main/java/gestione\discretionary {\mbox {\scriptsize $\hookleftarrow $}}{}{}Catalogo/\discretionary {\mbox {\scriptsize $\hookleftarrow $}}{}{}Libro.java}{39}{section.7.6}%
+\contentsline {section}{\numberline {7.7}Riferimenti per il file src/main/java/gestione\discretionary {\mbox {\scriptsize $\hookleftarrow $}}{}{}Prestiti/\discretionary {\mbox {\scriptsize $\hookleftarrow $}}{}{}Prestiti.java}{40}{section.7.7}%
+\contentsline {section}{\numberline {7.8}Riferimenti per il file src/main/java/gestione\discretionary {\mbox {\scriptsize $\hookleftarrow $}}{}{}Prestiti/\discretionary {\mbox {\scriptsize $\hookleftarrow $}}{}{}Prestito.java}{40}{section.7.8}%
+\contentsline {section}{\numberline {7.9}Riferimenti per il file src/main/java/gestione\discretionary {\mbox {\scriptsize $\hookleftarrow $}}{}{}Studenti/\discretionary {\mbox {\scriptsize $\hookleftarrow $}}{}{}Elenco.java}{40}{section.7.9}%
+\contentsline {section}{\numberline {7.10}Riferimenti per il file src/main/java/gestione\discretionary {\mbox {\scriptsize $\hookleftarrow $}}{}{}Studenti/\discretionary {\mbox {\scriptsize $\hookleftarrow $}}{}{}Studente.java}{41}{section.7.10}%
+\contentsline {section}{\numberline {7.11}Riferimenti per il file src/main/java/main/\discretionary {\mbox {\scriptsize $\hookleftarrow $}}{}{}Main.java}{41}{section.7.11}%
+\contentsline {section}{\numberline {7.12}Riferimenti per il file src/main/java/module-\/info.java}{41}{section.7.12}%
