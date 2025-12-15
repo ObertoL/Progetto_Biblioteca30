@@ -4,23 +4,24 @@
 \begin{DoxyCompactItemize}
 \item 
 \mbox{\hyperlink{classgestione_catalogo_1_1_autore_a9873c262d2f6bb42c353d64a6f39d525}{Autore}} (String nomi, String cognome)
-\item 
+\begin{DoxyCompactList}\small\item\em Crea un nuovo autore. \end{DoxyCompactList}\item 
 String \mbox{\hyperlink{classgestione_catalogo_1_1_autore_a173a2e31af4f9e3855337ca4fd2e0bc1}{get\+Nomi}} ()
-\begin{DoxyCompactList}\small\item\em Getter per i nomi degli autori. \end{DoxyCompactList}\item 
+\begin{DoxyCompactList}\small\item\em Ritorna i nomi dell\textquotesingle{}autore. \end{DoxyCompactList}\item 
 String \mbox{\hyperlink{classgestione_catalogo_1_1_autore_a10f3e21ceec77d76955355dc99289400}{get\+Cognome}} ()
-\begin{DoxyCompactList}\small\item\em Getter per i cognomi degli autori. \end{DoxyCompactList}\item 
+\begin{DoxyCompactList}\small\item\em Ritorna il cognome dell\textquotesingle{}autore. \end{DoxyCompactList}\item 
 void \mbox{\hyperlink{classgestione_catalogo_1_1_autore_a471754fa6a2c2cf97a68f42290c6db7f}{set\+Nomi}} (String nomi)
-\begin{DoxyCompactList}\small\item\em Setter per i nomi dell\textquotesingle{}autore. \end{DoxyCompactList}\item 
+\begin{DoxyCompactList}\small\item\em Modifica i nomi dell\textquotesingle{}autore. \end{DoxyCompactList}\item 
 void \mbox{\hyperlink{classgestione_catalogo_1_1_autore_a7be07c7ee28fa52f871968d58f94174d}{set\+Cognome}} (String cognome)
-\begin{DoxyCompactList}\small\item\em Setter per il cognome dell\textquotesingle{}autore. \end{DoxyCompactList}\item 
+\begin{DoxyCompactList}\small\item\em Modifica il cognome dell\textquotesingle{}autore. \end{DoxyCompactList}\item 
 String \mbox{\hyperlink{classgestione_catalogo_1_1_autore_ae89affa1a716806f1ef35c949ed67c1c}{to\+String}} ()
-\begin{DoxyCompactList}\small\item\em Funzione per stampare le informazioni dell\textquotesingle{}autore. \end{DoxyCompactList}\item 
-boolean \mbox{\hyperlink{classgestione_catalogo_1_1_autore_a3322ad29d798fa155dfa455480555fc7}{equals}} (Object obj)
-\begin{DoxyCompactList}\small\item\em Funzione che viene usata per confrontare due autori. \end{DoxyCompactList}\end{DoxyCompactItemize}
+\begin{DoxyCompactList}\small\item\em Converte l\textquotesingle{}autore in una stringa leggibile. \end{DoxyCompactList}\item 
+\Hypertarget{classgestione_catalogo_1_1_autore_a3322ad29d798fa155dfa455480555fc7}\label{classgestione_catalogo_1_1_autore_a3322ad29d798fa155dfa455480555fc7} 
+boolean {\bfseries equals} (Object obj)
+\item 
+\Hypertarget{classgestione_catalogo_1_1_autore_afddba6bb5b729b1756d886bf350e1abb}\label{classgestione_catalogo_1_1_autore_afddba6bb5b729b1756d886bf350e1abb} 
+int {\bfseries hash\+Code} ()
+\end{DoxyCompactItemize}
 
-
-\doxysubsection{Descrizione dettagliata}
-Classe che gestisce e contiene le informazioni degli autori 
 
 \label{doc-constructors}
 \Hypertarget{classgestione_catalogo_1_1_autore_doc-constructors}
@@ -31,24 +32,38 @@ Classe che gestisce e contiene le informazioni degli autori
 {\footnotesize\ttfamily \label{classgestione_catalogo_1_1_autore_a9873c262d2f6bb42c353d64a6f39d525} 
 gestione\+Catalogo.\+Autore.\+Autore (\begin{DoxyParamCaption}\item[{String}]{nomi}{, }\item[{String}]{cognome}{}\end{DoxyParamCaption})\hspace{0.3cm}{\ttfamily [inline]}}
 
-Costruttore per la classe \doxylink{classgestione_catalogo_1_1_autore}{Autore} 
+
+
+Crea un nuovo autore. 
+
+Inizializza un autore con i nomi e il cognome specificati.
+
+
+\begin{DoxyParams}{Parametri}
+{\em nomi} & I nomi dell\textquotesingle{}autore \\
+\hline
+{\em cognome} & Il cognome dell\textquotesingle{}autore\\
+\hline
+\end{DoxyParams}
+\begin{DoxyPrecond}{Precondizione}
+
+\begin{DoxyItemize}
+\item nomi != null (può essere vuoto per autori con solo cognome)
+\item cognome != null e non vuoto
+\end{DoxyItemize}
+\end{DoxyPrecond}
+\begin{DoxyPostcond}{Postcondizione}
+
+\begin{DoxyItemize}
+\item this.\+nomi == nomi
+\item this.\+cognome == cognome 
+\end{DoxyItemize}
+\end{DoxyPostcond}
+
 
 \label{doc-func-members}
 \Hypertarget{classgestione_catalogo_1_1_autore_doc-func-members}
 \doxysubsection{Documentazione delle funzioni membro}
-\Hypertarget{classgestione_catalogo_1_1_autore_a3322ad29d798fa155dfa455480555fc7}\index{gestioneCatalogo.Autore@{gestioneCatalogo.Autore}!equals@{equals}}
-\index{equals@{equals}!gestioneCatalogo.Autore@{gestioneCatalogo.Autore}}
-\doxysubsubsection{\texorpdfstring{equals()}{equals()}}
-{\footnotesize\ttfamily \label{classgestione_catalogo_1_1_autore_a3322ad29d798fa155dfa455480555fc7} 
-boolean gestione\+Catalogo.\+Autore.\+equals (\begin{DoxyParamCaption}\item[{Object}]{obj}{}\end{DoxyParamCaption})\hspace{0.3cm}{\ttfamily [inline]}}
-
-
-
-Funzione che viene usata per confrontare due autori. 
-
-\begin{DoxyReturn}{Restituisce}
-Un avalore booleano che assume valore true se i due autori sono uguali e assume valore false se i due autori sono diversi 
-\end{DoxyReturn}
 \Hypertarget{classgestione_catalogo_1_1_autore_a10f3e21ceec77d76955355dc99289400}\index{gestioneCatalogo.Autore@{gestioneCatalogo.Autore}!getCognome@{getCognome}}
 \index{getCognome@{getCognome}!gestioneCatalogo.Autore@{gestioneCatalogo.Autore}}
 \doxysubsubsection{\texorpdfstring{getCognome()}{getCognome()}}
@@ -57,11 +72,20 @@ String gestione\+Catalogo.\+Autore.\+get\+Cognome (\begin{DoxyParamCaption}{}{}\
 
 
 
-Getter per i cognomi degli autori. 
+Ritorna il cognome dell\textquotesingle{}autore. 
 
 \begin{DoxyReturn}{Restituisce}
-Una stringa contenente i cognomi dell\textquotesingle{}autore 
+Il cognome dell\textquotesingle{}autore
 \end{DoxyReturn}
+\begin{DoxyPrecond}{Precondizione}
+Nessuna precondizione
+\end{DoxyPrecond}
+\begin{DoxyPostcond}{Postcondizione}
+
+\begin{DoxyItemize}
+\item ritorno != null e non vuoto 
+\end{DoxyItemize}
+\end{DoxyPostcond}
 \Hypertarget{classgestione_catalogo_1_1_autore_a173a2e31af4f9e3855337ca4fd2e0bc1}\index{gestioneCatalogo.Autore@{gestioneCatalogo.Autore}!getNomi@{getNomi}}
 \index{getNomi@{getNomi}!gestioneCatalogo.Autore@{gestioneCatalogo.Autore}}
 \doxysubsubsection{\texorpdfstring{getNomi()}{getNomi()}}
@@ -70,11 +94,21 @@ String gestione\+Catalogo.\+Autore.\+get\+Nomi (\begin{DoxyParamCaption}{}{}\end
 
 
 
-Getter per i nomi degli autori. 
+Ritorna i nomi dell\textquotesingle{}autore. 
 
 \begin{DoxyReturn}{Restituisce}
-Una stringa contenente i nomi/e dell\textquotesingle{}autore 
+I nomi dell\textquotesingle{}autore
 \end{DoxyReturn}
+\begin{DoxyPrecond}{Precondizione}
+Nessuna precondizione
+\end{DoxyPrecond}
+\begin{DoxyPostcond}{Postcondizione}
+
+\begin{DoxyItemize}
+\item ritorno != null
+\item ritorno non è modificato durante l\textquotesingle{}esecuzione 
+\end{DoxyItemize}
+\end{DoxyPostcond}
 \Hypertarget{classgestione_catalogo_1_1_autore_a7be07c7ee28fa52f871968d58f94174d}\index{gestioneCatalogo.Autore@{gestioneCatalogo.Autore}!setCognome@{setCognome}}
 \index{setCognome@{setCognome}!gestioneCatalogo.Autore@{gestioneCatalogo.Autore}}
 \doxysubsubsection{\texorpdfstring{setCognome()}{setCognome()}}
@@ -83,8 +117,25 @@ void gestione\+Catalogo.\+Autore.\+set\+Cognome (\begin{DoxyParamCaption}\item[{
 
 
 
-Setter per il cognome dell\textquotesingle{}autore. 
+Modifica il cognome dell\textquotesingle{}autore. 
 
+
+\begin{DoxyParams}{Parametri}
+{\em cognome} & Il nuovo cognome\\
+\hline
+\end{DoxyParams}
+\begin{DoxyPrecond}{Precondizione}
+
+\begin{DoxyItemize}
+\item cognome != null e non vuoto
+\end{DoxyItemize}
+\end{DoxyPrecond}
+\begin{DoxyPostcond}{Postcondizione}
+
+\begin{DoxyItemize}
+\item this.\+cognome == cognome 
+\end{DoxyItemize}
+\end{DoxyPostcond}
 \Hypertarget{classgestione_catalogo_1_1_autore_a471754fa6a2c2cf97a68f42290c6db7f}\index{gestioneCatalogo.Autore@{gestioneCatalogo.Autore}!setNomi@{setNomi}}
 \index{setNomi@{setNomi}!gestioneCatalogo.Autore@{gestioneCatalogo.Autore}}
 \doxysubsubsection{\texorpdfstring{setNomi()}{setNomi()}}
@@ -93,8 +144,25 @@ void gestione\+Catalogo.\+Autore.\+set\+Nomi (\begin{DoxyParamCaption}\item[{Str
 
 
 
-Setter per i nomi dell\textquotesingle{}autore. 
+Modifica i nomi dell\textquotesingle{}autore. 
 
+
+\begin{DoxyParams}{Parametri}
+{\em nomi} & I nuovi nomi\\
+\hline
+\end{DoxyParams}
+\begin{DoxyPrecond}{Precondizione}
+
+\begin{DoxyItemize}
+\item nomi != null
+\end{DoxyItemize}
+\end{DoxyPrecond}
+\begin{DoxyPostcond}{Postcondizione}
+
+\begin{DoxyItemize}
+\item this.\+nomi == nomi 
+\end{DoxyItemize}
+\end{DoxyPostcond}
 \Hypertarget{classgestione_catalogo_1_1_autore_ae89affa1a716806f1ef35c949ed67c1c}\index{gestioneCatalogo.Autore@{gestioneCatalogo.Autore}!toString@{toString}}
 \index{toString@{toString}!gestioneCatalogo.Autore@{gestioneCatalogo.Autore}}
 \doxysubsubsection{\texorpdfstring{toString()}{toString()}}
@@ -103,13 +171,26 @@ String gestione\+Catalogo.\+Autore.\+to\+String (\begin{DoxyParamCaption}{}{}\en
 
 
 
-Funzione per stampare le informazioni dell\textquotesingle{}autore. 
+Converte l\textquotesingle{}autore in una stringa leggibile. 
+
+Formato\+: "{}nomi,cognome"{}
 
 \begin{DoxyReturn}{Restituisce}
-String contenente i nomi dell\textquotesingle{}autore separati dal cognome grazie alla virgola 
+Stringa rappresentativa dell\textquotesingle{}autore
 \end{DoxyReturn}
+\begin{DoxyPrecond}{Precondizione}
+Nessuna precondizione
+\end{DoxyPrecond}
+\begin{DoxyPostcond}{Postcondizione}
+
+\begin{DoxyItemize}
+\item ritorno != null
+\item ritorno contiene nomi e cognome
+\item stato dell\textquotesingle{}oggetto non modificato 
+\end{DoxyItemize}
+\end{DoxyPostcond}
 
 
 La documentazione per questa classe è stata generata a partire dal seguente file\+:\begin{DoxyCompactItemize}
 \item 
-src/main/java/gestione\+Catalogo/\mbox{\hyperlink{_autore_8java}{Autore.\+java}}\end{DoxyCompactItemize}
+src/main/java/gestione\+Catalogo/Autore.\+java\end{DoxyCompactItemize}

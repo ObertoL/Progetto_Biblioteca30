@@ -1,0 +1,261 @@
+\doxysection{Riferimenti per la classe gestione\+Catalogo.\+Validatore\+Libro}
+\hypertarget{classgestione_catalogo_1_1_validatore_libro}{}\label{classgestione_catalogo_1_1_validatore_libro}\index{gestioneCatalogo.ValidatoreLibro@{gestioneCatalogo.ValidatoreLibro}}
+
+
+Validatore per gli attributi dei libri.  
+
+
+\doxysubsubsection*{Membri pubblici statici}
+\begin{DoxyCompactItemize}
+\item 
+static boolean \mbox{\hyperlink{classgestione_catalogo_1_1_validatore_libro_aed7deaada59e2ba5f9c85dfa03050656}{controllo\+ISBN}} (String isbn)
+\begin{DoxyCompactList}\small\item\em Valida un ISBN. \end{DoxyCompactList}\item 
+static boolean \mbox{\hyperlink{classgestione_catalogo_1_1_validatore_libro_a42e9787f9761404e6a5fab34db015bcb}{controllo\+Titolo}} (String titolo)
+\begin{DoxyCompactList}\small\item\em Valida un titolo di libro. \end{DoxyCompactList}\item 
+static boolean \mbox{\hyperlink{classgestione_catalogo_1_1_validatore_libro_a9afb323e66a619fd58ff884733d04843}{controllo\+Nome}} (String nome)
+\begin{DoxyCompactList}\small\item\em Valida un nome di autore. \end{DoxyCompactList}\item 
+static boolean \mbox{\hyperlink{classgestione_catalogo_1_1_validatore_libro_a1b5dc3eb5290aa5d08b9183155192fdd}{controllo\+Cognome}} (String cognome)
+\begin{DoxyCompactList}\small\item\em Valida un cognome di autore. \end{DoxyCompactList}\item 
+static boolean \mbox{\hyperlink{classgestione_catalogo_1_1_validatore_libro_a9851b9c1bd116e55bb71b08d36a52cac}{controllo\+Data}} (Local\+Date data)
+\begin{DoxyCompactList}\small\item\em Valida una data di pubblicazione. \end{DoxyCompactList}\item 
+static boolean \mbox{\hyperlink{classgestione_catalogo_1_1_validatore_libro_a351ca9f570242ff6a66bf55c9f6f34e9}{controllo\+Copie}} (String copie\+String)
+\begin{DoxyCompactList}\small\item\em Valida il numero di copie disponibili. \end{DoxyCompactList}\item 
+static boolean \mbox{\hyperlink{classgestione_catalogo_1_1_validatore_libro_ad84d0d3dd26acf219ea6f555bdcaeef0}{controllo\+Copie\+Max}} (int nuovo\+Max, int in\+Prestito)
+\begin{DoxyCompactList}\small\item\em Valida il numero massimo di copie rispetto a quelle in prestito. \end{DoxyCompactList}\end{DoxyCompactItemize}
+
+
+\doxysubsection{Descrizione dettagliata}
+Validatore per gli attributi dei libri. 
+
+Fornisce metodi statici per validare i dati relativi ai libri\+: ISBN, titolo, nomi e cognomi di autori, data di pubblicazione e copie. 
+
+\label{doc-func-members}
+\Hypertarget{classgestione_catalogo_1_1_validatore_libro_doc-func-members}
+\doxysubsection{Documentazione delle funzioni membro}
+\Hypertarget{classgestione_catalogo_1_1_validatore_libro_a1b5dc3eb5290aa5d08b9183155192fdd}\index{gestioneCatalogo.ValidatoreLibro@{gestioneCatalogo.ValidatoreLibro}!controlloCognome@{controlloCognome}}
+\index{controlloCognome@{controlloCognome}!gestioneCatalogo.ValidatoreLibro@{gestioneCatalogo.ValidatoreLibro}}
+\doxysubsubsection{\texorpdfstring{controlloCognome()}{controlloCognome()}}
+{\footnotesize\ttfamily \label{classgestione_catalogo_1_1_validatore_libro_a1b5dc3eb5290aa5d08b9183155192fdd} 
+boolean gestione\+Catalogo.\+Validatore\+Libro.\+controllo\+Cognome (\begin{DoxyParamCaption}\item[{String}]{cognome}{}\end{DoxyParamCaption})\hspace{0.3cm}{\ttfamily [inline]}, {\ttfamily [static]}}
+
+
+
+Valida un cognome di autore. 
+
+Controlla che il cognome contenga solo lettere Unicode, spazi, trattini e apostrofi.
+
+
+\begin{DoxyParams}{Parametri}
+{\em cognome} & Il cognome dell\textquotesingle{}autore da validare\\
+\hline
+\end{DoxyParams}
+\begin{DoxyReturn}{Restituisce}
+true se cognome valido, false altrimenti
+\end{DoxyReturn}
+\begin{DoxyPrecond}{Precondizione}
+Nessuna precondizione
+\end{DoxyPrecond}
+\begin{DoxyPostcond}{Postcondizione}
+
+\begin{DoxyItemize}
+\item ritorno è un booleano valido
+\item se true\+: cognome contiene solo lettere Unicode, spazi, trattini e apostrofi
+\item se false\+: cognome è null, vuoto, o contiene caratteri non consentiti 
+\end{DoxyItemize}
+\end{DoxyPostcond}
+\Hypertarget{classgestione_catalogo_1_1_validatore_libro_a351ca9f570242ff6a66bf55c9f6f34e9}\index{gestioneCatalogo.ValidatoreLibro@{gestioneCatalogo.ValidatoreLibro}!controlloCopie@{controlloCopie}}
+\index{controlloCopie@{controlloCopie}!gestioneCatalogo.ValidatoreLibro@{gestioneCatalogo.ValidatoreLibro}}
+\doxysubsubsection{\texorpdfstring{controlloCopie()}{controlloCopie()}}
+{\footnotesize\ttfamily \label{classgestione_catalogo_1_1_validatore_libro_a351ca9f570242ff6a66bf55c9f6f34e9} 
+boolean gestione\+Catalogo.\+Validatore\+Libro.\+controllo\+Copie (\begin{DoxyParamCaption}\item[{String}]{copie\+String}{}\end{DoxyParamCaption})\hspace{0.3cm}{\ttfamily [inline]}, {\ttfamily [static]}}
+
+
+
+Valida il numero di copie disponibili. 
+
+Controlla che il numero di copie sia un intero positivo.
+
+
+\begin{DoxyParams}{Parametri}
+{\em copie\+String} & Il numero di copie come stringa\\
+\hline
+\end{DoxyParams}
+\begin{DoxyReturn}{Restituisce}
+true se numero di copie valido, false altrimenti
+\end{DoxyReturn}
+\begin{DoxyPrecond}{Precondizione}
+Nessuna precondizione
+\end{DoxyPrecond}
+\begin{DoxyPostcond}{Postcondizione}
+
+\begin{DoxyItemize}
+\item ritorno è un booleano valido
+\item se true\+: copie\+String rappresenta un numero intero positivo
+\item se false\+: copie\+String è null, vuoto, non numerico, o \texorpdfstring{$<$}{<}= 0 
+\end{DoxyItemize}
+\end{DoxyPostcond}
+\Hypertarget{classgestione_catalogo_1_1_validatore_libro_ad84d0d3dd26acf219ea6f555bdcaeef0}\index{gestioneCatalogo.ValidatoreLibro@{gestioneCatalogo.ValidatoreLibro}!controlloCopieMax@{controlloCopieMax}}
+\index{controlloCopieMax@{controlloCopieMax}!gestioneCatalogo.ValidatoreLibro@{gestioneCatalogo.ValidatoreLibro}}
+\doxysubsubsection{\texorpdfstring{controlloCopieMax()}{controlloCopieMax()}}
+{\footnotesize\ttfamily \label{classgestione_catalogo_1_1_validatore_libro_ad84d0d3dd26acf219ea6f555bdcaeef0} 
+boolean gestione\+Catalogo.\+Validatore\+Libro.\+controllo\+Copie\+Max (\begin{DoxyParamCaption}\item[{int}]{nuovo\+Max}{, }\item[{int}]{in\+Prestito}{}\end{DoxyParamCaption})\hspace{0.3cm}{\ttfamily [inline]}, {\ttfamily [static]}}
+
+
+
+Valida il numero massimo di copie rispetto a quelle in prestito. 
+
+Controlla che il nuovo numero massimo di copie sia positivo e non minore delle copie già in prestito.
+
+
+\begin{DoxyParams}{Parametri}
+{\em nuovo\+Max} & Il nuovo numero massimo di copie \\
+\hline
+{\em in\+Prestito} & Il numero di copie attualmente in prestito\\
+\hline
+\end{DoxyParams}
+\begin{DoxyReturn}{Restituisce}
+true se validazione supera, false altrimenti
+\end{DoxyReturn}
+\begin{DoxyPrecond}{Precondizione}
+
+\begin{DoxyItemize}
+\item in\+Prestito \texorpdfstring{$>$}{>}= 0 (numero copie in prestito non negativo)
+\end{DoxyItemize}
+\end{DoxyPrecond}
+\begin{DoxyPostcond}{Postcondizione}
+
+\begin{DoxyItemize}
+\item ritorno è un booleano valido
+\item se true\+: nuovo\+Max \texorpdfstring{$>$}{>} 0 \&\& nuovo\+Max \texorpdfstring{$>$}{>}= in\+Prestito
+\item se false\+: nuovo\+Max \texorpdfstring{$<$}{<}= 0 \texorpdfstring{$\vert$}{|}\texorpdfstring{$\vert$}{|} nuovo\+Max \texorpdfstring{$<$}{<} in\+Prestito 
+\end{DoxyItemize}
+\end{DoxyPostcond}
+\Hypertarget{classgestione_catalogo_1_1_validatore_libro_a9851b9c1bd116e55bb71b08d36a52cac}\index{gestioneCatalogo.ValidatoreLibro@{gestioneCatalogo.ValidatoreLibro}!controlloData@{controlloData}}
+\index{controlloData@{controlloData}!gestioneCatalogo.ValidatoreLibro@{gestioneCatalogo.ValidatoreLibro}}
+\doxysubsubsection{\texorpdfstring{controlloData()}{controlloData()}}
+{\footnotesize\ttfamily \label{classgestione_catalogo_1_1_validatore_libro_a9851b9c1bd116e55bb71b08d36a52cac} 
+boolean gestione\+Catalogo.\+Validatore\+Libro.\+controllo\+Data (\begin{DoxyParamCaption}\item[{Local\+Date}]{data}{}\end{DoxyParamCaption})\hspace{0.3cm}{\ttfamily [inline]}, {\ttfamily [static]}}
+
+
+
+Valida una data di pubblicazione. 
+
+Controlla che la data non sia null e non sia nel futuro.
+
+
+\begin{DoxyParams}{Parametri}
+{\em data} & La data da validare\\
+\hline
+\end{DoxyParams}
+\begin{DoxyReturn}{Restituisce}
+true se data valida, false altrimenti
+\end{DoxyReturn}
+\begin{DoxyPrecond}{Precondizione}
+Nessuna precondizione
+\end{DoxyPrecond}
+\begin{DoxyPostcond}{Postcondizione}
+
+\begin{DoxyItemize}
+\item ritorno è un booleano valido
+\item se true\+: data != null \&\& data \texorpdfstring{$<$}{<}= oggi
+\item se false\+: data è null o nel futuro 
+\end{DoxyItemize}
+\end{DoxyPostcond}
+\Hypertarget{classgestione_catalogo_1_1_validatore_libro_aed7deaada59e2ba5f9c85dfa03050656}\index{gestioneCatalogo.ValidatoreLibro@{gestioneCatalogo.ValidatoreLibro}!controlloISBN@{controlloISBN}}
+\index{controlloISBN@{controlloISBN}!gestioneCatalogo.ValidatoreLibro@{gestioneCatalogo.ValidatoreLibro}}
+\doxysubsubsection{\texorpdfstring{controlloISBN()}{controlloISBN()}}
+{\footnotesize\ttfamily \label{classgestione_catalogo_1_1_validatore_libro_aed7deaada59e2ba5f9c85dfa03050656} 
+boolean gestione\+Catalogo.\+Validatore\+Libro.\+controllo\+ISBN (\begin{DoxyParamCaption}\item[{String}]{isbn}{}\end{DoxyParamCaption})\hspace{0.3cm}{\ttfamily [inline]}, {\ttfamily [static]}}
+
+
+
+Valida un ISBN. 
+
+Controlla che l\textquotesingle{}ISBN sia nel formato corretto (978 o 979 seguito da 10 cifre). Accetta ISBN con o senza trattini e spazi.
+
+
+\begin{DoxyParams}{Parametri}
+{\em isbn} & L\textquotesingle{}ISBN da validare\\
+\hline
+\end{DoxyParams}
+\begin{DoxyReturn}{Restituisce}
+true se ISBN valido, false altrimenti
+\end{DoxyReturn}
+\begin{DoxyPrecond}{Precondizione}
+Nessuna precondizione
+\end{DoxyPrecond}
+\begin{DoxyPostcond}{Postcondizione}
+
+\begin{DoxyItemize}
+\item ritorno è un booleano valido
+\item se true\+: ISBN inizia con 978 o 979 e ha 10 cifre aggiuntive
+\item se false\+: ISBN è null, vuoto, o non rispetta il formato 
+\end{DoxyItemize}
+\end{DoxyPostcond}
+\Hypertarget{classgestione_catalogo_1_1_validatore_libro_a9afb323e66a619fd58ff884733d04843}\index{gestioneCatalogo.ValidatoreLibro@{gestioneCatalogo.ValidatoreLibro}!controlloNome@{controlloNome}}
+\index{controlloNome@{controlloNome}!gestioneCatalogo.ValidatoreLibro@{gestioneCatalogo.ValidatoreLibro}}
+\doxysubsubsection{\texorpdfstring{controlloNome()}{controlloNome()}}
+{\footnotesize\ttfamily \label{classgestione_catalogo_1_1_validatore_libro_a9afb323e66a619fd58ff884733d04843} 
+boolean gestione\+Catalogo.\+Validatore\+Libro.\+controllo\+Nome (\begin{DoxyParamCaption}\item[{String}]{nome}{}\end{DoxyParamCaption})\hspace{0.3cm}{\ttfamily [inline]}, {\ttfamily [static]}}
+
+
+
+Valida un nome di autore. 
+
+Controlla che il nome contnga solo lettere Unicode, spazi, trattini e apostrofi.
+
+
+\begin{DoxyParams}{Parametri}
+{\em nome} & Il nome dell\textquotesingle{}autore da validare\\
+\hline
+\end{DoxyParams}
+\begin{DoxyReturn}{Restituisce}
+true se nome valido, false altrimenti
+\end{DoxyReturn}
+\begin{DoxyPrecond}{Precondizione}
+Nessuna precondizione
+\end{DoxyPrecond}
+\begin{DoxyPostcond}{Postcondizione}
+
+\begin{DoxyItemize}
+\item ritorno è un booleano valido
+\item se true\+: nome contiene solo lettere Unicode, spazi, trattini e apostrofi
+\item se false\+: nome è null, vuoto, o contiene caratteri non consntiti 
+\end{DoxyItemize}
+\end{DoxyPostcond}
+\Hypertarget{classgestione_catalogo_1_1_validatore_libro_a42e9787f9761404e6a5fab34db015bcb}\index{gestioneCatalogo.ValidatoreLibro@{gestioneCatalogo.ValidatoreLibro}!controlloTitolo@{controlloTitolo}}
+\index{controlloTitolo@{controlloTitolo}!gestioneCatalogo.ValidatoreLibro@{gestioneCatalogo.ValidatoreLibro}}
+\doxysubsubsection{\texorpdfstring{controlloTitolo()}{controlloTitolo()}}
+{\footnotesize\ttfamily \label{classgestione_catalogo_1_1_validatore_libro_a42e9787f9761404e6a5fab34db015bcb} 
+boolean gestione\+Catalogo.\+Validatore\+Libro.\+controllo\+Titolo (\begin{DoxyParamCaption}\item[{String}]{titolo}{}\end{DoxyParamCaption})\hspace{0.3cm}{\ttfamily [inline]}, {\ttfamily [static]}}
+
+
+
+Valida un titolo di libro. 
+
+Controlla che il titolo non sia null o vuoto.
+
+
+\begin{DoxyParams}{Parametri}
+{\em titolo} & Il titolo da validare\\
+\hline
+\end{DoxyParams}
+\begin{DoxyReturn}{Restituisce}
+true se titolo valido, false altrimenti
+\end{DoxyReturn}
+\begin{DoxyPrecond}{Precondizione}
+Nessuna precondizione
+\end{DoxyPrecond}
+\begin{DoxyPostcond}{Postcondizione}
+
+\begin{DoxyItemize}
+\item ritorno è un booleano valido
+\item se true\+: titolo != null \&\& !titolo.trim().is\+Empty()
+\item se false\+: titolo è null o vuoto dopo trim() 
+\end{DoxyItemize}
+\end{DoxyPostcond}
+
+
+La documentazione per questa classe è stata generata a partire dal seguente file\+:\begin{DoxyCompactItemize}
+\item 
+src/main/java/gestione\+Catalogo/Validatore\+Libro.\+java\end{DoxyCompactItemize}

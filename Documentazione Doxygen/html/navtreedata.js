@@ -24,29 +24,22 @@
 */
 var NAVTREE =
 [
-  [ "Progetto Gestione di una biblioteca", "index.html", [
-    [ "Namespace", "namespaces.html", [
-      [ "Lista dei namespace", "namespaces.html", "namespaces_dup" ]
-    ] ],
+  [ "Progetto gestione prestiti biblioteca", "index.html", [
     [ "Classi", "annotated.html", [
       [ "Elenco dei tipi composti", "annotated.html", "annotated_dup" ],
       [ "Indice dei tipi composti", "classes.html", null ],
       [ "Gerarchia delle classi", "hierarchy.html", "hierarchy" ],
       [ "Membri dei composti", "functions.html", [
         [ "Tutto", "functions.html", null ],
-        [ "Funzioni", "functions_func.html", null ],
-        [ "Variabili", "functions_vars.html", null ]
+        [ "Funzioni", "functions_func.html", null ]
       ] ]
-    ] ],
-    [ "File", "files.html", [
-      [ "Elenco dei file", "files.html", "files_dup" ]
     ] ]
   ] ]
 ];
 
 var NAVTREEINDEX =
 [
-"_app_8java.html"
+"annotated.html"
 ];
 
 var SYNCONMSG = 'cliccare per disabilitare la sincronizzazione del pannello';

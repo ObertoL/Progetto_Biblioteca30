@@ -1,5 +1,10 @@
 \doxysection{Riferimenti per la classe gestione\+Studenti.\+Studente}
 \hypertarget{classgestione_studenti_1_1_studente}{}\label{classgestione_studenti_1_1_studente}\index{gestioneStudenti.Studente@{gestioneStudenti.Studente}}
+
+
+Rappresenta uno studente con i suoi dati e prestiti associati.  
+
+
 Diagramma delle classi per gestione\+Studenti.\+Studente\begin{figure}[H]
 \begin{center}
 \leavevmode
@@ -9,65 +14,159 @@ Diagramma delle classi per gestione\+Studenti.\+Studente\begin{figure}[H]
 \doxysubsubsection*{Membri pubblici}
 \begin{DoxyCompactItemize}
 \item 
-\mbox{\hyperlink{classgestione_studenti_1_1_studente_a760bf6fb2c7cfa1596dae05c5d0312fe}{Studente}} (String matricola, String nome, String cognome, String email, Hash\+Map$<$ String, Local\+Date $>$ libri\+In\+Prestito)
-\item 
+\mbox{\hyperlink{classgestione_studenti_1_1_studente_a4fe5a3ff8c783ef9b386371c74514f17}{Studente}} (String matricola, String nome, String cognome, String email)
+\begin{DoxyCompactList}\small\item\em Crea un nuovo studente con i dati forniti. \end{DoxyCompactList}\item 
 String \mbox{\hyperlink{classgestione_studenti_1_1_studente_a708cd98649a1dd8d0875c741d50fecce}{get\+Matricola}} ()
-\begin{DoxyCompactList}\small\item\em Funziona che restituisce la matricola di uno studente sotto forma di String. \end{DoxyCompactList}\item 
+\begin{DoxyCompactList}\small\item\em Ritorna la matricola dello studente. \end{DoxyCompactList}\item 
 String \mbox{\hyperlink{classgestione_studenti_1_1_studente_aef6aa331a46c1b7a0b93d3958466c48a}{get\+Nome}} ()
-\begin{DoxyCompactList}\small\item\em Funziona che restituisce il nome di uno studente sotto forma di String. \end{DoxyCompactList}\item 
+\begin{DoxyCompactList}\small\item\em Ritorna il nome dello studente. \end{DoxyCompactList}\item 
 String \mbox{\hyperlink{classgestione_studenti_1_1_studente_aada64e6e1af37b98f123f0d646549c84}{get\+Cognome}} ()
-\begin{DoxyCompactList}\small\item\em Funziona che restituisce il cognome di uno studente sotto forma di String. \end{DoxyCompactList}\item 
+\begin{DoxyCompactList}\small\item\em Ritorna il cognome dello studente. \end{DoxyCompactList}\item 
 String \mbox{\hyperlink{classgestione_studenti_1_1_studente_a944cece511b7092209beaf480be7e528}{get\+Email}} ()
-\begin{DoxyCompactList}\small\item\em Funziona che restituisce l\textquotesingle{}e-\/mail di uno studente sotto forma di String. \end{DoxyCompactList}\end{DoxyCompactItemize}
-\textbf{ }\par
-\begin{DoxyCompactItemize}
-\item 
-Hash\+Map$<$ String, Local\+Date $>$ \mbox{\hyperlink{classgestione_studenti_1_1_studente_afb643777bf6ca639d4bb878b748edcee}{get\+Libri\+In\+Prestito}} ()
-\begin{DoxyCompactList}\small\item\em Funziona che restituisce la lista dei libri in prestito registrati a nome dello studente. \end{DoxyCompactList}\item 
+\begin{DoxyCompactList}\small\item\em Ritorna l\textquotesingle{}email dello studente. \end{DoxyCompactList}\item 
+List$<$ \mbox{\hyperlink{classgestione_prestiti_1_1_prestito}{Prestito}} $>$ \mbox{\hyperlink{classgestione_studenti_1_1_studente_a1f39a06c6abe7e8831d816fa1719a172}{get\+Prestiti}} ()
+\begin{DoxyCompactList}\small\item\em Ritorna la lista dei prestiti dello studente. \end{DoxyCompactList}\item 
 void \mbox{\hyperlink{classgestione_studenti_1_1_studente_a217c61a38b4910df6fe23d450ea98a52}{set\+Matricola}} (String matricola)
-\begin{DoxyCompactList}\small\item\em Funzione che assegna all\textquotesingle{}attributo di nome matricola il valore passato come parametro. \end{DoxyCompactList}\item 
+\begin{DoxyCompactList}\small\item\em Modifica la matricola dello studente. \end{DoxyCompactList}\item 
 void \mbox{\hyperlink{classgestione_studenti_1_1_studente_af0ed2da6fb18f8d261cf2296e5835f26}{set\+Nome}} (String nome)
-\begin{DoxyCompactList}\small\item\em Funzione che assegna all\textquotesingle{}attributo di nome nome il valore passato come parametro. \end{DoxyCompactList}\item 
+\begin{DoxyCompactList}\small\item\em Modifica il nome dello studente. \end{DoxyCompactList}\item 
 void \mbox{\hyperlink{classgestione_studenti_1_1_studente_aa6d793ab2f2d255738f3f841715baf9f}{set\+Cognome}} (String cognome)
-\begin{DoxyCompactList}\small\item\em Funzione che assegna all\textquotesingle{}attributo di nome cognome il valore passato come parametro. \end{DoxyCompactList}\item 
+\begin{DoxyCompactList}\small\item\em Modifica il cognome dello studente. \end{DoxyCompactList}\item 
 void \mbox{\hyperlink{classgestione_studenti_1_1_studente_a0e2216cd79afd094b8c854eaa59c47e1}{set\+Email}} (String email)
-\begin{DoxyCompactList}\small\item\em Funzione che assegna all\textquotesingle{}attributo di nome e-\/mail il valore passato come parametro. \end{DoxyCompactList}\item 
-void \mbox{\hyperlink{classgestione_studenti_1_1_studente_a0a5765a2c56f6ddd7ad7c1412240d42a}{set\+Libri\+In\+Prestito}} (Hash\+Map$<$ String, Local\+Date $>$ libri\+In\+Prestito)
-\begin{DoxyCompactList}\small\item\em Funzione che assegna all\textquotesingle{}attributo di tipo Array\+List di nome libri\+In\+Prestito il valore passato come parametro. \end{DoxyCompactList}\item 
-int \mbox{\hyperlink{classgestione_studenti_1_1_studente_a07a292a6d9570e6ca1349dd9b6983a50}{compare\+To}} (Object obj)
-\begin{DoxyCompactList}\small\item\em Funzione per confrontare gli oggetti \doxylink{classgestione_studenti_1_1_studente}{Studente}. \end{DoxyCompactList}\item 
+\begin{DoxyCompactList}\small\item\em Modifica l\textquotesingle{}email dello studente. \end{DoxyCompactList}\item 
+void \mbox{\hyperlink{classgestione_studenti_1_1_studente_aa88b2cd58e2c650da52b32fde6dec2cc}{aggiungi\+Prestito}} (\mbox{\hyperlink{classgestione_prestiti_1_1_prestito}{Prestito}} prestito)
+\begin{DoxyCompactList}\small\item\em Aggiunge un prestito alla lista dello studente. \end{DoxyCompactList}\item 
+void \mbox{\hyperlink{classgestione_studenti_1_1_studente_aa9853498bdb604b9e864dc47085c1fdc}{rimuovi\+Prestito}} (\mbox{\hyperlink{classgestione_prestiti_1_1_prestito}{Prestito}} prestito)
+\begin{DoxyCompactList}\small\item\em Rimuove un prestito dalla lista dello studente. \end{DoxyCompactList}\item 
+int \mbox{\hyperlink{classgestione_studenti_1_1_studente_a8c64de55e401714471d88e0857c35eb1}{compare\+To}} (\mbox{\hyperlink{classgestione_studenti_1_1_studente}{Studente}} s)
+\begin{DoxyCompactList}\small\item\em Confronta due studenti per ordinamento. \end{DoxyCompactList}\item 
 String \mbox{\hyperlink{classgestione_studenti_1_1_studente_aaa3c11358498e07ecdac4d171a5e5ad6}{to\+String}} ()
-\begin{DoxyCompactList}\small\item\em Funzione per mostrare come String le informazioni dello studente. \end{DoxyCompactList}\end{DoxyCompactItemize}
-
+\begin{DoxyCompactList}\small\item\em Converte lo studente in una stringa leggibile. \end{DoxyCompactList}\end{DoxyCompactItemize}
 
 
 \doxysubsection{Descrizione dettagliata}
-Classe che gestisce le informazioni degli studenti 
+Rappresenta uno studente con i suoi dati e prestiti associati. 
+
+Questa classe modella uno studente con attributi fondamentali (matricola, nome, cognome, email) e gestisce una lista di prestiti associati. Implementa Comparable per permettere ordinamento per cognome e nome. 
 
 \label{doc-constructors}
 \Hypertarget{classgestione_studenti_1_1_studente_doc-constructors}
 \doxysubsection{Documentazione dei costruttori e dei distruttori}
-\Hypertarget{classgestione_studenti_1_1_studente_a760bf6fb2c7cfa1596dae05c5d0312fe}\index{gestioneStudenti.Studente@{gestioneStudenti.Studente}!Studente@{Studente}}
+\Hypertarget{classgestione_studenti_1_1_studente_a4fe5a3ff8c783ef9b386371c74514f17}\index{gestioneStudenti.Studente@{gestioneStudenti.Studente}!Studente@{Studente}}
 \index{Studente@{Studente}!gestioneStudenti.Studente@{gestioneStudenti.Studente}}
 \doxysubsubsection{\texorpdfstring{Studente()}{Studente()}}
-{\footnotesize\ttfamily \label{classgestione_studenti_1_1_studente_a760bf6fb2c7cfa1596dae05c5d0312fe} 
-gestione\+Studenti.\+Studente.\+Studente (\begin{DoxyParamCaption}\item[{String}]{matricola}{, }\item[{String}]{nome}{, }\item[{String}]{cognome}{, }\item[{String}]{email}{, }\item[{Hash\+Map$<$ String, Local\+Date $>$}]{libri\+In\+Prestito}{}\end{DoxyParamCaption})\hspace{0.3cm}{\ttfamily [inline]}}
+{\footnotesize\ttfamily \label{classgestione_studenti_1_1_studente_a4fe5a3ff8c783ef9b386371c74514f17} 
+gestione\+Studenti.\+Studente.\+Studente (\begin{DoxyParamCaption}\item[{String}]{matricola}{, }\item[{String}]{nome}{, }\item[{String}]{cognome}{, }\item[{String}]{email}{}\end{DoxyParamCaption})\hspace{0.3cm}{\ttfamily [inline]}}
 
-Costruttore dell\textquotesingle{}oggetto della classe \doxylink{classgestione_studenti_1_1_studente}{Studente} 
+
+
+Crea un nuovo studente con i dati forniti. 
+
+Inizializza uno studente con i quattro attributi fondamentali e crea una lista vuota di prestiti.
+
+
+\begin{DoxyParams}{Parametri}
+{\em matricola} & La matricola dello studente (8 cifre) \\
+\hline
+{\em nome} & Il nome dello studente (solo lettere Unicode, spazi, trattini) \\
+\hline
+{\em cognome} & Il cognome dello studente (solo lettere Unicode, spazi, trattini) \\
+\hline
+{\em email} & L\textquotesingle{}email dello studente (formato\+: \href{mailto:nome@dominio.estensione}{\texttt{nome@dominio.\+estensione}})\\
+\hline
+\end{DoxyParams}
+\begin{DoxyPrecond}{Precondizione}
+
+\begin{DoxyItemize}
+\item matricola != null \&\& valida secondo \doxylink{classgestione_studenti_1_1_validatore_studente}{Validatore\+Studente}
+\item nome != null \&\& valido secondo \doxylink{classgestione_studenti_1_1_validatore_studente}{Validatore\+Studente}
+\item cognome != null \&\& valido secondo \doxylink{classgestione_studenti_1_1_validatore_studente}{Validatore\+Studente}
+\item email != null \&\& valida secondo \doxylink{classgestione_studenti_1_1_validatore_studente}{Validatore\+Studente}
+\end{DoxyItemize}
+\end{DoxyPrecond}
+\begin{DoxyPostcond}{Postcondizione}
+
+\begin{DoxyItemize}
+\item this.\+matricola == matricola
+\item this.\+nome == nome
+\item this.\+cognome == cognome
+\item this.\+email == email
+\item prestiti != null e vuota 
+\end{DoxyItemize}
+\end{DoxyPostcond}
+
 
 \label{doc-func-members}
 \Hypertarget{classgestione_studenti_1_1_studente_doc-func-members}
 \doxysubsection{Documentazione delle funzioni membro}
-\Hypertarget{classgestione_studenti_1_1_studente_a07a292a6d9570e6ca1349dd9b6983a50}\index{gestioneStudenti.Studente@{gestioneStudenti.Studente}!compareTo@{compareTo}}
+\Hypertarget{classgestione_studenti_1_1_studente_aa88b2cd58e2c650da52b32fde6dec2cc}\index{gestioneStudenti.Studente@{gestioneStudenti.Studente}!aggiungiPrestito@{aggiungiPrestito}}
+\index{aggiungiPrestito@{aggiungiPrestito}!gestioneStudenti.Studente@{gestioneStudenti.Studente}}
+\doxysubsubsection{\texorpdfstring{aggiungiPrestito()}{aggiungiPrestito()}}
+{\footnotesize\ttfamily \label{classgestione_studenti_1_1_studente_aa88b2cd58e2c650da52b32fde6dec2cc} 
+void gestione\+Studenti.\+Studente.\+aggiungi\+Prestito (\begin{DoxyParamCaption}\item[{\mbox{\hyperlink{classgestione_prestiti_1_1_prestito}{Prestito}}}]{prestito}{}\end{DoxyParamCaption})\hspace{0.3cm}{\ttfamily [inline]}}
+
+
+
+Aggiunge un prestito alla lista dello studente. 
+
+
+\begin{DoxyParams}{Parametri}
+{\em prestito} & Il prestito da aggiungere\\
+\hline
+\end{DoxyParams}
+\begin{DoxyPrecond}{Precondizione}
+
+\begin{DoxyItemize}
+\item prestito != null
+\item prestito non già presente nella lista
+\end{DoxyItemize}
+\end{DoxyPrecond}
+\begin{DoxyPostcond}{Postcondizione}
+
+\begin{DoxyItemize}
+\item prestiti.\+contains(prestito) == true
+\item prestiti.\+size() == size\+\_\+precedente + 1 
+\end{DoxyItemize}
+\end{DoxyPostcond}
+\Hypertarget{classgestione_studenti_1_1_studente_a8c64de55e401714471d88e0857c35eb1}\index{gestioneStudenti.Studente@{gestioneStudenti.Studente}!compareTo@{compareTo}}
 \index{compareTo@{compareTo}!gestioneStudenti.Studente@{gestioneStudenti.Studente}}
 \doxysubsubsection{\texorpdfstring{compareTo()}{compareTo()}}
-{\footnotesize\ttfamily \label{classgestione_studenti_1_1_studente_a07a292a6d9570e6ca1349dd9b6983a50} 
-int gestione\+Studenti.\+Studente.\+compare\+To (\begin{DoxyParamCaption}\item[{Object}]{obj}{}\end{DoxyParamCaption})\hspace{0.3cm}{\ttfamily [inline]}}
+{\footnotesize\ttfamily \label{classgestione_studenti_1_1_studente_a8c64de55e401714471d88e0857c35eb1} 
+int gestione\+Studenti.\+Studente.\+compare\+To (\begin{DoxyParamCaption}\item[{\mbox{\hyperlink{classgestione_studenti_1_1_studente}{Studente}}}]{s}{}\end{DoxyParamCaption})\hspace{0.3cm}{\ttfamily [inline]}}
 
 
 
-Funzione per confrontare gli oggetti \doxylink{classgestione_studenti_1_1_studente}{Studente}. 
+Confronta due studenti per ordinamento. 
 
+Ordina prima per cognome, poi per nome (entrambi case-\/insensitive).
+
+
+\begin{DoxyParams}{Parametri}
+{\em s} & Lo studente con cui confrontare\\
+\hline
+\end{DoxyParams}
+\begin{DoxyReturn}{Restituisce}
+
+\begin{DoxyItemize}
+\item negativo se this \texorpdfstring{$<$}{<} s
+\item zero se this == s
+\item positivo se this \texorpdfstring{$>$}{>} s
+\end{DoxyItemize}
+\end{DoxyReturn}
+\begin{DoxyPrecond}{Precondizione}
+
+\begin{DoxyItemize}
+\item s != null
+\item s è uno \doxylink{classgestione_studenti_1_1_studente}{Studente} valido
+\end{DoxyItemize}
+\end{DoxyPrecond}
+\begin{DoxyPostcond}{Postcondizione}
+
+\begin{DoxyItemize}
+\item ritorno è -\/1, 0, o 1
+\item stato dell\textquotesingle{}oggetto non modificato 
+\end{DoxyItemize}
+\end{DoxyPostcond}
 \Hypertarget{classgestione_studenti_1_1_studente_aada64e6e1af37b98f123f0d646549c84}\index{gestioneStudenti.Studente@{gestioneStudenti.Studente}!getCognome@{getCognome}}
 \index{getCognome@{getCognome}!gestioneStudenti.Studente@{gestioneStudenti.Studente}}
 \doxysubsubsection{\texorpdfstring{getCognome()}{getCognome()}}
@@ -76,11 +175,20 @@ String gestione\+Studenti.\+Studente.\+get\+Cognome (\begin{DoxyParamCaption}{}{
 
 
 
-Funziona che restituisce il cognome di uno studente sotto forma di String. 
+Ritorna il cognome dello studente. 
 
 \begin{DoxyReturn}{Restituisce}
-Il cognome dello studente in formato String 
+Il cognome dello studente
 \end{DoxyReturn}
+\begin{DoxyPrecond}{Precondizione}
+Nessuna precondizione
+\end{DoxyPrecond}
+\begin{DoxyPostcond}{Postcondizione}
+
+\begin{DoxyItemize}
+\item ritorno != null 
+\end{DoxyItemize}
+\end{DoxyPostcond}
 \Hypertarget{classgestione_studenti_1_1_studente_a944cece511b7092209beaf480be7e528}\index{gestioneStudenti.Studente@{gestioneStudenti.Studente}!getEmail@{getEmail}}
 \index{getEmail@{getEmail}!gestioneStudenti.Studente@{gestioneStudenti.Studente}}
 \doxysubsubsection{\texorpdfstring{getEmail()}{getEmail()}}
@@ -89,24 +197,20 @@ String gestione\+Studenti.\+Studente.\+get\+Email (\begin{DoxyParamCaption}{}{}\
 
 
 
-Funziona che restituisce l\textquotesingle{}e-\/mail di uno studente sotto forma di String. 
+Ritorna l\textquotesingle{}email dello studente. 
 
 \begin{DoxyReturn}{Restituisce}
-L\textquotesingle{}e-\/mail dello studente in formato String 
+L\textquotesingle{}email dello studente
 \end{DoxyReturn}
-\Hypertarget{classgestione_studenti_1_1_studente_afb643777bf6ca639d4bb878b748edcee}\index{gestioneStudenti.Studente@{gestioneStudenti.Studente}!getLibriInPrestito@{getLibriInPrestito}}
-\index{getLibriInPrestito@{getLibriInPrestito}!gestioneStudenti.Studente@{gestioneStudenti.Studente}}
-\doxysubsubsection{\texorpdfstring{getLibriInPrestito()}{getLibriInPrestito()}}
-{\footnotesize\ttfamily \label{classgestione_studenti_1_1_studente_afb643777bf6ca639d4bb878b748edcee} 
-Hash\+Map$<$ String, Local\+Date $>$ gestione\+Studenti.\+Studente.\+get\+Libri\+In\+Prestito (\begin{DoxyParamCaption}{}{}\end{DoxyParamCaption})\hspace{0.3cm}{\ttfamily [inline]}}
+\begin{DoxyPrecond}{Precondizione}
+Nessuna precondizione
+\end{DoxyPrecond}
+\begin{DoxyPostcond}{Postcondizione}
 
-
-
-Funziona che restituisce la lista dei libri in prestito registrati a nome dello studente. 
-
-\begin{DoxyReturn}{Restituisce}
-La lista dei libri in prestito registrati a nome dello studente in formato Array\+List\texorpdfstring{$<$}{<}link \doxylink{classgestione_catalogo_1_1_libro}{Libro}\}\texorpdfstring{$>$}{>} 
-\end{DoxyReturn}
+\begin{DoxyItemize}
+\item ritorno != null 
+\end{DoxyItemize}
+\end{DoxyPostcond}
 \Hypertarget{classgestione_studenti_1_1_studente_a708cd98649a1dd8d0875c741d50fecce}\index{gestioneStudenti.Studente@{gestioneStudenti.Studente}!getMatricola@{getMatricola}}
 \index{getMatricola@{getMatricola}!gestioneStudenti.Studente@{gestioneStudenti.Studente}}
 \doxysubsubsection{\texorpdfstring{getMatricola()}{getMatricola()}}
@@ -115,11 +219,20 @@ String gestione\+Studenti.\+Studente.\+get\+Matricola (\begin{DoxyParamCaption}{
 
 
 
-Funziona che restituisce la matricola di uno studente sotto forma di String. 
+Ritorna la matricola dello studente. 
 
 \begin{DoxyReturn}{Restituisce}
-La matricola dello studente in formato String 
+La matricola (8 cifre numeriche)
 \end{DoxyReturn}
+\begin{DoxyPrecond}{Precondizione}
+Nessuna precondizione
+\end{DoxyPrecond}
+\begin{DoxyPostcond}{Postcondizione}
+
+\begin{DoxyItemize}
+\item ritorno != null 
+\end{DoxyItemize}
+\end{DoxyPostcond}
 \Hypertarget{classgestione_studenti_1_1_studente_aef6aa331a46c1b7a0b93d3958466c48a}\index{gestioneStudenti.Studente@{gestioneStudenti.Studente}!getNome@{getNome}}
 \index{getNome@{getNome}!gestioneStudenti.Studente@{gestioneStudenti.Studente}}
 \doxysubsubsection{\texorpdfstring{getNome()}{getNome()}}
@@ -128,11 +241,75 @@ String gestione\+Studenti.\+Studente.\+get\+Nome (\begin{DoxyParamCaption}{}{}\e
 
 
 
-Funziona che restituisce il nome di uno studente sotto forma di String. 
+Ritorna il nome dello studente. 
 
 \begin{DoxyReturn}{Restituisce}
-Il nome dello studente in formato String 
+Il nome dello studente
 \end{DoxyReturn}
+\begin{DoxyPrecond}{Precondizione}
+Nessuna precondizione
+\end{DoxyPrecond}
+\begin{DoxyPostcond}{Postcondizione}
+
+\begin{DoxyItemize}
+\item ritorno != null 
+\end{DoxyItemize}
+\end{DoxyPostcond}
+\Hypertarget{classgestione_studenti_1_1_studente_a1f39a06c6abe7e8831d816fa1719a172}\index{gestioneStudenti.Studente@{gestioneStudenti.Studente}!getPrestiti@{getPrestiti}}
+\index{getPrestiti@{getPrestiti}!gestioneStudenti.Studente@{gestioneStudenti.Studente}}
+\doxysubsubsection{\texorpdfstring{getPrestiti()}{getPrestiti()}}
+{\footnotesize\ttfamily \label{classgestione_studenti_1_1_studente_a1f39a06c6abe7e8831d816fa1719a172} 
+List$<$ \mbox{\hyperlink{classgestione_prestiti_1_1_prestito}{Prestito}} $>$ gestione\+Studenti.\+Studente.\+get\+Prestiti (\begin{DoxyParamCaption}{}{}\end{DoxyParamCaption})\hspace{0.3cm}{\ttfamily [inline]}}
+
+
+
+Ritorna la lista dei prestiti dello studente. 
+
+Ritorna una copia della lista per evitare modifiche non controllate dall\textquotesingle{}esterno.
+
+\begin{DoxyReturn}{Restituisce}
+Lista dei prestiti (può essere vuota)
+\end{DoxyReturn}
+\begin{DoxyPrecond}{Precondizione}
+Nessuna precondizione
+\end{DoxyPrecond}
+\begin{DoxyPostcond}{Postcondizione}
+
+\begin{DoxyItemize}
+\item ritorno != null
+\item nessun elemento null nella lista
+\item stato dell\textquotesingle{}oggetto non modificato 
+\end{DoxyItemize}
+\end{DoxyPostcond}
+\Hypertarget{classgestione_studenti_1_1_studente_aa9853498bdb604b9e864dc47085c1fdc}\index{gestioneStudenti.Studente@{gestioneStudenti.Studente}!rimuoviPrestito@{rimuoviPrestito}}
+\index{rimuoviPrestito@{rimuoviPrestito}!gestioneStudenti.Studente@{gestioneStudenti.Studente}}
+\doxysubsubsection{\texorpdfstring{rimuoviPrestito()}{rimuoviPrestito()}}
+{\footnotesize\ttfamily \label{classgestione_studenti_1_1_studente_aa9853498bdb604b9e864dc47085c1fdc} 
+void gestione\+Studenti.\+Studente.\+rimuovi\+Prestito (\begin{DoxyParamCaption}\item[{\mbox{\hyperlink{classgestione_prestiti_1_1_prestito}{Prestito}}}]{prestito}{}\end{DoxyParamCaption})\hspace{0.3cm}{\ttfamily [inline]}}
+
+
+
+Rimuove un prestito dalla lista dello studente. 
+
+
+\begin{DoxyParams}{Parametri}
+{\em prestito} & Il prestito da rimuovere\\
+\hline
+\end{DoxyParams}
+\begin{DoxyPrecond}{Precondizione}
+
+\begin{DoxyItemize}
+\item prestito != null
+\item prestito presente nella lista
+\end{DoxyItemize}
+\end{DoxyPrecond}
+\begin{DoxyPostcond}{Postcondizione}
+
+\begin{DoxyItemize}
+\item prestiti.\+contains(prestito) == false
+\item prestiti.\+size() == size\+\_\+precedente -\/ 1 
+\end{DoxyItemize}
+\end{DoxyPostcond}
 \Hypertarget{classgestione_studenti_1_1_studente_aa6d793ab2f2d255738f3f841715baf9f}\index{gestioneStudenti.Studente@{gestioneStudenti.Studente}!setCognome@{setCognome}}
 \index{setCognome@{setCognome}!gestioneStudenti.Studente@{gestioneStudenti.Studente}}
 \doxysubsubsection{\texorpdfstring{setCognome()}{setCognome()}}
@@ -141,13 +318,25 @@ void gestione\+Studenti.\+Studente.\+set\+Cognome (\begin{DoxyParamCaption}\item
 
 
 
-Funzione che assegna all\textquotesingle{}attributo di nome cognome il valore passato come parametro. 
+Modifica il cognome dello studente. 
 
 
-\begin{DoxyParams}[1]{Parametri}
-\mbox{\texttt{in}}  & {\em cognome} & Rappresenta il valore che deve assumere il cognome dello \doxylink{classgestione_studenti_1_1_studente}{Studente} \\
+\begin{DoxyParams}{Parametri}
+{\em cognome} & Il nuovo cognome\\
 \hline
 \end{DoxyParams}
+\begin{DoxyPrecond}{Precondizione}
+
+\begin{DoxyItemize}
+\item cognome != null
+\end{DoxyItemize}
+\end{DoxyPrecond}
+\begin{DoxyPostcond}{Postcondizione}
+
+\begin{DoxyItemize}
+\item this.\+cognome == cognome 
+\end{DoxyItemize}
+\end{DoxyPostcond}
 \Hypertarget{classgestione_studenti_1_1_studente_a0e2216cd79afd094b8c854eaa59c47e1}\index{gestioneStudenti.Studente@{gestioneStudenti.Studente}!setEmail@{setEmail}}
 \index{setEmail@{setEmail}!gestioneStudenti.Studente@{gestioneStudenti.Studente}}
 \doxysubsubsection{\texorpdfstring{setEmail()}{setEmail()}}
@@ -156,28 +345,25 @@ void gestione\+Studenti.\+Studente.\+set\+Email (\begin{DoxyParamCaption}\item[{
 
 
 
-Funzione che assegna all\textquotesingle{}attributo di nome e-\/mail il valore passato come parametro. 
+Modifica l\textquotesingle{}email dello studente. 
 
 
-\begin{DoxyParams}[1]{Parametri}
-\mbox{\texttt{in}}  & {\em e-\/mail} & Rappresenta il valore che deve assumere l\textquotesingle{}e-\/mail dello \doxylink{classgestione_studenti_1_1_studente}{Studente} \\
+\begin{DoxyParams}{Parametri}
+{\em email} & La nuova email\\
 \hline
 \end{DoxyParams}
-\Hypertarget{classgestione_studenti_1_1_studente_a0a5765a2c56f6ddd7ad7c1412240d42a}\index{gestioneStudenti.Studente@{gestioneStudenti.Studente}!setLibriInPrestito@{setLibriInPrestito}}
-\index{setLibriInPrestito@{setLibriInPrestito}!gestioneStudenti.Studente@{gestioneStudenti.Studente}}
-\doxysubsubsection{\texorpdfstring{setLibriInPrestito()}{setLibriInPrestito()}}
-{\footnotesize\ttfamily \label{classgestione_studenti_1_1_studente_a0a5765a2c56f6ddd7ad7c1412240d42a} 
-void gestione\+Studenti.\+Studente.\+set\+Libri\+In\+Prestito (\begin{DoxyParamCaption}\item[{Hash\+Map$<$ String, Local\+Date $>$}]{libri\+In\+Prestito}{}\end{DoxyParamCaption})\hspace{0.3cm}{\ttfamily [inline]}}
+\begin{DoxyPrecond}{Precondizione}
 
+\begin{DoxyItemize}
+\item email != null
+\end{DoxyItemize}
+\end{DoxyPrecond}
+\begin{DoxyPostcond}{Postcondizione}
 
-
-Funzione che assegna all\textquotesingle{}attributo di tipo Array\+List di nome libri\+In\+Prestito il valore passato come parametro. 
-
-
-\begin{DoxyParams}[1]{Parametri}
-\mbox{\texttt{in}}  & {\em libri\+In\+Prestito} & Rappresenta il valore che deve assumere l\textquotesingle{}Array\+List$<$\+Libro$>$ dello \doxylink{classgestione_studenti_1_1_studente}{Studente} \\
-\hline
-\end{DoxyParams}
+\begin{DoxyItemize}
+\item this.\+email == email 
+\end{DoxyItemize}
+\end{DoxyPostcond}
 \Hypertarget{classgestione_studenti_1_1_studente_a217c61a38b4910df6fe23d450ea98a52}\index{gestioneStudenti.Studente@{gestioneStudenti.Studente}!setMatricola@{setMatricola}}
 \index{setMatricola@{setMatricola}!gestioneStudenti.Studente@{gestioneStudenti.Studente}}
 \doxysubsubsection{\texorpdfstring{setMatricola()}{setMatricola()}}
@@ -186,13 +372,25 @@ void gestione\+Studenti.\+Studente.\+set\+Matricola (\begin{DoxyParamCaption}\it
 
 
 
-Funzione che assegna all\textquotesingle{}attributo di nome matricola il valore passato come parametro. 
+Modifica la matricola dello studente. 
 
 
-\begin{DoxyParams}[1]{Parametri}
-\mbox{\texttt{in}}  & {\em matricola} & Rappresenta il valore che deve assumere la matricola dello \doxylink{classgestione_studenti_1_1_studente}{Studente} \\
+\begin{DoxyParams}{Parametri}
+{\em matricola} & La nuova matricola\\
 \hline
 \end{DoxyParams}
+\begin{DoxyPrecond}{Precondizione}
+
+\begin{DoxyItemize}
+\item matricola != null
+\end{DoxyItemize}
+\end{DoxyPrecond}
+\begin{DoxyPostcond}{Postcondizione}
+
+\begin{DoxyItemize}
+\item this.\+matricola == matricola 
+\end{DoxyItemize}
+\end{DoxyPostcond}
 \Hypertarget{classgestione_studenti_1_1_studente_af0ed2da6fb18f8d261cf2296e5835f26}\index{gestioneStudenti.Studente@{gestioneStudenti.Studente}!setNome@{setNome}}
 \index{setNome@{setNome}!gestioneStudenti.Studente@{gestioneStudenti.Studente}}
 \doxysubsubsection{\texorpdfstring{setNome()}{setNome()}}
@@ -201,13 +399,26 @@ void gestione\+Studenti.\+Studente.\+set\+Nome (\begin{DoxyParamCaption}\item[{S
 
 
 
-Funzione che assegna all\textquotesingle{}attributo di nome nome il valore passato come parametro. 
+Modifica il nome dello studente. 
 
 
-\begin{DoxyParams}[1]{Parametri}
-\mbox{\texttt{in}}  & {\em nome} & Rappresenta il valore che deve assumere il nome dello \doxylink{classgestione_studenti_1_1_studente}{Studente} \\
+\begin{DoxyParams}{Parametri}
+{\em nome} & Il nuovo nome\\
 \hline
 \end{DoxyParams}
+\begin{DoxyPrecond}{Precondizione}
+
+\begin{DoxyItemize}
+\item nome != null
+\end{DoxyItemize}
+\end{DoxyPrecond}
+\begin{DoxyPostcond}{Postcondizione}
+
+\begin{DoxyItemize}
+\item this.\+nome == nome
+\item invariante di classe mantenuto 
+\end{DoxyItemize}
+\end{DoxyPostcond}
 \Hypertarget{classgestione_studenti_1_1_studente_aaa3c11358498e07ecdac4d171a5e5ad6}\index{gestioneStudenti.Studente@{gestioneStudenti.Studente}!toString@{toString}}
 \index{toString@{toString}!gestioneStudenti.Studente@{gestioneStudenti.Studente}}
 \doxysubsubsection{\texorpdfstring{toString()}{toString()}}
@@ -216,10 +427,24 @@ String gestione\+Studenti.\+Studente.\+to\+String (\begin{DoxyParamCaption}{}{}\
 
 
 
-Funzione per mostrare come String le informazioni dello studente. 
+Converte lo studente in una stringa leggibile. 
 
+\begin{DoxyReturn}{Restituisce}
+Stringa formato\+: "{}\+Matricola=\+XXX, Nome=\+YYY, Cognome=\+ZZZ, Email=\+WWW"{}
+\end{DoxyReturn}
+\begin{DoxyPrecond}{Precondizione}
+Nessuna precondizione
+\end{DoxyPrecond}
+\begin{DoxyPostcond}{Postcondizione}
+
+\begin{DoxyItemize}
+\item ritorno != null
+\item ritorno contiene tutti i dati dello studente
+\item stato dell\textquotesingle{}oggetto non modificato 
+\end{DoxyItemize}
+\end{DoxyPostcond}
 
 
 La documentazione per questa classe è stata generata a partire dal seguente file\+:\begin{DoxyCompactItemize}
 \item 
-src/main/java/gestione\+Studenti/\mbox{\hyperlink{_studente_8java}{Studente.\+java}}\end{DoxyCompactItemize}
+src/main/java/gestione\+Studenti/Studente.\+java\end{DoxyCompactItemize}

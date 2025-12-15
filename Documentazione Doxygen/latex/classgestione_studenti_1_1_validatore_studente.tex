@@ -1,0 +1,135 @@
+\doxysection{Riferimenti per la classe gestione\+Studenti.\+Validatore\+Studente}
+\hypertarget{classgestione_studenti_1_1_validatore_studente}{}\label{classgestione_studenti_1_1_validatore_studente}\index{gestioneStudenti.ValidatoreStudente@{gestioneStudenti.ValidatoreStudente}}
+\doxysubsubsection*{Membri pubblici statici}
+\begin{DoxyCompactItemize}
+\item 
+static boolean \mbox{\hyperlink{classgestione_studenti_1_1_validatore_studente_a8039a5cc93255354741f0fe47fa12159}{controllo\+Matricola}} (String matricola)
+\begin{DoxyCompactList}\small\item\em Controlla se la matricola dello studente è corretta. \end{DoxyCompactList}\item 
+static boolean \mbox{\hyperlink{classgestione_studenti_1_1_validatore_studente_a633bc534836747dd876fafd4823b5b22}{controllo\+Nome}} (String nome)
+\begin{DoxyCompactList}\small\item\em Controlla se il nome dello studente è corretto. \end{DoxyCompactList}\item 
+static boolean \mbox{\hyperlink{classgestione_studenti_1_1_validatore_studente_a0d95aa4483f6722dfcbe5e4c4fb9cf07}{controllo\+Cognome}} (String cognome)
+\begin{DoxyCompactList}\small\item\em Controlla se il cognome dellos tudente è corretto. \end{DoxyCompactList}\item 
+static boolean \mbox{\hyperlink{classgestione_studenti_1_1_validatore_studente_af53ff5d2d0a99b025370f92be86e41b5}{controllo\+Email}} (String email)
+\begin{DoxyCompactList}\small\item\em Controlla se l \textquotesingle{}email dello studente è corretta. \end{DoxyCompactList}\end{DoxyCompactItemize}
+
+
+\label{doc-func-members}
+\Hypertarget{classgestione_studenti_1_1_validatore_studente_doc-func-members}
+\doxysubsection{Documentazione delle funzioni membro}
+\Hypertarget{classgestione_studenti_1_1_validatore_studente_a0d95aa4483f6722dfcbe5e4c4fb9cf07}\index{gestioneStudenti.ValidatoreStudente@{gestioneStudenti.ValidatoreStudente}!controlloCognome@{controlloCognome}}
+\index{controlloCognome@{controlloCognome}!gestioneStudenti.ValidatoreStudente@{gestioneStudenti.ValidatoreStudente}}
+\doxysubsubsection{\texorpdfstring{controlloCognome()}{controlloCognome()}}
+{\footnotesize\ttfamily \label{classgestione_studenti_1_1_validatore_studente_a0d95aa4483f6722dfcbe5e4c4fb9cf07} 
+boolean gestione\+Studenti.\+Validatore\+Studente.\+controllo\+Cognome (\begin{DoxyParamCaption}\item[{String}]{cognome}{}\end{DoxyParamCaption})\hspace{0.3cm}{\ttfamily [inline]}, {\ttfamily [static]}}
+
+
+
+Controlla se il cognome dellos tudente è corretto. 
+
+\begin{DoxyPrecond}{Precondizione}
+cognome non deve essere null e non deve contenere una tstirnga vuota dopo trim()
+\end{DoxyPrecond}
+\begin{DoxyPostcond}{Postcondizione}
+il valore di ritorno è sempre un booleano valido (FALSE o TRUE) 
+
+se true, il cognome contiene solo lettere unicode, spazi o trattini 
+
+se false, il cognome non rispetta il formato
+\end{DoxyPostcond}
+
+\begin{DoxyParams}{Parametri}
+{\em cognome} & \\
+\hline
+\end{DoxyParams}
+\begin{DoxyReturn}{Restituisce}
+TRUE se è corretto, FALSE se non è corretto 
+\end{DoxyReturn}
+\Hypertarget{classgestione_studenti_1_1_validatore_studente_af53ff5d2d0a99b025370f92be86e41b5}\index{gestioneStudenti.ValidatoreStudente@{gestioneStudenti.ValidatoreStudente}!controlloEmail@{controlloEmail}}
+\index{controlloEmail@{controlloEmail}!gestioneStudenti.ValidatoreStudente@{gestioneStudenti.ValidatoreStudente}}
+\doxysubsubsection{\texorpdfstring{controlloEmail()}{controlloEmail()}}
+{\footnotesize\ttfamily \label{classgestione_studenti_1_1_validatore_studente_af53ff5d2d0a99b025370f92be86e41b5} 
+boolean gestione\+Studenti.\+Validatore\+Studente.\+controllo\+Email (\begin{DoxyParamCaption}\item[{String}]{email}{}\end{DoxyParamCaption})\hspace{0.3cm}{\ttfamily [inline]}, {\ttfamily [static]}}
+
+
+
+Controlla se l \textquotesingle{}email dello studente è corretta. 
+
+\begin{DoxyPrecond}{Precondizione}
+email non deve essere null e non deve contenere una tstirnga vuota dopo trim()
+\end{DoxyPrecond}
+\begin{DoxyPostcond}{Postcondizione}
+il valore di ritorno è sempre un booleano valido (FALSE o TRUE) 
+
+se true, l \textquotesingle{}email rispetta il formato (\href{mailto:nome@indirizzo.dominio}{\texttt{nome@indirizzo.\+dominio}}) 
+
+se false, l \textquotesingle{}email non rispetta il formato
+\end{DoxyPostcond}
+
+\begin{DoxyParams}{Parametri}
+{\em email} & \\
+\hline
+\end{DoxyParams}
+\begin{DoxyReturn}{Restituisce}
+TRUE se è corretto, FALSE se non è corretto 
+\end{DoxyReturn}
+\Hypertarget{classgestione_studenti_1_1_validatore_studente_a8039a5cc93255354741f0fe47fa12159}\index{gestioneStudenti.ValidatoreStudente@{gestioneStudenti.ValidatoreStudente}!controlloMatricola@{controlloMatricola}}
+\index{controlloMatricola@{controlloMatricola}!gestioneStudenti.ValidatoreStudente@{gestioneStudenti.ValidatoreStudente}}
+\doxysubsubsection{\texorpdfstring{controlloMatricola()}{controlloMatricola()}}
+{\footnotesize\ttfamily \label{classgestione_studenti_1_1_validatore_studente_a8039a5cc93255354741f0fe47fa12159} 
+boolean gestione\+Studenti.\+Validatore\+Studente.\+controllo\+Matricola (\begin{DoxyParamCaption}\item[{String}]{matricola}{}\end{DoxyParamCaption})\hspace{0.3cm}{\ttfamily [inline]}, {\ttfamily [static]}}
+
+
+
+Controlla se la matricola dello studente è corretta. 
+
+\begin{DoxyPrecond}{Precondizione}
+Matricola non deve essere null o vuota dopo trim()
+\end{DoxyPrecond}
+\begin{DoxyPostcond}{Postcondizione}
+il valore di ritorno è sempre un booleano valido (FALSE o TRUE) 
+
+se true, la matricola contien eesattamente 8 cifre numerate 
+
+se false, la matricola non rispetta il formato
+\end{DoxyPostcond}
+
+\begin{DoxyParams}{Parametri}
+{\em matricola} & \\
+\hline
+\end{DoxyParams}
+\begin{DoxyReturn}{Restituisce}
+TRUE se è corretta, FALSE se la matricola non è corretta 
+\end{DoxyReturn}
+\Hypertarget{classgestione_studenti_1_1_validatore_studente_a633bc534836747dd876fafd4823b5b22}\index{gestioneStudenti.ValidatoreStudente@{gestioneStudenti.ValidatoreStudente}!controlloNome@{controlloNome}}
+\index{controlloNome@{controlloNome}!gestioneStudenti.ValidatoreStudente@{gestioneStudenti.ValidatoreStudente}}
+\doxysubsubsection{\texorpdfstring{controlloNome()}{controlloNome()}}
+{\footnotesize\ttfamily \label{classgestione_studenti_1_1_validatore_studente_a633bc534836747dd876fafd4823b5b22} 
+boolean gestione\+Studenti.\+Validatore\+Studente.\+controllo\+Nome (\begin{DoxyParamCaption}\item[{String}]{nome}{}\end{DoxyParamCaption})\hspace{0.3cm}{\ttfamily [inline]}, {\ttfamily [static]}}
+
+
+
+Controlla se il nome dello studente è corretto. 
+
+\begin{DoxyPrecond}{Precondizione}
+nome non deve essere null e non deve contenere una tstirnga vuota dopo trim()
+\end{DoxyPrecond}
+\begin{DoxyPostcond}{Postcondizione}
+il valore di ritorno è sempre un booleano valido (FALSE o TRUE) 
+
+se true, il nome contiene solo lettere unicode, spazi o trattini 
+
+se false, il nome non rispetta il formato
+\end{DoxyPostcond}
+
+\begin{DoxyParams}{Parametri}
+{\em nome} & \\
+\hline
+\end{DoxyParams}
+\begin{DoxyReturn}{Restituisce}
+TRUE se è corretto, FALSE se non è corretto 
+\end{DoxyReturn}
+
+
+La documentazione per questa classe è stata generata a partire dal seguente file\+:\begin{DoxyCompactItemize}
+\item 
+src/main/java/gestione\+Studenti/Validatore\+Studente.\+java\end{DoxyCompactItemize}

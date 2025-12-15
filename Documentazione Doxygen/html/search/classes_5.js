@@ -1,5 +1,4 @@
 var searchData=
 [
-  ['prestiti_0',['Prestiti',['../classgestione_prestiti_1_1_prestiti.html',1,'gestionePrestiti']]],
-  ['prestito_1',['Prestito',['../classgestione_prestiti_1_1_prestito.html',1,'gestionePrestiti']]]
+  ['studente_0',['Studente',['../classgestione_studenti_1_1_studente.html',1,'gestioneStudenti']]]
 ];

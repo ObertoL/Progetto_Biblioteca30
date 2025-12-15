@@ -1,22 +1,39 @@
 \doxysection{Riferimenti per la classe gestione\+Prestiti.\+Prestiti}
 \hypertarget{classgestione_prestiti_1_1_prestiti}{}\label{classgestione_prestiti_1_1_prestiti}\index{gestionePrestiti.Prestiti@{gestionePrestiti.Prestiti}}
+
+
+Gestisce una collezione di prestiti.  
+
+
 \doxysubsubsection*{Membri pubblici}
 \begin{DoxyCompactItemize}
 \item 
 \mbox{\hyperlink{classgestione_prestiti_1_1_prestiti_a0efb1eb75b0e4ba2ac2b5a1323e2ffe5}{Prestiti}} ()
-\begin{DoxyCompactList}\small\item\em Costruttore per prestiti. \end{DoxyCompactList}\item 
+\begin{DoxyCompactList}\small\item\em Crea una nuova collezione di prestiti vuota. \end{DoxyCompactList}\item 
+Array\+List$<$ \mbox{\hyperlink{classgestione_prestiti_1_1_prestito}{Prestito}} $>$ \mbox{\hyperlink{classgestione_prestiti_1_1_prestiti_ad67ccda21903d8f35a3b76e3a3fec016}{get\+Prestiti}} ()
+\begin{DoxyCompactList}\small\item\em Ritorna la lista dei prestiti. \end{DoxyCompactList}\item 
 void \mbox{\hyperlink{classgestione_prestiti_1_1_prestiti_a1aad2c9ff54ebad90b58f565730c400b}{registra\+Prestito}} (\mbox{\hyperlink{classgestione_prestiti_1_1_prestito}{Prestito}} p)
-\begin{DoxyCompactList}\small\item\em Registra un prestito. \end{DoxyCompactList}\item 
+\begin{DoxyCompactList}\small\item\em Registra un nuovo prestito. \end{DoxyCompactList}\item 
+void \mbox{\hyperlink{classgestione_prestiti_1_1_prestiti_a68d04acbe954a9f957530ec0e2411602}{modifica\+Dati\+Prestito}} (\mbox{\hyperlink{classgestione_prestiti_1_1_prestito}{Prestito}} prestito\+Vecchio, \mbox{\hyperlink{classgestione_prestiti_1_1_prestito}{Prestito}} prestito\+Nuovo)
+\begin{DoxyCompactList}\small\item\em Modifica i dati di un prestito. \end{DoxyCompactList}\item 
 void \mbox{\hyperlink{classgestione_prestiti_1_1_prestiti_a5707dbff49072b0ccd5d38b08f21113d}{elimina\+Prestito}} (\mbox{\hyperlink{classgestione_prestiti_1_1_prestito}{Prestito}} p)
-\begin{DoxyCompactList}\small\item\em Elimina un prestito. \end{DoxyCompactList}\item 
+\begin{DoxyCompactList}\small\item\em Elimina un prestito dalla collezione. \end{DoxyCompactList}\item 
+void \mbox{\hyperlink{classgestione_prestiti_1_1_prestiti_a69a81493b7c8cdea9786bbdc65157051}{registra\+Restituzione}} (\mbox{\hyperlink{classgestione_studenti_1_1_studente}{Studente}} studente, \mbox{\hyperlink{classgestione_catalogo_1_1_libro}{Libro}} libro)
+\begin{DoxyCompactList}\small\item\em Registra la restituzione di un libro. \end{DoxyCompactList}\item 
+\mbox{\hyperlink{classgestione_prestiti_1_1_prestito}{Prestito}} \mbox{\hyperlink{classgestione_prestiti_1_1_prestiti_a3a61d732d146a3410b199e132b8a3183}{trova\+Prestito}} (String matricola, String ISBN)
+\begin{DoxyCompactList}\small\item\em Ricerca un prestito per studente e libro. \end{DoxyCompactList}\item 
+String \mbox{\hyperlink{classgestione_prestiti_1_1_prestiti_a77fb7815a9bcffb3c6cb9499a967cd82}{to\+String}} ()
+\begin{DoxyCompactList}\small\item\em Converte la collezione in una stringa formato CSV. \end{DoxyCompactList}\item 
 void \mbox{\hyperlink{classgestione_prestiti_1_1_prestiti_a5f7ce1a5566317f82a9de577acdaeaf2}{stampa\+Su\+File}} (String nome\+File)
-\begin{DoxyCompactList}\small\item\em Stampa sul file tutti i prestiti. \end{DoxyCompactList}\item 
-void \mbox{\hyperlink{classgestione_prestiti_1_1_prestiti_acee720d608c705afc072e9804f77cfec}{leggi\+Da\+File}} (String nome\+File)
-\begin{DoxyCompactList}\small\item\em Legge da file i prestiti attivi. \end{DoxyCompactList}\end{DoxyCompactItemize}
+\begin{DoxyCompactList}\small\item\em Salva la collezione di prestiti su file CSV. \end{DoxyCompactList}\item 
+void \mbox{\hyperlink{classgestione_prestiti_1_1_prestiti_a0f12721e292f33db03d80c80a84f50a8}{leggi\+Da\+File}} (String nome\+File, \mbox{\hyperlink{classgestione_studenti_1_1_elenco}{Elenco}} elenco, \mbox{\hyperlink{classgestione_catalogo_1_1_catalogo}{Catalogo}} catalogo)
+\begin{DoxyCompactList}\small\item\em Carica prestiti da file CSV. \end{DoxyCompactList}\end{DoxyCompactItemize}
 
 
 \doxysubsection{Descrizione dettagliata}
-Questa classe, che rappresenta l\textquotesingle{}insieme dei prestiti registrati, lavora con la classe {\ttfamily \doxylink{classgestione_prestiti_1_1_prestito}{Prestito}} che contiene tutte le informazioni relative al singolo prestito. Principalmente gestisce le operazioni sulla lista contenente i prestiti attivi. 
+Gestisce una collezione di prestiti. 
+
+Fornisce operazioni CRUD per la gestione dei prestiti e operazioni di registrazione della restituzione di libri. Supporta persistenza su file. 
 
 \label{doc-constructors}
 \Hypertarget{classgestione_prestiti_1_1_prestiti_doc-constructors}
@@ -29,8 +46,18 @@ gestione\+Prestiti.\+Prestiti.\+Prestiti (\begin{DoxyParamCaption}{}{}\end{DoxyP
 
 
 
-Costruttore per prestiti. 
+Crea una nuova collezione di prestiti vuota. 
 
+\begin{DoxyPrecond}{Precondizione}
+Nessuna precondizione
+\end{DoxyPrecond}
+\begin{DoxyPostcond}{Postcondizione}
+
+\begin{DoxyItemize}
+\item prestiti != null
+\item prestiti.\+is\+Empty() == true 
+\end{DoxyItemize}
+\end{DoxyPostcond}
 
 
 \label{doc-func-members}
@@ -44,40 +71,127 @@ void gestione\+Prestiti.\+Prestiti.\+elimina\+Prestito (\begin{DoxyParamCaption}
 
 
 
-Elimina un prestito. 
+Elimina un prestito dalla collezione. 
 
-Rimuove il prestito dalla lista dei prestiti attivi
+Rimuove il prestito dalla collezione e dallo studente associato.
 
+
+\begin{DoxyParams}{Parametri}
+{\em p} & Il prestito da eliminare\\
+\hline
+\end{DoxyParams}
 \begin{DoxyPrecond}{Precondizione}
-Deve esistere il prestito attivo che si intende eliminare
+
+\begin{DoxyItemize}
+\item p != null
+\item p presente nella collezione
+\end{DoxyItemize}
 \end{DoxyPrecond}
 \begin{DoxyPostcond}{Postcondizione}
-Il numero di copie idsponibili del libro restituito viene aumentato di 1 
 
-Lo studente non risulta più assegnatario del prestito eliminato
+\begin{DoxyItemize}
+\item prestiti.\+contains(p) == false
+\item prestiti.\+size() == size\+\_\+precedente -\/ 1
+\item p rimosso dalla lista prestiti dello studente 
+\end{DoxyItemize}
 \end{DoxyPostcond}
+\Hypertarget{classgestione_prestiti_1_1_prestiti_ad67ccda21903d8f35a3b76e3a3fec016}\index{gestionePrestiti.Prestiti@{gestionePrestiti.Prestiti}!getPrestiti@{getPrestiti}}
+\index{getPrestiti@{getPrestiti}!gestionePrestiti.Prestiti@{gestionePrestiti.Prestiti}}
+\doxysubsubsection{\texorpdfstring{getPrestiti()}{getPrestiti()}}
+{\footnotesize\ttfamily \label{classgestione_prestiti_1_1_prestiti_ad67ccda21903d8f35a3b76e3a3fec016} 
+Array\+List$<$ \mbox{\hyperlink{classgestione_prestiti_1_1_prestito}{Prestito}} $>$ gestione\+Prestiti.\+Prestiti.\+get\+Prestiti (\begin{DoxyParamCaption}{}{}\end{DoxyParamCaption})\hspace{0.3cm}{\ttfamily [inline]}}
 
-\begin{DoxyParams}[1]{Parametri}
-\mbox{\texttt{in}}  & {\em p} & Il prestito da eliminare sotto forma di classe \doxylink{classgestione_prestiti_1_1_prestito}{Prestito} \\
-\hline
-\end{DoxyParams}
-\Hypertarget{classgestione_prestiti_1_1_prestiti_acee720d608c705afc072e9804f77cfec}\index{gestionePrestiti.Prestiti@{gestionePrestiti.Prestiti}!leggiDaFile@{leggiDaFile}}
+
+
+Ritorna la lista dei prestiti. 
+
+\begin{DoxyReturn}{Restituisce}
+Array\+List contnente tutti i prestiti
+\end{DoxyReturn}
+\begin{DoxyPrecond}{Precondizione}
+Nessuna precondizione
+\end{DoxyPrecond}
+\begin{DoxyPostcond}{Postcondizione}
+
+\begin{DoxyItemize}
+\item ritorno != null
+\item ritorno contine gli stessi prestiti della collezione 
+\end{DoxyItemize}
+\end{DoxyPostcond}
+\Hypertarget{classgestione_prestiti_1_1_prestiti_a0f12721e292f33db03d80c80a84f50a8}\index{gestionePrestiti.Prestiti@{gestionePrestiti.Prestiti}!leggiDaFile@{leggiDaFile}}
 \index{leggiDaFile@{leggiDaFile}!gestionePrestiti.Prestiti@{gestionePrestiti.Prestiti}}
 \doxysubsubsection{\texorpdfstring{leggiDaFile()}{leggiDaFile()}}
-{\footnotesize\ttfamily \label{classgestione_prestiti_1_1_prestiti_acee720d608c705afc072e9804f77cfec} 
-void gestione\+Prestiti.\+Prestiti.\+leggi\+Da\+File (\begin{DoxyParamCaption}\item[{String}]{nome\+File}{}\end{DoxyParamCaption})\hspace{0.3cm}{\ttfamily [inline]}}
+{\footnotesize\ttfamily \label{classgestione_prestiti_1_1_prestiti_a0f12721e292f33db03d80c80a84f50a8} 
+void gestione\+Prestiti.\+Prestiti.\+leggi\+Da\+File (\begin{DoxyParamCaption}\item[{String}]{nome\+File}{, }\item[{\mbox{\hyperlink{classgestione_studenti_1_1_elenco}{Elenco}}}]{elenco}{, }\item[{\mbox{\hyperlink{classgestione_catalogo_1_1_catalogo}{Catalogo}}}]{catalogo}{}\end{DoxyParamCaption})\hspace{0.3cm}{\ttfamily [inline]}}
 
 
 
-Legge da file i prestiti attivi. 
+Carica prestiti da file CSV. 
 
-Accede al file dove sono registrati i prestiti attivi e li copia sull\textquotesingle{}Array\+List prestiti in modo da poter essere modificabile.
+Legge prestiti da file e li aggiunge alla collezione. Associa i prestiti agli studenti e ai libri tramite elenco e catalogo.
 
 
-\begin{DoxyParams}[1]{Parametri}
-\mbox{\texttt{in}}  & {\em nome\+File} & Il nome del file su cui sono registrati i prestiti \\
+\begin{DoxyParams}{Parametri}
+{\em nome\+File} & Il percorso del file di input \\
+\hline
+{\em elenco} & L\textquotesingle{}elenco degli studenti \\
+\hline
+{\em catalogo} & Il catalogo dei libri\\
 \hline
 \end{DoxyParams}
+\begin{DoxyPrecond}{Precondizione}
+
+\begin{DoxyItemize}
+\item nome\+File != null e non vuoto
+\item file deve esistere con formato valido
+\item elenco != null
+\item catalogo != null
+\end{DoxyItemize}
+\end{DoxyPrecond}
+\begin{DoxyPostcond}{Postcondizione}
+
+\begin{DoxyItemize}
+\item prestiti caricati dalla file aggiunto alla collezione
+\item solo prestiti con studente e libro validi sono inseriti
+\item prestiti associati agli studenti corrispondenti 
+\end{DoxyItemize}
+\end{DoxyPostcond}
+\Hypertarget{classgestione_prestiti_1_1_prestiti_a68d04acbe954a9f957530ec0e2411602}\index{gestionePrestiti.Prestiti@{gestionePrestiti.Prestiti}!modificaDatiPrestito@{modificaDatiPrestito}}
+\index{modificaDatiPrestito@{modificaDatiPrestito}!gestionePrestiti.Prestiti@{gestionePrestiti.Prestiti}}
+\doxysubsubsection{\texorpdfstring{modificaDatiPrestito()}{modificaDatiPrestito()}}
+{\footnotesize\ttfamily \label{classgestione_prestiti_1_1_prestiti_a68d04acbe954a9f957530ec0e2411602} 
+void gestione\+Prestiti.\+Prestiti.\+modifica\+Dati\+Prestito (\begin{DoxyParamCaption}\item[{\mbox{\hyperlink{classgestione_prestiti_1_1_prestito}{Prestito}}}]{prestito\+Vecchio}{, }\item[{\mbox{\hyperlink{classgestione_prestiti_1_1_prestito}{Prestito}}}]{prestito\+Nuovo}{}\end{DoxyParamCaption})\hspace{0.3cm}{\ttfamily [inline]}}
+
+
+
+Modifica i dati di un prestito. 
+
+Rimuove il prestito vecchio e lo sostituisce con il nuovo.
+
+
+\begin{DoxyParams}{Parametri}
+{\em prestito\+Vecchio} & Il prestito da sostituire \\
+\hline
+{\em prestito\+Nuovo} & Il prestito con i nuovi dati\\
+\hline
+\end{DoxyParams}
+\begin{DoxyPrecond}{Precondizione}
+
+\begin{DoxyItemize}
+\item prestito\+Vecchio != null
+\item prestito\+Vecchio presente nella collezione
+\item prestito\+Nuovo != null
+\item prestito\+Nuovo dati validi
+\end{DoxyItemize}
+\end{DoxyPrecond}
+\begin{DoxyPostcond}{Postcondizione}
+
+\begin{DoxyItemize}
+\item prestiti.\+contains(prestito\+Vecchio) == false
+\item prestiti.\+contains(prestito\+Nuovo) == true
+\item prestiti.\+size() invariato 
+\end{DoxyItemize}
+\end{DoxyPostcond}
 \Hypertarget{classgestione_prestiti_1_1_prestiti_a1aad2c9ff54ebad90b58f565730c400b}\index{gestionePrestiti.Prestiti@{gestionePrestiti.Prestiti}!registraPrestito@{registraPrestito}}
 \index{registraPrestito@{registraPrestito}!gestionePrestiti.Prestiti@{gestionePrestiti.Prestiti}}
 \doxysubsubsection{\texorpdfstring{registraPrestito()}{registraPrestito()}}
@@ -86,27 +200,65 @@ void gestione\+Prestiti.\+Prestiti.\+registra\+Prestito (\begin{DoxyParamCaption
 
 
 
-Registra un prestito. 
+Registra un nuovo prestito. 
 
-Aggiunge un prestito alla lista dei prestiti attivi
+Aggiunge un prestito alla collezione e lo associa allo studente
 
-\begin{DoxyPrecond}{Precondizione}
-Lo studente deve essere registrato cioè deve essere presente nella lsita degli studenti registrati 
 
-Il libro deve essere registrato cioè deve essere presente nella lsita dei libri custoditi in biblioteca 
-
-Le copie disonibili del libro da prestare devono essere maggiori di 0 
-
-Lo studente non deve avere piu di 3 prestiti attivi
-\end{DoxyPrecond}
-\begin{DoxyPostcond}{Postcondizione}
-Il prestito viene registrato nel sistema e aggiunto alla lista dei prestiti attivi
-\end{DoxyPostcond}
-
-\begin{DoxyParams}[1]{Parametri}
-\mbox{\texttt{in}}  & {\em p} & Il prestito da registrare sotto forma di classe \doxylink{classgestione_prestiti_1_1_prestito}{Prestito} \\
+\begin{DoxyParams}{Parametri}
+{\em p} & Il prestito da registrare\\
 \hline
 \end{DoxyParams}
+\begin{DoxyPrecond}{Precondizione}
+
+\begin{DoxyItemize}
+\item p != null
+\item p è un \doxylink{classgestione_prestiti_1_1_prestito}{Prestito} valido (studente, libro, data non null)
+\end{DoxyItemize}
+\end{DoxyPrecond}
+\begin{DoxyPostcond}{Postcondizione}
+
+\begin{DoxyItemize}
+\item prestiti.\+contains(p) == true
+\item prestiti.\+size() == size\+\_\+precedente + 1
+\item p è aggiunto alla lista prestiti dello studente 
+\end{DoxyItemize}
+\end{DoxyPostcond}
+\Hypertarget{classgestione_prestiti_1_1_prestiti_a69a81493b7c8cdea9786bbdc65157051}\index{gestionePrestiti.Prestiti@{gestionePrestiti.Prestiti}!registraRestituzione@{registraRestituzione}}
+\index{registraRestituzione@{registraRestituzione}!gestionePrestiti.Prestiti@{gestionePrestiti.Prestiti}}
+\doxysubsubsection{\texorpdfstring{registraRestituzione()}{registraRestituzione()}}
+{\footnotesize\ttfamily \label{classgestione_prestiti_1_1_prestiti_a69a81493b7c8cdea9786bbdc65157051} 
+void gestione\+Prestiti.\+Prestiti.\+registra\+Restituzione (\begin{DoxyParamCaption}\item[{\mbox{\hyperlink{classgestione_studenti_1_1_studente}{Studente}}}]{studente}{, }\item[{\mbox{\hyperlink{classgestione_catalogo_1_1_libro}{Libro}}}]{libro}{}\end{DoxyParamCaption})\hspace{0.3cm}{\ttfamily [inline]}}
+
+
+
+Registra la restituzione di un libro. 
+
+Rimuove il prestito relativo al libro dello studente specificato. Aggiorna sia la collezione prestiti che la lista prestiti dello studente.
+
+
+\begin{DoxyParams}{Parametri}
+{\em studente} & Lo studente che restituisce il libro \\
+\hline
+{\em libro} & Il libro restituito\\
+\hline
+\end{DoxyParams}
+\begin{DoxyPrecond}{Precondizione}
+
+\begin{DoxyItemize}
+\item studente != null
+\item libro != null
+\item esiste un prestito per questa coppia studente-\/libro
+\end{DoxyItemize}
+\end{DoxyPrecond}
+\begin{DoxyPostcond}{Postcondizione}
+
+\begin{DoxyItemize}
+\item prestito rimosso dalla collezione prestiti
+\item prestito rimosso dalla lista prestiti dello studente
+\item prestiti.\+size() diminuito di 1 (se prestito trovato) 
+\end{DoxyItemize}
+\end{DoxyPostcond}
 \Hypertarget{classgestione_prestiti_1_1_prestiti_a5f7ce1a5566317f82a9de577acdaeaf2}\index{gestionePrestiti.Prestiti@{gestionePrestiti.Prestiti}!stampaSuFile@{stampaSuFile}}
 \index{stampaSuFile@{stampaSuFile}!gestionePrestiti.Prestiti@{gestionePrestiti.Prestiti}}
 \doxysubsubsection{\texorpdfstring{stampaSuFile()}{stampaSuFile()}}
@@ -115,15 +267,92 @@ void gestione\+Prestiti.\+Prestiti.\+stampa\+Su\+File (\begin{DoxyParamCaption}\
 
 
 
-Stampa sul file tutti i prestiti. 
+Salva la collezione di prestiti su file CSV. 
+
+Scrive i prestiti ordinati per data prevista di restituzione su file.
 
 
-\begin{DoxyParams}[1]{Parametri}
-\mbox{\texttt{in}}  & {\em nome\+File} & Il nome del file su cui sono registrati i prestiti \\
+\begin{DoxyParams}{Parametri}
+{\em nome\+File} & Il percorso del file di output\\
 \hline
 \end{DoxyParams}
+\begin{DoxyPrecond}{Precondizione}
+
+\begin{DoxyItemize}
+\item nome\+File != null e non vuoto
+\item percorso accessibile per scrittura
+\end{DoxyItemize}
+\end{DoxyPrecond}
+\begin{DoxyPostcond}{Postcondizione}
+
+\begin{DoxyItemize}
+\item file creato/sovrascritto con dati prestiti ordinati
+\item collezione non modificata 
+\end{DoxyItemize}
+\end{DoxyPostcond}
+\Hypertarget{classgestione_prestiti_1_1_prestiti_a77fb7815a9bcffb3c6cb9499a967cd82}\index{gestionePrestiti.Prestiti@{gestionePrestiti.Prestiti}!toString@{toString}}
+\index{toString@{toString}!gestionePrestiti.Prestiti@{gestionePrestiti.Prestiti}}
+\doxysubsubsection{\texorpdfstring{toString()}{toString()}}
+{\footnotesize\ttfamily \label{classgestione_prestiti_1_1_prestiti_a77fb7815a9bcffb3c6cb9499a967cd82} 
+String gestione\+Prestiti.\+Prestiti.\+to\+String (\begin{DoxyParamCaption}{}{}\end{DoxyParamCaption})\hspace{0.3cm}{\ttfamily [inline]}}
+
+
+
+Converte la collezione in una stringa formato CSV. 
+
+\begin{DoxyReturn}{Restituisce}
+Stringa con formato\+: matricola;ISBN;data~\newline
+ per ogni prestito
+\end{DoxyReturn}
+\begin{DoxyPrecond}{Precondizione}
+Nessuna precondizione
+\end{DoxyPrecond}
+\begin{DoxyPostcond}{Postcondizione}
+
+\begin{DoxyItemize}
+\item ritorno != null
+\item collezione non modificata 
+\end{DoxyItemize}
+\end{DoxyPostcond}
+\Hypertarget{classgestione_prestiti_1_1_prestiti_a3a61d732d146a3410b199e132b8a3183}\index{gestionePrestiti.Prestiti@{gestionePrestiti.Prestiti}!trovaPrestito@{trovaPrestito}}
+\index{trovaPrestito@{trovaPrestito}!gestionePrestiti.Prestiti@{gestionePrestiti.Prestiti}}
+\doxysubsubsection{\texorpdfstring{trovaPrestito()}{trovaPrestito()}}
+{\footnotesize\ttfamily \label{classgestione_prestiti_1_1_prestiti_a3a61d732d146a3410b199e132b8a3183} 
+\mbox{\hyperlink{classgestione_prestiti_1_1_prestito}{Prestito}} gestione\+Prestiti.\+Prestiti.\+trova\+Prestito (\begin{DoxyParamCaption}\item[{String}]{matricola}{, }\item[{String}]{ISBN}{}\end{DoxyParamCaption})\hspace{0.3cm}{\ttfamily [inline]}}
+
+
+
+Ricerca un prestito per studente e libro. 
+
+Cerca un prestito specifico usando matricola dello studente e ISBN del libro.
+
+
+\begin{DoxyParams}{Parametri}
+{\em matricola} & La matricola dello studente \\
+\hline
+{\em ISBN} & L\textquotesingle{}ISBN del lbro\\
+\hline
+\end{DoxyParams}
+\begin{DoxyReturn}{Restituisce}
+Il \doxylink{classgestione_prestiti_1_1_prestito}{Prestito} trovato, null se non presente
+\end{DoxyReturn}
+\begin{DoxyPrecond}{Precondizione}
+
+\begin{DoxyItemize}
+\item matricola != null e vlida
+\item ISBN != null e valido
+\end{DoxyItemize}
+\end{DoxyPrecond}
+\begin{DoxyPostcond}{Postcondizione}
+
+\begin{DoxyItemize}
+\item se ritorna P != null\+: P.\+get\+Studente().get\+Matricola() == matricola \&\& P.\+get\+Libro().get\+ISBN() == ISBN
+\item se ritorna null\+: nessun prestto con questa coppia
+\item collezione non modificata 
+\end{DoxyItemize}
+\end{DoxyPostcond}
 
 
 La documentazione per questa classe è stata generata a partire dal seguente file\+:\begin{DoxyCompactItemize}
 \item 
-src/main/java/gestione\+Prestiti/\mbox{\hyperlink{_prestiti_8java}{Prestiti.\+java}}\end{DoxyCompactItemize}
+src/main/java/gestione\+Prestiti/Prestiti.\+java\end{DoxyCompactItemize}

@@ -1,28 +1,18 @@
 var annotated_dup =
 [
-    [ "com", null, [
-      [ "mycompany", null, [
-        [ "progettogestionebiblioteca", "namespacecom_1_1mycompany_1_1progettogestionebiblioteca.html", [
-          [ "App", "classcom_1_1mycompany_1_1progettogestionebiblioteca_1_1_app.html", "classcom_1_1mycompany_1_1progettogestionebiblioteca_1_1_app" ],
-          [ "ElencoController", "classcom_1_1mycompany_1_1progettogestionebiblioteca_1_1_elenco_controller.html", "classcom_1_1mycompany_1_1progettogestionebiblioteca_1_1_elenco_controller" ],
-          [ "SchermataInizialeController", "classcom_1_1mycompany_1_1progettogestionebiblioteca_1_1_schermata_iniziale_controller.html", "classcom_1_1mycompany_1_1progettogestionebiblioteca_1_1_schermata_iniziale_controller" ]
-        ] ]
-      ] ]
-    ] ],
-    [ "gestioneCatalogo", "namespacegestione_catalogo.html", [
+    [ "gestioneCatalogo", null, [
       [ "Autore", "classgestione_catalogo_1_1_autore.html", "classgestione_catalogo_1_1_autore" ],
       [ "Catalogo", "classgestione_catalogo_1_1_catalogo.html", "classgestione_catalogo_1_1_catalogo" ],
-      [ "Libro", "classgestione_catalogo_1_1_libro.html", "classgestione_catalogo_1_1_libro" ]
+      [ "Libro", "classgestione_catalogo_1_1_libro.html", "classgestione_catalogo_1_1_libro" ],
+      [ "ValidatoreLibro", "classgestione_catalogo_1_1_validatore_libro.html", null ]
     ] ],
-    [ "gestionePrestiti", "namespacegestione_prestiti.html", [
+    [ "gestionePrestiti", null, [
       [ "Prestiti", "classgestione_prestiti_1_1_prestiti.html", "classgestione_prestiti_1_1_prestiti" ],
       [ "Prestito", "classgestione_prestiti_1_1_prestito.html", "classgestione_prestiti_1_1_prestito" ]
     ] ],
-    [ "gestioneStudenti", "namespacegestione_studenti.html", [
+    [ "gestioneStudenti", null, [
       [ "Elenco", "classgestione_studenti_1_1_elenco.html", "classgestione_studenti_1_1_elenco" ],
-      [ "Studente", "classgestione_studenti_1_1_studente.html", "classgestione_studenti_1_1_studente" ]
-    ] ],
-    [ "main", "namespacemain.html", [
-      [ "Main", "classmain_1_1_main.html", null ]
+      [ "Studente", "classgestione_studenti_1_1_studente.html", "classgestione_studenti_1_1_studente" ],
+      [ "ValidatoreStudente", "classgestione_studenti_1_1_validatore_studente.html", null ]
     ] ]
 ];

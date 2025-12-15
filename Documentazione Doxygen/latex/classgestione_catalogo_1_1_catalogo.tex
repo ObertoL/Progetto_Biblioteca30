@@ -1,39 +1,35 @@
 \doxysection{Riferimenti per la classe gestione\+Catalogo.\+Catalogo}
 \hypertarget{classgestione_catalogo_1_1_catalogo}{}\label{classgestione_catalogo_1_1_catalogo}\index{gestioneCatalogo.Catalogo@{gestioneCatalogo.Catalogo}}
+
+
+Gestisce un catalogo di libri.  
+
+
 \doxysubsubsection*{Membri pubblici}
 \begin{DoxyCompactItemize}
 \item 
-\mbox{\hyperlink{classgestione_catalogo_1_1_catalogo_a0e64f60f449b263f1bfef405d3756aa3}{Catalogo}} ()
-\item 
+Array\+List$<$ \mbox{\hyperlink{classgestione_catalogo_1_1_libro}{Libro}} $>$ \mbox{\hyperlink{classgestione_catalogo_1_1_catalogo_a5fccd3d57e607c1aa36fe3794fad7d51}{get\+Catalogo}} ()
+\begin{DoxyCompactList}\small\item\em Ritorna il catalogo di libri. \end{DoxyCompactList}\item 
 String \mbox{\hyperlink{classgestione_catalogo_1_1_catalogo_a01c58001d5dfae8ef19988a0e11f5a94}{to\+String}} ()
-\begin{DoxyCompactList}\small\item\em Il metodo traduce le informazioni contenute dall\textquotesingle{}oggetto \doxylink{classgestione_catalogo_1_1_libro}{Libro} in stringa. \end{DoxyCompactList}\item 
+\begin{DoxyCompactList}\small\item\em Converte il catalogo in una stringa formato CSV. \end{DoxyCompactList}\item 
 void \mbox{\hyperlink{classgestione_catalogo_1_1_catalogo_a5bd14e03d47b942a0ca0a7eab1066eb3}{aggiungi\+Libro}} (\mbox{\hyperlink{classgestione_catalogo_1_1_libro}{Libro}} l)
 \begin{DoxyCompactList}\small\item\em Aggiunge un libro al catalogo. \end{DoxyCompactList}\item 
 void \mbox{\hyperlink{classgestione_catalogo_1_1_catalogo_a338c75518a7d398de8522b4a7eecd257}{rimuovi\+Libro}} (\mbox{\hyperlink{classgestione_catalogo_1_1_libro}{Libro}} l)
 \begin{DoxyCompactList}\small\item\em Rimuove un libro dal catalogo. \end{DoxyCompactList}\item 
 void \mbox{\hyperlink{classgestione_catalogo_1_1_catalogo_a14556b801b389edddccf6f83a0798e03}{modifica\+Libro}} (\mbox{\hyperlink{classgestione_catalogo_1_1_libro}{Libro}} libro\+Vecchio, \mbox{\hyperlink{classgestione_catalogo_1_1_libro}{Libro}} libro\+Nuovo)
-\begin{DoxyCompactList}\small\item\em Modifica i dati di un libro. \end{DoxyCompactList}\item 
-List$<$ \mbox{\hyperlink{classgestione_catalogo_1_1_libro}{Libro}} $>$ \mbox{\hyperlink{classgestione_catalogo_1_1_catalogo_a4fd69b0796d501b339da5b6711606e56}{cerca\+Libro}} (String parametro, String scelta)
-\begin{DoxyCompactList}\small\item\em Ricerca un libro per Titolo, \doxylink{classgestione_catalogo_1_1_autore}{Autore} o ISBN. \end{DoxyCompactList}\item 
-void \mbox{\hyperlink{classgestione_catalogo_1_1_catalogo_aabafb4c067204e76b2807a6a0ffcacbd}{stampa\+Su\+File}} (String nome\+File)
-\begin{DoxyCompactList}\small\item\em Salva il catalogo su un file. \end{DoxyCompactList}\item 
+\begin{DoxyCompactList}\small\item\em Modifica un libro nel catalogo. \end{DoxyCompactList}\item 
+\mbox{\hyperlink{classgestione_catalogo_1_1_libro}{Libro}} \mbox{\hyperlink{classgestione_catalogo_1_1_catalogo_ad8797677407ce77d05ff3eff72e7ad9c}{trova\+Libro}} (String ISBN)
+\begin{DoxyCompactList}\small\item\em Ricerca un libro per ISBN. \end{DoxyCompactList}\item 
 void \mbox{\hyperlink{classgestione_catalogo_1_1_catalogo_afc0bcab33c950800c1df12978a96e995}{leggi\+Da\+File}} (String nome\+File)
-\begin{DoxyCompactList}\small\item\em Popola l\textquotesingle{}Array\+List catalogo con i dati contenuti nel file. \end{DoxyCompactList}\end{DoxyCompactItemize}
+\begin{DoxyCompactList}\small\item\em Carica il catalogo da un file CSV. \end{DoxyCompactList}\item 
+void \mbox{\hyperlink{classgestione_catalogo_1_1_catalogo_aabafb4c067204e76b2807a6a0ffcacbd}{stampa\+Su\+File}} (String nome\+File)
+\begin{DoxyCompactList}\small\item\em Salva il catalogo su un file CSV. \end{DoxyCompactList}\end{DoxyCompactItemize}
 
 
 \doxysubsection{Descrizione dettagliata}
-Classe che gestisce le operazioni sul catalogo. Lavora conlink \doxylink{classgestione_catalogo_1_1_libro}{Libro}\} elink \doxylink{classgestione_catalogo_1_1_autore}{Autore}\} per gestire i dati dei prestiti. 
+Gestisce un catalogo di libri. 
 
-\label{doc-constructors}
-\Hypertarget{classgestione_catalogo_1_1_catalogo_doc-constructors}
-\doxysubsection{Documentazione dei costruttori e dei distruttori}
-\Hypertarget{classgestione_catalogo_1_1_catalogo_a0e64f60f449b263f1bfef405d3756aa3}\index{gestioneCatalogo.Catalogo@{gestioneCatalogo.Catalogo}!Catalogo@{Catalogo}}
-\index{Catalogo@{Catalogo}!gestioneCatalogo.Catalogo@{gestioneCatalogo.Catalogo}}
-\doxysubsubsection{\texorpdfstring{Catalogo()}{Catalogo()}}
-{\footnotesize\ttfamily \label{classgestione_catalogo_1_1_catalogo_a0e64f60f449b263f1bfef405d3756aa3} 
-gestione\+Catalogo.\+Catalogo.\+Catalogo (\begin{DoxyParamCaption}{}{}\end{DoxyParamCaption})\hspace{0.3cm}{\ttfamily [inline]}}
-
-
+Fornisce operazioni CRUD per la gestione dei libri del catalogo. Supporta ricerca per ISBN e persistenza su file in formato CSV. 
 
 \label{doc-func-members}
 \Hypertarget{classgestione_catalogo_1_1_catalogo_doc-func-members}
@@ -48,51 +44,50 @@ void gestione\+Catalogo.\+Catalogo.\+aggiungi\+Libro (\begin{DoxyParamCaption}\i
 
 Aggiunge un libro al catalogo. 
 
-\begin{DoxyPrecond}{Precondizione}
-Il libro non deve essere già registrato nel catalogo 
+Inserisce un nuovo libro nella collezione.
 
-Il numero di copie disponibili del libro che si intende registrare devono essere maggiore di 0 
 
-Tutte le informazioni riguardante il libro devono essere state inserite
-\end{DoxyPrecond}
-\begin{DoxyPostcond}{Postcondizione}
-Il libro viene aggiunto al catalogo
-\end{DoxyPostcond}
-
-\begin{DoxyParams}[1]{Parametri}
-\mbox{\texttt{in}}  & {\em l} & oggetto appartenente alla classe libro che contiene le informazioni sul libro \\
+\begin{DoxyParams}{Parametri}
+{\em l} & Il libro da aggiungere\\
 \hline
 \end{DoxyParams}
-\Hypertarget{classgestione_catalogo_1_1_catalogo_a4fd69b0796d501b339da5b6711606e56}\index{gestioneCatalogo.Catalogo@{gestioneCatalogo.Catalogo}!cercaLibro@{cercaLibro}}
-\index{cercaLibro@{cercaLibro}!gestioneCatalogo.Catalogo@{gestioneCatalogo.Catalogo}}
-\doxysubsubsection{\texorpdfstring{cercaLibro()}{cercaLibro()}}
-{\footnotesize\ttfamily \label{classgestione_catalogo_1_1_catalogo_a4fd69b0796d501b339da5b6711606e56} 
-List$<$ \mbox{\hyperlink{classgestione_catalogo_1_1_libro}{Libro}} $>$ gestione\+Catalogo.\+Catalogo.\+cerca\+Libro (\begin{DoxyParamCaption}\item[{String}]{parametro}{, }\item[{String}]{scelta}{}\end{DoxyParamCaption})\hspace{0.3cm}{\ttfamily [inline]}}
-
-
-
-Ricerca un libro per Titolo, \doxylink{classgestione_catalogo_1_1_autore}{Autore} o ISBN. 
-
-L\textquotesingle{}utente sceglie il metodo di ricerca (per Titolo, per \doxylink{classgestione_catalogo_1_1_autore}{Autore} o per codice ISBN) e inserisce il parametro di ricerca (il titolo, l\textquotesingle{}autore o il codice ISBN del libro che vogliamo cercare). Vengono restituite le informazioni del libro trovato. Se non viene trovato nessun libro restituisce {\ttfamily null}
-
 \begin{DoxyPrecond}{Precondizione}
-L\textquotesingle{}utente deve inserire una scelta 
 
-Il catalogo deve essere inizializzato 
+\begin{DoxyItemize}
+\item l != null
+\item l è un \doxylink{classgestione_catalogo_1_1_libro}{Libro} valido
+\end{DoxyItemize}
 \end{DoxyPrecond}
 \begin{DoxyPostcond}{Postcondizione}
-Il sistema mostra le informazioni relative al libro/libri che rispettano i criteri di ricerca
-\end{DoxyPostcond}
 
-\begin{DoxyParams}[1]{Parametri}
-\mbox{\texttt{in}}  & {\em parametro} & Stringa che contiene il parametro di ricerca \\
-\hline
-\mbox{\texttt{in}}  & {\em scelta} & Stringa che contiene la scelta per il metodo di ricerca\\
-\hline
-\end{DoxyParams}
+\begin{DoxyItemize}
+\item catalogo.\+contains(l) == true
+\item catalogo.\+size() == size\+\_\+precedente + 1 
+\end{DoxyItemize}
+\end{DoxyPostcond}
+\Hypertarget{classgestione_catalogo_1_1_catalogo_a5fccd3d57e607c1aa36fe3794fad7d51}\index{gestioneCatalogo.Catalogo@{gestioneCatalogo.Catalogo}!getCatalogo@{getCatalogo}}
+\index{getCatalogo@{getCatalogo}!gestioneCatalogo.Catalogo@{gestioneCatalogo.Catalogo}}
+\doxysubsubsection{\texorpdfstring{getCatalogo()}{getCatalogo()}}
+{\footnotesize\ttfamily \label{classgestione_catalogo_1_1_catalogo_a5fccd3d57e607c1aa36fe3794fad7d51} 
+Array\+List$<$ \mbox{\hyperlink{classgestione_catalogo_1_1_libro}{Libro}} $>$ gestione\+Catalogo.\+Catalogo.\+get\+Catalogo (\begin{DoxyParamCaption}{}{}\end{DoxyParamCaption})\hspace{0.3cm}{\ttfamily [inline]}}
+
+
+
+Ritorna il catalogo di libri. 
+
 \begin{DoxyReturn}{Restituisce}
-List$<$\+Libro$>$ Lista contenente oggetto/oggetti della classe libro che corrispondono alle criteri di ricerca inseriti 
+Array\+List contenente tutti i libri del catalogo
 \end{DoxyReturn}
+\begin{DoxyPrecond}{Precondizione}
+Nessuna precondizione
+\end{DoxyPrecond}
+\begin{DoxyPostcond}{Postcondizione}
+
+\begin{DoxyItemize}
+\item ritorno != null
+\item ritorno contiene gli stessi libri del catalogo 
+\end{DoxyItemize}
+\end{DoxyPostcond}
 \Hypertarget{classgestione_catalogo_1_1_catalogo_afc0bcab33c950800c1df12978a96e995}\index{gestioneCatalogo.Catalogo@{gestioneCatalogo.Catalogo}!leggiDaFile@{leggiDaFile}}
 \index{leggiDaFile@{leggiDaFile}!gestioneCatalogo.Catalogo@{gestioneCatalogo.Catalogo}}
 \doxysubsubsection{\texorpdfstring{leggiDaFile()}{leggiDaFile()}}
@@ -101,13 +96,31 @@ void gestione\+Catalogo.\+Catalogo.\+leggi\+Da\+File (\begin{DoxyParamCaption}\i
 
 
 
-Popola l\textquotesingle{}Array\+List catalogo con i dati contenuti nel file. 
+Carica il catalogo da un file CSV. 
+
+Legge libri da file CSV e li aggiunge al catalogo. Il catalogo corrente viene svuotato prima della lettura.
 
 
-\begin{DoxyParams}[1]{Parametri}
-\mbox{\texttt{in}}  & {\em nome\+File} & Nome del file dove sono conservati i dati dei libri \\
+\begin{DoxyParams}{Parametri}
+{\em nome\+File} & Il percorso del file CSV\\
 \hline
 \end{DoxyParams}
+\begin{DoxyPrecond}{Precondizione}
+
+\begin{DoxyItemize}
+\item nome\+File != null e non vuoto
+\item file deve esistere con formato valido
+\item righe\+: ISBN;Titolo;Autori;Anno;Copie\+Disp;Max\+Copie
+\end{DoxyItemize}
+\end{DoxyPrecond}
+\begin{DoxyPostcond}{Postcondizione}
+
+\begin{DoxyItemize}
+\item catalogo contiene i libri caricati da file
+\item solo libri con dati validi sono inseriti
+\item libri con dati non validi sono scartati 
+\end{DoxyItemize}
+\end{DoxyPostcond}
 \Hypertarget{classgestione_catalogo_1_1_catalogo_a14556b801b389edddccf6f83a0798e03}\index{gestioneCatalogo.Catalogo@{gestioneCatalogo.Catalogo}!modificaLibro@{modificaLibro}}
 \index{modificaLibro@{modificaLibro}!gestioneCatalogo.Catalogo@{gestioneCatalogo.Catalogo}}
 \doxysubsubsection{\texorpdfstring{modificaLibro()}{modificaLibro()}}
@@ -116,23 +129,33 @@ void gestione\+Catalogo.\+Catalogo.\+modifica\+Libro (\begin{DoxyParamCaption}\i
 
 
 
-Modifica i dati di un libro. 
+Modifica un libro nel catalogo. 
 
-Il libro\+Vecchio viene eliminato dal catalogo e viene aggiunto il libro\+Nuovo contenente le informazioni aggiornate del libro
+Sostituisce un libro con uno nuovo (mantiene la dimensione del catalogo).
 
-\begin{DoxyPrecond}{Precondizione}
-Il libro deve essere presente nel catalogo 
-\end{DoxyPrecond}
-\begin{DoxyPostcond}{Postcondizione}
-Le informazioni del libro vengono modificate
-\end{DoxyPostcond}
 
-\begin{DoxyParams}[1]{Parametri}
-\mbox{\texttt{in}}  & {\em libro\+Vecchio} & Oggetto della classe libro ceh contiene le informazioni vecchie del libro \\
+\begin{DoxyParams}{Parametri}
+{\em libro\+Vecchio} & Il libro da sostituire \\
 \hline
-\mbox{\texttt{in}}  & {\em libro\+Nuovo} & Oggetto della classe libro che contiene le informazioni aggiornate del libro \\
+{\em libro\+Nuovo} & Il libro con cui sostituire\\
 \hline
 \end{DoxyParams}
+\begin{DoxyPrecond}{Precondizione}
+
+\begin{DoxyItemize}
+\item libro\+Vecchio != null
+\item libro\+Vecchio presente nel catalogo
+\item libro\+Nuovo != null
+\end{DoxyItemize}
+\end{DoxyPrecond}
+\begin{DoxyPostcond}{Postcondizione}
+
+\begin{DoxyItemize}
+\item catalogo.\+contains(libro\+Vecchio) == false
+\item catalogo.\+contains(libro\+Nuovo) == true
+\item catalogo.\+size() invariato 
+\end{DoxyItemize}
+\end{DoxyPostcond}
 \Hypertarget{classgestione_catalogo_1_1_catalogo_a338c75518a7d398de8522b4a7eecd257}\index{gestioneCatalogo.Catalogo@{gestioneCatalogo.Catalogo}!rimuoviLibro@{rimuoviLibro}}
 \index{rimuoviLibro@{rimuoviLibro}!gestioneCatalogo.Catalogo@{gestioneCatalogo.Catalogo}}
 \doxysubsubsection{\texorpdfstring{rimuoviLibro()}{rimuoviLibro()}}
@@ -143,19 +166,27 @@ void gestione\+Catalogo.\+Catalogo.\+rimuovi\+Libro (\begin{DoxyParamCaption}\it
 
 Rimuove un libro dal catalogo. 
 
-\begin{DoxyPrecond}{Precondizione}
-Il libro deve essere presente nel catalogo 
+Elimina un libro dalla collezione.
 
-Il libro non deve avere prestiti attivi (tutte le copie del libro devono essere presenti in biblioteca) 
-\end{DoxyPrecond}
-\begin{DoxyPostcond}{Postcondizione}
-Il libro viene eliminato dal catalogo
-\end{DoxyPostcond}
 
-\begin{DoxyParams}[1]{Parametri}
-\mbox{\texttt{in}}  & {\em l} & Oggetto della classe libro che rappresenta il libro che vogliamo eliminare dal catalogo \\
+\begin{DoxyParams}{Parametri}
+{\em l} & Il libro da rimuovere\\
 \hline
 \end{DoxyParams}
+\begin{DoxyPrecond}{Precondizione}
+
+\begin{DoxyItemize}
+\item l != null
+\item l presente nel catalogo
+\end{DoxyItemize}
+\end{DoxyPrecond}
+\begin{DoxyPostcond}{Postcondizione}
+
+\begin{DoxyItemize}
+\item catalogo.\+contains(l) == false
+\item catalogo.\+size() == size\+\_\+precedente -\/ 1 
+\end{DoxyItemize}
+\end{DoxyPostcond}
 \Hypertarget{classgestione_catalogo_1_1_catalogo_aabafb4c067204e76b2807a6a0ffcacbd}\index{gestioneCatalogo.Catalogo@{gestioneCatalogo.Catalogo}!stampaSuFile@{stampaSuFile}}
 \index{stampaSuFile@{stampaSuFile}!gestioneCatalogo.Catalogo@{gestioneCatalogo.Catalogo}}
 \doxysubsubsection{\texorpdfstring{stampaSuFile()}{stampaSuFile()}}
@@ -164,13 +195,30 @@ void gestione\+Catalogo.\+Catalogo.\+stampa\+Su\+File (\begin{DoxyParamCaption}\
 
 
 
-Salva il catalogo su un file. 
+Salva il catalogo su un file CSV. 
+
+Scrive tutti i libri del catalogo su file in formato CSV.
 
 
-\begin{DoxyParams}[1]{Parametri}
-\mbox{\texttt{in}}  & {\em nome\+File} & contiene il nome del file su cui salvare il catalogo \\
+\begin{DoxyParams}{Parametri}
+{\em nome\+File} & Il percorso del file di output\\
 \hline
 \end{DoxyParams}
+\begin{DoxyPrecond}{Precondizione}
+
+\begin{DoxyItemize}
+\item nome\+File != null e non vuoto
+\item percorso accessibile per scrittura
+\end{DoxyItemize}
+\end{DoxyPrecond}
+\begin{DoxyPostcond}{Postcondizione}
+
+\begin{DoxyItemize}
+\item file creato/sovrascritto con dati catalogo
+\item catalogo non modificato
+\item intestazione CSV\+: ISBN;Titolo;Autori;Anno;Copie\+Disp;Max\+Copie 
+\end{DoxyItemize}
+\end{DoxyPostcond}
 \Hypertarget{classgestione_catalogo_1_1_catalogo_a01c58001d5dfae8ef19988a0e11f5a94}\index{gestioneCatalogo.Catalogo@{gestioneCatalogo.Catalogo}!toString@{toString}}
 \index{toString@{toString}!gestioneCatalogo.Catalogo@{gestioneCatalogo.Catalogo}}
 \doxysubsubsection{\texorpdfstring{toString()}{toString()}}
@@ -179,13 +227,62 @@ String gestione\+Catalogo.\+Catalogo.\+to\+String (\begin{DoxyParamCaption}{}{}\
 
 
 
-Il metodo traduce le informazioni contenute dall\textquotesingle{}oggetto \doxylink{classgestione_catalogo_1_1_libro}{Libro} in stringa. 
+Converte il catalogo in una stringa formato CSV. 
+
+Ordina i libri per titolo e genera una stringa in formato CSV.
 
 \begin{DoxyReturn}{Restituisce}
-La stringa contenente l\textquotesingle{}oggetto libro 
+Stringa con formato\+: ISBN;titolo;autori;anno;copie;max\+Copie~\newline
+ per ogni libro
 \end{DoxyReturn}
+\begin{DoxyPrecond}{Precondizione}
+Nessuna precondizione
+\end{DoxyPrecond}
+\begin{DoxyPostcond}{Postcondizione}
+
+\begin{DoxyItemize}
+\item ritorno != null
+\item catalogo ordinato per titolo
+\item catalogo non permanentemente modificato in ordine 
+\end{DoxyItemize}
+\end{DoxyPostcond}
+\Hypertarget{classgestione_catalogo_1_1_catalogo_ad8797677407ce77d05ff3eff72e7ad9c}\index{gestioneCatalogo.Catalogo@{gestioneCatalogo.Catalogo}!trovaLibro@{trovaLibro}}
+\index{trovaLibro@{trovaLibro}!gestioneCatalogo.Catalogo@{gestioneCatalogo.Catalogo}}
+\doxysubsubsection{\texorpdfstring{trovaLibro()}{trovaLibro()}}
+{\footnotesize\ttfamily \label{classgestione_catalogo_1_1_catalogo_ad8797677407ce77d05ff3eff72e7ad9c} 
+\mbox{\hyperlink{classgestione_catalogo_1_1_libro}{Libro}} gestione\+Catalogo.\+Catalogo.\+trova\+Libro (\begin{DoxyParamCaption}\item[{String}]{ISBN}{}\end{DoxyParamCaption})\hspace{0.3cm}{\ttfamily [inline]}}
+
+
+
+Ricerca un libro per ISBN. 
+
+Cerca un libro nel catalogo usando l\textquotesingle{}ISBN come chiave di ricerca.
+
+
+\begin{DoxyParams}{Parametri}
+{\em ISBN} & L\textquotesingle{}ISBN da cercare\\
+\hline
+\end{DoxyParams}
+\begin{DoxyReturn}{Restituisce}
+Il \doxylink{classgestione_catalogo_1_1_libro}{Libro} trovato, null se non presente
+\end{DoxyReturn}
+\begin{DoxyPrecond}{Precondizione}
+
+\begin{DoxyItemize}
+\item ISBN != null e non vuoto
+\item ISBN valido secondo \doxylink{classgestione_catalogo_1_1_validatore_libro}{Validatore\+Libro}
+\end{DoxyItemize}
+\end{DoxyPrecond}
+\begin{DoxyPostcond}{Postcondizione}
+
+\begin{DoxyItemize}
+\item se ritorna L != null\+: L.\+get\+ISBN().equals(\+ISBN)
+\item se ritorna null\+: nessun libro con questo ISBN
+\item catalogo non modificato 
+\end{DoxyItemize}
+\end{DoxyPostcond}
 
 
 La documentazione per questa classe è stata generata a partire dal seguente file\+:\begin{DoxyCompactItemize}
 \item 
-src/main/java/gestione\+Catalogo/\mbox{\hyperlink{_catalogo_8java}{Catalogo.\+java}}\end{DoxyCompactItemize}
+src/main/java/gestione\+Catalogo/Catalogo.\+java\end{DoxyCompactItemize}

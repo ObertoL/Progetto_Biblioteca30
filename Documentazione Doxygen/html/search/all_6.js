@@ -1,5 +1,6 @@
 var searchData=
 [
-  ['indietrobtn_0',['indietroBTN',['../classcom_1_1mycompany_1_1progettogestionebiblioteca_1_1_elenco_controller.html#ac7ccfae446d1f5916c293ece0d55a64c',1,'com::mycompany::progettogestionebiblioteca::ElencoController']]],
-  ['initialize_1',['initialize',['../classcom_1_1mycompany_1_1progettogestionebiblioteca_1_1_elenco_controller.html#a6af9552e4a7fe2d7cc7e4bb7340228b4',1,'com.mycompany.progettogestionebiblioteca.ElencoController.initialize()'],['../classcom_1_1mycompany_1_1progettogestionebiblioteca_1_1_schermata_iniziale_controller.html#a1cbaf7cb884da1fc9846c45fdefc54d5',1,'com.mycompany.progettogestionebiblioteca.SchermataInizialeController.initialize()']]]
+  ['modificadatiprestito_0',['modificaDatiPrestito',['../classgestione_prestiti_1_1_prestiti.html#a68d04acbe954a9f957530ec0e2411602',1,'gestionePrestiti::Prestiti']]],
+  ['modificadatistudente_1',['modificaDatiStudente',['../classgestione_studenti_1_1_elenco.html#ab030019482abb60f1ac5bc051d96110e',1,'gestioneStudenti::Elenco']]],
+  ['modificalibro_2',['modificaLibro',['../classgestione_catalogo_1_1_catalogo.html#a14556b801b389edddccf6f83a0798e03',1,'gestioneCatalogo::Catalogo']]]
 ];

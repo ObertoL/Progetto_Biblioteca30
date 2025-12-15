@@ -1,30 +1,21 @@
 var indexSectionsWithContent =
 {
-  0: "acdeghilmprst",
-  1: "acelmps",
-  2: "cgm",
-  3: "acelmps",
-  4: "acdeghilmprst",
-  5: "eimr"
+  0: "acdeglmprstv",
+  1: "acelpsv",
+  2: "acdeglmprst"
 };
 
 var indexSectionNames =
 {
   0: "all",
   1: "classes",
-  2: "namespaces",
-  3: "files",
-  4: "functions",
-  5: "variables"
+  2: "functions"
 };
 
 var indexSectionLabels =
 {
   0: "Tutto",
   1: "Classi",
-  2: "Namespace",
-  3: "File",
-  4: "Funzioni",
-  5: "Variabili"
+  2: "Funzioni"
 };
 

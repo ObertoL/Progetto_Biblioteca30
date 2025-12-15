@@ -5,7 +5,6 @@ var classgestione_catalogo_1_1_libro =
     [ "aumentaCopie", "classgestione_catalogo_1_1_libro.html#a24321b8ec7845337f40e5f1e6dc7ea76", null ],
     [ "compareTo", "classgestione_catalogo_1_1_libro.html#a985996e3d96f0b36a9da76c708ee145d", null ],
     [ "diminuisciCopie", "classgestione_catalogo_1_1_libro.html#a3be60c9c8e4c016c8fcfb8366848d393", null ],
-    [ "equals", "classgestione_catalogo_1_1_libro.html#ad191f6872241cd9c5fcb181c9b6b6b4f", null ],
     [ "getAnnoPubblicazione", "classgestione_catalogo_1_1_libro.html#acc19a6bd5b95686c48a3d5463e1835f7", null ],
     [ "getAutori", "classgestione_catalogo_1_1_libro.html#a0178bd4f9b6c57fd442372b24cf27f98", null ],
     [ "getISBN", "classgestione_catalogo_1_1_libro.html#a87fbc422bbc98b9f329303ad10a8750b", null ],
