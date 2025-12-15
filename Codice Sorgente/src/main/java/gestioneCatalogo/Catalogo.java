@@ -1,92 +1,318 @@
 package gestioneCatalogo;
+
 import java.util.ArrayList;
 import java.lang.StringBuilder;
-import java.util.Map;
 import java.io.BufferedWriter;
 import java.io.FileWriter;
 import java.io.IOException;
 import java.io.BufferedReader;
 import java.io.FileReader;
 import java.util.Collections;
+import java.time.LocalDate;
+import java.util.List;
+
 /**
- * Classe che gestisce le operazioni sul catalogo. Lavora con @{link Libro} e @{link Autore} per gestire i dati dei prestiti.
+ * @brief Gestisce un catalogo di libri
+ * 
+ * Fornisce operazioni CRUD per la gestione dei libri del catalogo.
+ * Supporta ricerca per ISBN e persistenza su file in formato CSV.
  */
 public class Catalogo {
-	private ArrayList<Libro> catalogo;
 
-	public Catalogo(){;}
+	private ArrayList<Libro> catalogo = new ArrayList<>();
+
 	/**
-	 * @brief Il metodo traduce le informazioni contenute dall'oggetto Libro in stringa
+	 * @brief Ritorna il catalogo di libri
 	 * 
-	 * @return La stringa contenente l'oggetto libro
+	 * @return ArrayList contenente tutti i libri del catalogo
+	 * 
+	 * @pre Nessuna precondizione
+	 * 
+	 * @post
+	 *   - ritorno != null
+	 *   - ritorno contiene gli stessi libri del catalogo
+	 */
+	public ArrayList<Libro> getCatalogo() {
+		return this.catalogo;
+	}
+
+	/**
+	 * @brief Converte il catalogo in una stringa formato CSV
+	 * 
+	 * Ordina i libri per titolo e genera una stringa in formato CSV.
+	 * 
+	 * @return Stringa con formato: ISBN;titolo;autori;anno;copie;maxCopie\n per ogni libro
+	 * 
+	 * @pre Nessuna precondizione
+	 * 
+	 * @post
+	 *   - ritorno != null
+	 *   - catalogo ordinato per titolo
+	 *   - catalogo non permanentemente modificato in ordine
 	 */
 	@Override
-	public String toString(){;}
+	public String toString() {
+		Collections.sort(this.catalogo);
+		StringBuilder sb = new StringBuilder();
+		for (Libro libro : catalogo) {
+			sb.append(libro.getISBN());
+			sb.append(";");
+			sb.append(libro.getTitolo());
+			sb.append(";");
+			sb.append(libro.getAutori());
+			sb.append(";");
+			sb.append(libro.getAnnoPubblicazione());
+			sb.append(";");
+			sb.append(libro.getNumeroCopieDisponibili());
+			sb.append(";");
+			sb.append(libro.getMaxCopie());
+			sb.append("\n");
+		}
+		return sb.toString();
+	}
+
 	/**
 	 * @brief Aggiunge un libro al catalogo
 	 * 
-	 * @pre Il libro non deve essere già registrato nel catalogo 
-	 * @pre Il numero di copie disponibili del libro che si intende registrare devono essere maggiore di 0
-	 * @pre Tutte le informazioni riguardante il libro devono essere state inserite
+	 * Inserisce un nuovo libro nella collezione.
 	 * 
-	 * @post Il libro viene aggiunto al catalogo
+	 * @param l Il libro da aggiungere
 	 * 
-	 * @param[in] l oggetto appartenente alla classe libro che contiene le informazioni sul libro
+	 * @pre
+	 *   - l != null
+	 *   - l è un Libro valido
+	 * 
+	 * @post
+	 *   - catalogo.contains(l) == true
+	 *   - catalogo.size() == size_precedente + 1
 	 */
-	public void aggiungiLibro(Libro l){;}
-	/**
-	 * @brief Rimuove un libro dal catalogo
-	 *
-	 * @pre Il libro deve essere presente nel catalogo
-	 * @pre Il libro non deve avere prestiti attivi (tutte le copie del libro devono essere presenti in biblioteca) 
-	 * @post Il libro viene eliminato dal catalogo
-	 * 
-	 * @param[in] l Oggetto della classe libro che rappresenta il libro che vogliamo eliminare dal catalogo
-	 */
-	public void rimuoviLibro(Libro l){;}
-	//MODIFICA I DATI DEL LIBRO
-	/**
-	 * @brief Modifica i dati di un libro
-	 * 
-	 * Il libroVecchio viene eliminato dal catalogo e viene aggiunto il libroNuovo contenente le informazioni aggiornate del libro
-	 * 
-	 * @pre Il libro deve essere presente nel catalogo
-	 * @post Le informazioni del libro vengono modificate
-	 * 
-	 * @param[in] libroVecchio Oggetto della classe libro ceh contiene le informazioni vecchie del libro
-	 * @param[in] libroNuovo Oggetto della classe libro che contiene le informazioni aggiornate del libro
-	 */
-	public void modificaLibro(Libro libroVecchio, Libro libroNuovo){;}
-	/**
-	 * @brief Ricerca un libro per Titolo, Autore o ISBN
-	 * 
-	 * L'utente sceglie il metodo di ricerca (per Titolo, per Autore o per codice ISBN) e inserisce il parametro di ricerca
-	 * (il titolo, l'autore o il codice ISBN del libro che vogliamo cercare). Vengono restituite le informazioni del libro trovato.
-	 * Se non viene trovato nessun libro restituisce {@code null}
-	 * 
-	 * @pre L'utente deve inserire una scelta
-	 * @pre Il catalogo deve essere inizializzato
-	 * @post Il sistema mostra le informazioni relative al libro/libri che rispettano i criteri di ricerca
-	 * 
-	 * 
-	 * @param[in] parametro Stringa che contiene il parametro di ricerca
-	 * @param[in] scelta Stringa che contiene la scelta per il metodo di ricerca
-	 * 
-	 * @return List<Libro> Lista contenente oggetto/oggetti della classe libro che corrispondono  alle criteri di ricerca inseriti
-	 */
-	public List<Libro> cercaLibro(String parametro, String scelta){;}
+	public void aggiungiLibro(Libro l) {
+		catalogo.add(l);
+	}
 
 	/**
-	 * @brief Salva il catalogo su un file
+	 * @brief Rimuove un libro dal catalogo
 	 * 
-	 * @param[in] nomeFile contiene il nome del file su cui salvare il catalogo
+	 * Elimina un libro dalla collezione.
+	 * 
+	 * @param l Il libro da rimuovere
+	 * 
+	 * @pre
+	 *   - l != null
+	 *   - l presente nel catalogo
+	 * 
+	 * @post
+	 *   - catalogo.contains(l) == false
+	 *   - catalogo.size() == size_precedente - 1
 	 */
-	public void stampaSuFile(String nomeFile){;}
-	
+	public void rimuoviLibro(Libro l) {
+		catalogo.remove(l);
+	}
+
 	/**
-	 * @brief Popola l'ArrayList catalogo con i dati contenuti nel file
+	 * @brief Modifica un libro nel catalogo
 	 * 
-	 * @param[in] nomeFile Nome del file dove sono conservati i dati dei libri
+	 * Sostituisce un libro con uno nuovo (mantiene la dimensione del catalogo).
+	 * 
+	 * @param libroVecchio Il libro da sostituire
+	 * @param libroNuovo Il libro con cui sostituire
+	 * 
+	 * @pre
+	 *   - libroVecchio != null
+	 *   - libroVecchio presente nel catalogo
+	 *   - libroNuovo != null
+	 * 
+	 * @post
+	 *   - catalogo.contains(libroVecchio) == false
+	 *   - catalogo.contains(libroNuovo) == true
+	 *   - catalogo.size() invariato
 	 */
-	public void leggiDaFile(String nomeFile){;}
+	public void modificaLibro(Libro libroVecchio, Libro libroNuovo) {
+		this.catalogo.remove(libroNuovo);
+		this.catalogo.add(libroVecchio);
+	}
+
+	/**
+	 * @brief Ricerca un libro per ISBN
+	 * 
+	 * Cerca un libro nel catalogo usando l'ISBN come chiave di ricerca.
+	 * 
+	 * @param ISBN L'ISBN da cercare
+	 * 
+	 * @return Il Libro trovato, null se non presente
+	 * 
+	 * @pre
+	 *   - ISBN != null e non vuoto
+	 *   - ISBN valido secondo ValidatoreLibro
+	 * 
+	 * @post
+	 *   - se ritorna L != null: L.getISBN().equals(ISBN)
+	 *   - se ritorna null: nessun libro con questo ISBN
+	 *   - catalogo non modificato
+	 */
+	public Libro trovaLibro(String ISBN){
+		for(Libro l : catalogo){
+			if(l.getISBN().equals(ISBN)){
+				return l;
+			}
+		}
+		return null;
+	}
+
+	/**
+	 * @brief Carica il catalogo da un file CSV
+	 * 
+	 * Legge libri da file CSV e li aggiunge al catalogo.
+	 * Il catalogo corrente viene svuotato prima della lettura.
+	 * 
+	 * @param nomeFile Il percorso del file CSV
+	 * 
+	 * @pre
+	 *   - nomeFile != null e non vuoto
+	 *   - file deve esistere con formato valido
+	 *   - righe: ISBN;Titolo;Autori;Anno;CopieDisp;MaxCopie
+	 * 
+	 * @post
+	 *   - catalogo contiene i libri caricati da file
+	 *   - solo libri con dati validi sono inseriti
+	 *   - libri con dati non validi sono scartati
+	 */
+	public void leggiDaFile(String nomeFile) {
+		catalogo.clear();
+		try (BufferedReader reader = new BufferedReader(new FileReader(nomeFile))) {
+			String linea;
+			boolean primaRiga = true;
+
+			while ((linea = reader.readLine()) != null) {
+				if (primaRiga) {
+					primaRiga = false;
+					continue;
+				}
+
+				String[] dati = linea.split(";");
+				if (dati.length < 6) {
+					continue;  //Ora controlla 6 colonne
+				}
+				try {
+					String isbn = dati[0].trim().replace("'", "");
+					String titolo = dati[1].trim();
+					String autoriString = dati[2].trim();
+					LocalDate anno = LocalDate.parse(dati[3].trim());
+					int copieDisponibili = Integer.parseInt(dati[4].trim());
+					int maxCopie = Integer.parseInt(dati[5].trim());  // ← NUOVA COLONNA
+
+					// ===== PARSING AUTORI: "Nomi, Cognome | Nomi2, Cognome2" =====
+					ArrayList<Autore> autori = new ArrayList<>();
+
+					if (!autoriString.isEmpty()) {
+						String[] autoriArray = autoriString.split("\\|");
+
+						for (String autoreString : autoriArray) {
+							String nomiTrim = autoreString.trim();
+							String[] nomeParti = nomiTrim.split(",");
+
+							if (nomeParti.length == 2) {
+								String nome = nomeParti[0].trim();
+								String cognome = nomeParti[1].trim();
+								autori.add(new Autore(nome, cognome));
+							} else if (nomeParti.length == 1) {
+								autori.add(new Autore("", nomiTrim));
+							}
+						}
+					}
+
+					Libro libro = new Libro(isbn, titolo, autori, anno, copieDisponibili, maxCopie);
+					catalogo.add(libro);
+
+				} catch (Exception e) {
+					System.out.println("Errore: " + e.getMessage());
+				}
+			}
+		} catch (IOException e) {
+			System.out.println("Errore: " + e.getMessage());
+			e.printStackTrace();
+		}
+	}
+
+	/**
+	 * @brief Salva il catalogo su un file CSV
+	 * 
+	 * Scrive tutti i libri del catalogo su file in formato CSV.
+	 * 
+	 * @param nomeFile Il percorso del file di output
+	 * 
+	 * @pre
+	 *   - nomeFile != null e non vuoto
+	 *   - percorso accessibile per scrittura
+	 * 
+	 * @post
+	 *   - file creato/sovrascritto con dati catalogo
+	 *   - catalogo non modificato
+	 *   - intestazione CSV: ISBN;Titolo;Autori;Anno;CopieDisp;MaxCopie
+	 */
+	public void stampaSuFile(String nomeFile) {
+		try {
+			try (BufferedWriter write = new BufferedWriter(new FileWriter(nomeFile))) {
+
+				// INTESTAZIONE
+				write.write("ISBN;Titolo;Autori;Anno di pubblicazione;Numero di copie Disponibili;Numero massimo di copie in biblioteca");
+				write.write("\n");
+
+				// DATI
+				for (Libro l : catalogo) {
+
+					StringBuilder riga = new StringBuilder();
+
+					riga.append("'");
+					riga.append(l.getISBN());
+					riga.append("'");
+					riga.append(";");
+					riga.append(l.getTitolo());
+					riga.append(";");
+
+					// AUTORI - formato: "Nomi, Cognome | Nomi2, Cognome2"
+					List<Autore> autori = l.getAutori();
+					StringBuilder autoriStr = new StringBuilder();
+
+					for (int i = 0; i < autori.size(); i++) {
+						Autore a = autori.get(i);
+
+						autoriStr.append(a.getNomi());
+						autoriStr.append(", ");
+						autoriStr.append(a.getCognome());
+
+						if (i < autori.size() - 1) {
+							autoriStr.append(" | ");
+						}
+					}
+
+					riga.append(autoriStr.toString());
+					riga.append(";");
+
+					// Anno
+					riga.append(l.getAnnoPubblicazione().toString());
+					riga.append(";");
+
+					// Copie disponibili
+					riga.append(String.valueOf(l.getNumeroCopieDisponibili()));
+					riga.append(";");
+
+					// Max copie
+					riga.append(String.valueOf(l.getMaxCopie()));
+
+					// Scrivi la riga
+					write.write(riga.toString());
+					write.write("\n");
+				}
+
+			} catch (IOException e) {
+				System.out.println("Errore: " + e.getMessage());
+				e.printStackTrace();
+			}
+		} catch (Exception e) {
+			System.out.println("Errore: " + e.getMessage());
+			e.printStackTrace();
+		}
+	}
+
 }

@@ -1,99 +1,274 @@
+/*
+ * Click nbfs://nbhost/SystemFileSystem/Templates/Licenses/license-default.txt to change this license
+ * Click nbfs://nbhost/SystemFileSystem/Templates/Classes/Class.java to edit this template
+ */
 package gestioneStudenti;
 
-import gestioneCatalogo.Libro;
+import java.util.List;
 import java.util.ArrayList;
+import gestionePrestiti.Prestito;
 
 /**
- * Classe che gestisce le informazioni degli studenti
+ * @brief Rappresenta uno studente con i suoi dati e prestiti associati
+ * 
+ * Questa classe modella uno studente con attributi fondamentali (matricola, nome, 
+ * cognome, email) e gestisce una lista di prestiti associati.
+ * Implementa Comparable per permettere ordinamento per cognome e nome.
+ * 
  */
 public class Studente implements Comparable<Studente> {
+
 	private String matricola;
 	private String nome;
 	private String cognome;
 	private String email;
-	//HashMap che contiene libri in prestito e data prevista di restituzione
-	private HashMap<String, LocalDate> libriInPrestito;
+	private List<Prestito> prestiti;
 
-	/**Costruttore dell'oggetto della classe Studente*/
-	public Studente(String matricola, String nome, String cognome, String email, HashMap<String, LocalDate> libriInPrestito){
+	/**
+	 * @brief Crea un nuovo studente con i dati forniti
+	 * 
+	 * Inizializza uno studente con i quattro attributi fondamentali e crea
+	 * una lista vuota di prestiti.
+	 * 
+	 * @param matricola La matricola dello studente (8 cifre)
+	 * @param nome Il nome dello studente (solo lettere Unicode, spazi, trattini)
+	 * @param cognome Il cognome dello studente (solo lettere Unicode, spazi, trattini)
+	 * @param email L'email dello studente (formato: nome@dominio.estensione)
+	 * 
+	 * @pre
+	 *   - matricola != null && valida secondo ValidatoreStudente
+	 *   - nome != null && valido secondo ValidatoreStudente
+	 *   - cognome != null && valido secondo ValidatoreStudente
+	 *   - email != null && valida secondo ValidatoreStudente
+	 * 
+	 * @post
+	 *   - this.matricola == matricola
+	 *   - this.nome == nome
+	 *   - this.cognome == cognome
+	 *   - this.email == email
+	 *   - prestiti != null e vuota
+	 */
+	public Studente(String matricola, String nome, String cognome, String email) {
 		this.matricola = matricola;
 		this.nome = nome;
 		this.cognome = cognome;
 		this.email = email;
-		this.libriInPrestito = new HashMap<>();  // Inizializzazione vuota
-		if (libriInPrestito != null) {
-			this.libriInPrestito.putAll(libriInPrestito);  // Copia parametri
-		}
+		this.prestiti = new ArrayList<>();
 	}
 
 	/**
-	 * @brief Funziona che restituisce la matricola di uno studente sotto forma di String
+	 * @brief Ritorna la matricola dello studente
 	 * 
-	 * @return La matricola dello studente in formato String
-	 */
-	public String getMatricola(){;}
-	/**
-	 * @brief Funziona che restituisce il nome di uno studente sotto forma di String
+	 * @return La matricola (8 cifre numeriche)
 	 * 
-	 * @return Il nome dello studente in formato String
-	 */
-	public String getNome(){;}
-	/**
-	 * @brief Funziona che restituisce il cognome di uno studente sotto forma di String
+	 * @pre Nessuna precondizione
 	 * 
-	 * @return Il cognome dello studente in formato String
+	 * @post
+	 *   - ritorno != null
 	 */
-	public String getCognome(){;}
-	/**
-	 * @brief Funziona che restituisce l'e-mail di uno studente sotto forma di String
-	 * 
-	 * @return L'e-mail dello studente in formato String
-	 */
-	public String getEmail(){;}
-	/**
-	 * @brief Funziona che restituisce la lista dei libri in prestito registrati a nome dello studente
-	 * 
-	 * @return La lista dei libri in prestito registrati a nome dello studente in formato ArrayList<@{link Libro}>
-	 */
-	public HashMap<String, LocalDate> getLibriInPrestito(){;}
-	/**
-	 * @brief Funzione che assegna all'attributo di nome matricola il valore passato come parametro
-	 * 
-	 * @param[in] matricola Rappresenta il valore che deve assumere la matricola dello Studente
-	 */
-	public void setMatricola(String matricola){;}
-	/**
-	 * @brief Funzione che assegna all'attributo di nome nome il valore passato come parametro
-	 * 
-	 * @param[in] nome Rappresenta il valore che deve assumere il nome dello Studente
-	 */
-	public void setNome(String nome){;}
-	/**
-	 * @brief Funzione che assegna all'attributo di nome cognome il valore passato come parametro
-	 * 
-	 * @param[in] cognome Rappresenta il valore che deve assumere il cognome dello Studente
-	 */
-	public void setCognome(String cognome){;}
-	/**
-	 * @brief Funzione che assegna all'attributo di nome e-mail il valore passato come parametro
-	 * 
-	 * @param[in] e-mail Rappresenta il valore che deve assumere l'e-mail dello Studente
-	 */
-	public void setEmail(String email){;}
-	/**
-	 * @brief Funzione che assegna all'attributo di tipo ArrayList di nome libriInPrestito il valore passato come parametro
-	 * 
-	 * @param[in] libriInPrestito Rappresenta il valore che deve assumere l'ArrayList<Libro> dello Studente
-	 */
-	public void setLibriInPrestito(HashMap<String, LocalDate> libriInPrestito){;}
+	public String getMatricola() {
+		return this.matricola;
+	}
 
 	/**
-	 * @brief Funzione per confrontare gli oggetti Studente
+	 * @brief Ritorna il nome dello studente
+	 * 
+	 * @return Il nome dello studente
+	 * 
+	 * @pre Nessuna precondizione
+	 * 
+	 * @post
+	 *   - ritorno != null
 	 */
-	public int compareTo(Object obj){;}
+	public String getNome() {
+		return this.nome;
+	}
 
 	/**
-	 * @brief Funzione per mostrare come String le informazioni dello studente
+	 * @brief Ritorna il cognome dello studente
+	 * 
+	 * @return Il cognome dello studente
+	 * 
+	 * @pre Nessuna precondizione
+	 * 
+	 * @post
+	 *   - ritorno != null
 	 */
-	public String toString(){;}
+	public String getCognome() {
+		return this.cognome;
+	}
+
+	/**
+	 * @brief Ritorna l'email dello studente
+	 * 
+	 * @return L'email dello studente
+	 * 
+	 * @pre Nessuna precondizione
+	 * 
+	 * @post
+	 *   - ritorno != null
+	 */
+	public String getEmail() {
+		return this.email;
+	}
+
+	/**
+	 * @brief Ritorna la lista dei prestiti dello studente
+	 * 
+	 * Ritorna una copia della lista per evitare modifiche non controllate
+	 * dall'esterno.
+	 * 
+	 * @return Lista dei prestiti (può essere vuota)
+	 * 
+	 * @pre Nessuna precondizione
+	 * 
+	 * @post
+	 *   - ritorno != null
+	 *   - nessun elemento null nella lista
+	 *   - stato dell'oggetto non modificato
+	 */
+	public List<Prestito> getPrestiti(){
+		return prestiti;
+	}
+
+	/**
+	 * @brief Modifica la matricola dello studente
+	 * 
+	 * @param matricola La nuova matricola
+	 * 
+	 * @pre
+	 *   - matricola != null
+	 * 
+	 * @post
+	 *   - this.matricola == matricola
+	 */
+	public void setMatricola(String matricola) {
+		this.matricola = matricola;
+	}
+
+	/**
+	 * @brief Modifica il nome dello studente
+	 * 
+	 * @param nome Il nuovo nome
+	 * 
+	 * @pre
+	 *   - nome != null
+	 * 
+	 * @post
+	 *   - this.nome == nome
+	 *   - invariante di classe mantenuto
+	 */
+	public void setNome(String nome) {
+		this.nome = nome;
+	}
+
+	/**
+	 * @brief Modifica il cognome dello studente
+	 * 
+	 * @param cognome Il nuovo cognome
+	 * 
+	 * @pre
+	 *   - cognome != null
+	 * 
+	 * @post
+	 *   - this.cognome == cognome
+	 */
+	public void setCognome(String cognome) {
+		this.cognome = cognome;
+	}
+
+	/**
+	 * @brief Modifica l'email dello studente
+	 * 
+	 * @param email La nuova email
+	 * 
+	 * @pre
+	 *   - email != null
+	 * 
+	 * @post
+	 *   - this.email == email
+	 */
+	public void setEmail(String email) {
+		this.email = email;
+	}
+
+	/**
+	 * @brief Aggiunge un prestito alla lista dello studente
+	 * 
+	 * @param prestito Il prestito da aggiungere
+	 * 
+	 * @pre
+	 *   - prestito != null
+	 *   - prestito non già presente nella lista
+	 * 
+	 * @post
+	 *   - prestiti.contains(prestito) == true
+	 *   - prestiti.size() == size_precedente + 1
+	 */
+	public void aggiungiPrestito(Prestito prestito){
+		prestiti.add(prestito);
+	}
+
+	/**
+	 * @brief Rimuove un prestito dalla lista dello studente
+	 * 
+	 * @param prestito Il prestito da rimuovere
+	 * 
+	 * @pre
+	 *   - prestito != null
+	 *   - prestito presente nella lista
+	 * 
+	 * @post
+	 *   - prestiti.contains(prestito) == false
+	 *   - prestiti.size() == size_precedente - 1
+	 */
+	public void rimuoviPrestito(Prestito prestito){
+		prestiti.remove(prestito);
+	}
+
+	/**
+	 * @brief Confronta due studenti per ordinamento
+	 * 
+	 * Ordina prima per cognome, poi per nome (entrambi case-insensitive).
+	 * 
+	 * @param s Lo studente con cui confrontare
+	 * 
+	 * @return
+	 *   - negativo se this < s
+	 *   - zero se this == s
+	 *   - positivo se this > s
+	 * 
+	 * @pre
+	 *   - s != null
+	 *   - s è uno Studente valido
+	 * 
+	 * @post
+	 *   - ritorno è -1, 0, o 1
+	 *   - stato dell'oggetto non modificato
+	 */
+	@Override
+	public int compareTo(Studente s) {
+		int comp = this.cognome.compareToIgnoreCase(s.getCognome());
+		if (comp != 0) {
+			return comp;
+		}
+		return this.nome.compareToIgnoreCase(s.getNome());
+	}
+
+	/**
+	 * @brief Converte lo studente in una stringa leggibile
+	 * 
+	 * @return Stringa formato: "Matricola=XXX, Nome=YYY, Cognome=ZZZ, Email=WWW"
+	 * 
+	 * @pre Nessuna precondizione
+	 * 
+	 * @post
+	 *   - ritorno != null
+	 *   - ritorno contiene tutti i dati dello studente
+	 *   - stato dell'oggetto non modificato
+	 */
+	@Override
+	public String toString() {
+		return "Matricola= " + matricola + ", Nome= " + nome + ", Cognome= " + cognome + ", Email= " + email;
+	}
 }

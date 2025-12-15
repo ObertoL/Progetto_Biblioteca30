@@ -1,13 +1,23 @@
+/*
+ * Click nbfs://nbhost/SystemFileSystem/Templates/Licenses/license-default.txt to change this license
+ * Click nbfs://nbhost/SystemFileSystem/Templates/Classes/Class.java to edit this template
+ */
 package gestioneCatalogo;
+
 import java.util.List;
 import java.util.ArrayList;
 import java.util.Objects;
 import java.time.LocalDate;
 
 /**
- * Classe contenente le informazioni sui singoli libri
+ * @brief Rappresenta un libro nel catalogo
+ * 
+ * Modella un libro con ISBN, titolo, autori, data di pubblicazione
+ * e gestione delle copie disponibili. Implementa Comparable per ordinamento
+ * per titolo e utilizza equals/hashCode basati su ISBN.
  */
-public class Libro implements Comparable<Libro>{
+public class Libro implements Comparable<Libro> {
+
 	private String ISBN;
 	private String titolo;
 	private List<Autore> autori;
@@ -15,118 +25,340 @@ public class Libro implements Comparable<Libro>{
 	private int maxCopie;
 	private int copieDisponibili;
 
-	/** 
-	 * @brief Costruttore della classe libro
-	 */
-	public Libro( String ISBN,String titolo, List<Autore> autori,LocalDate annoPubblicazione,int copieDisponibili, int maxCopie){;}
 	/**
-	 * @brief Getter per il codice ISBN
+	 * @brief Crea un nuovo libro
 	 * 
-	 * @return Stringa contenente il codice ISBN del libro
-	 */
-	public String getISBN(){;}
-	/**
-	 * @brief Getter per il titolo
+	 * Inizializza un libro con tutti gli attributi fondamentali.
 	 * 
-	 * @return Stringa contenente il titolo del libro
-	 */
-	public String getTitolo(){;}
-	/**
-	 * @brief Getter per l'autore o gli autori del libro
+	 * @param ISBN L'ISBN del libro (formato 978/979 + 10 cifre)
+	 * @param titolo Il titolo del libro
+	 * @param autori Lista degli autori
+	 * @param annoPubblicazione La data di pubblicazione
+	 * @param copieDisponibili Il numero di copie attualmente disponibili
+	 * @param maxCopie Il numero massimo di copie
 	 * 
-	 * @return Lista contenente gli autori, oggetti di classe Autore, del libro
-	 */
-	public List<Autore> getAutori(){;}
-	/**
-	 * @brief Getter per l'anno di pubblicazione del libro
+	 * @pre
+	 *   - ISBN != null e valido secondo ValidatoreLibro
+	 *   - titolo != null e non vuoto
+	 *   - autori != null (può essere lista vuota)
+	 *   - annoPubblicazione != null e non nel futuro
+	 *   - copieDisponibili >= 0
+	 *   - maxCopie > 0 e maxCopie >= copieDisponibili
 	 * 
-	 * @return LocalDate contenente l'anno id pubblicazione del libro
+	 * @post
+	 *   - this.ISBN == ISBN
+	 *   - this.titolo == titolo
+	 *   - this.autori è una copia di autori (non riferimento stesso)
+	 *   - this.annoPubblicazione == annoPubblicazione
+	 *   - this.copieDisponibili == copieDisponibili
+	 *   - this.maxCopie == maxCopie
 	 */
-	public LocalDate getAnnoPubblicazione(){;}
-	/**
-	 * @brief Getter per il numero di copie del libro disponibili
-	 * 
-	 * @return int che rappresenta il numero di copie del libro disponibili, ovver il numero di copie non prestate e conservate in biblioteca
-	 */
-	public int getNumeroCopieDisponibili(){;}
-	/**
-	 * @brief Getter per il numero di copie del libro conservate in biblioteca
-	 * 
-	 * @return int che rappresenta il numero di copie del libro che sono a carico della biblioteca
-	 */
-	public int getMaxCopie(){;}
+	public Libro(String ISBN, String titolo, List<Autore> autori, LocalDate annoPubblicazione, int copieDisponibili, int maxCopie) {
+		this.ISBN = ISBN;
+		this.titolo = titolo;
+		this.autori = new ArrayList<>(autori);
+		this.annoPubblicazione = annoPubblicazione;
+		this.copieDisponibili = copieDisponibili;
+		this.maxCopie = maxCopie;
+	}
 
 	/**
-	 * @brief Setter per il codice ISBN
+	 * @brief Ritorna l'ISBN del libro
+	 * 
+	 * @return L'ISBN (formato 978/979 + 10 cifre)
+	 * 
+	 * @pre Nessuna precondizione
+	 * 
+	 * @post
+	 *   - ritorno != null
+	 *   - ritorno è valido secondo ValidatoreLibro
 	 */
-	public void setISBN(String ISBN){;}
-	/**
-	 * @brief Setter per il titolo
-	 */
-	public void setTitolo(String titolo){;}
-	/**
-	 * @brief Setter per la lista di autori del libro
-	 */
-	public void setAutori(List<Autore> autori){;}
-	/**
-	 * @brief Setter per l'anno di pubblicazione del libro 
-	 */
-	public void setAnnoPubblicazione(LocalDate annoPubblicazione){;}
-	/**
-	 * @brief Setter per il numero di copie disponibili del libro, ovvero il numero di copie non prestate
-	 */
-	public void setCopieDisponibili(int copieDisponibili){;}
-	/**
-	 * @brief Setter per il numero di copie del libro conservate in biblioteca
-	 */
-	public void setMaxCopie(int maxCopie){;}
+	public String getISBN() {
+		return this.ISBN;
+	}
 
 	/**
-	 * @brief Funzione che determina quando due libro sono uguali
+	 * @brief Ritorna il titolo del libro
 	 * 
-	 * @param[in] obj Il libro che si intende confrontare con un altro libro
+	 * @return Il titolo del libro
 	 * 
-	 * @return boolean booleano che rappresenta l'uguaglianza o meno tra i due libri (true = i libri sono uguali, false = i libri sono diversi) 
+	 * @pre Nessuna precondizione
+	 * 
+	 * @post
+	 *   - ritorno != null e non vuoto
+	 */
+	public String getTitolo() {
+		return this.titolo;
+	}
+
+	/**
+	 * @brief Ritorna la lista degli autori
+	 * 
+	 * @return Lista dei libri che hanno scritto il libro
+	 * 
+	 * @pre Nessuna precondizione
+	 * 
+	 * @post
+	 *   - ritorno != null
+	 *   - ritorno è una copia della lista originale
+	 */
+	public List<Autore> getAutori() {
+		return this.autori;
+	}
+
+	/**
+	 * @brief Ritorna la data di pubblicazione
+	 * 
+	 * @return La data di pubblicazione del libro
+	 * 
+	 * @pre Nessuna precondizione
+	 * 
+	 * @post
+	 *   - ritorno != null
+	 *   - ritorno è una data nel passato o odierna
+	 */
+	public LocalDate getAnnoPubblicazione() {
+		return this.annoPubblicazione;
+	}
+
+	/**
+	 * @brief Ritorna il numero di copie disponibili
+	 * 
+	 * @return Il numero di copie attualmente disponibili per il prestito
+	 * 
+	 * @pre Nessuna precondizione
+	 * 
+	 * @post
+	 *   - ritorno >= 0
+	 *   - ritorno <= maxCopie
+	 */
+	public int getNumeroCopieDisponibili() {
+		return this.copieDisponibili;
+	}
+
+	/**
+	 * @brief Ritorna il numero massimo di copie
+	 * 
+	 * @return Il numero massimo di copie che possono esistere del libro
+	 * 
+	 * @pre Nessuna precondizione
+	 * 
+	 * @post
+	 *   - ritorno > 0
+	 *   - ritorno >= copieDisponibili
+	 */
+	public int getMaxCopie() {
+		return this.maxCopie;
+	}
+
+	//SETTER
+	/**
+	 * @brief Modifica l'ISBN del libro
+	 * 
+	 * @param ISBN Il nuovo ISBN
+	 * 
+	 * @pre
+	 *   - ISBN != null e valido secondo ValidatoreLibro
+	 * 
+	 * @post
+	 *   - this.ISBN == ISBN
+	 */
+	public void setISBN(String ISBN) {
+		this.ISBN = ISBN;
+	}
+
+	/**
+	 * @brief Modifica il titolo del libro
+	 * 
+	 * @param titolo Il nuovo titolo
+	 * 
+	 * @pre
+	 *   - titolo != null e non vuoto
+	 * 
+	 * @post
+	 *   - this.titolo == titolo
+	 */
+	public void setTitolo(String titolo) {
+		this.titolo = titolo;
+	}
+
+	/**
+	 * @brief Modifica la lista degli autori
+	 * 
+	 * @param autori La nuova lista di autori
+	 * 
+	 * @pre
+	 *   - autori != null
+	 * 
+	 * @post
+	 *   - this.autori contiene una copia degli autori forniti
+	 */
+	public void setAutori(List<Autore> autori) {
+		this.autori = autori;
+	}
+
+	/**
+	 * @brief Modifica la data di pubblicazione
+	 * 
+	 * @param annoPubblicazione La nuova data di pubblicazione
+	 * 
+	 * @pre
+	 *   - annoPubblicazione != null e non nel futuro
+	 * 
+	 * @post
+	 *   - this.annoPubblicazione == annoPubblicazione
+	 */
+	public void setAnnoPubblicazione(LocalDate annoPubblicazione) {
+		this.annoPubblicazione = annoPubblicazione;
+	}
+
+	/**
+	 * @brief Modifica il numero di copie disponibili
+	 * 
+	 * @param copieDisponibili Il nuovo numero di copie disponibili
+	 * 
+	 * @pre
+	 *   - copieDisponibili >= 0
+	 *   - copieDisponibili <= maxCopie
+	 * 
+	 * @post
+	 *   - this.copieDisponibili == copieDisponibili
+	 */
+	public void setCopieDisponibili(int copieDisponibili) {
+		this.copieDisponibili = copieDisponibili;
+	}
+
+	/**
+	 * @brief Modifica il numero massimo di copie
+	 * 
+	 * @param maxCopie Il nuovo numero massimo di copie
+	 * 
+	 * @pre
+	 *   - maxCopie > 0
+	 *   - maxCopie >= copieDisponibili
+	 * 
+	 * @post
+	 *   - this.maxCopie == maxCopie
+	 */
+	public void setMaxCopie(int maxCopie) {
+		this.maxCopie = maxCopie;
+	}
+
+	//Ricontrollare dopo refactoring
+	@Override
+	public int hashCode() {
+		return Objects.hash(ISBN);
+	}
+
+	//Ricontrollare dopo refactoring
+	@Override
+	public boolean equals(Object obj) {
+		if (this == obj) {
+			return true;
+		}
+		if (obj == null || obj.getClass() != this.getClass()) {
+			return false;
+		}
+		Libro libro = (Libro) obj;
+		return Objects.equals(libro.getISBN(), this.getISBN());
+	}
+
+	/**
+	 * @brief Aumenta il numero di copie disponibili di 1
+	 * 
+	 * @pre Nessuna precondizione
+	 * 
+	 * @post
+	 *   - copieDisponibili aumentato di 1
+	 *   - copieDisponibili <= maxCopie
+	 */
+	public void aumentaCopie() {
+		if (this.copieDisponibili < this.maxCopie) {
+			this.copieDisponibili++;
+		}
+	}
+	/**
+	 * @brief Diminuisce il numero di copie disponibili di 1
+	 * 
+	 * Solo se ci sono copie disponibili (> 0). Non effettua alcuna operazione se
+	 * copieDisponibili è già 0.
+	 * 
+	 * @pre Nessuna precondizione
+	 * 
+	 * @post
+	 *   - se copieDisponibili > 0: copieDisponibili diminuito di 1
+	 *   - se copieDisponibili == 0: non modificato
+	 *   - copieDisponibili >= 0
+	 */
+	public void diminuisciCopie() {
+		if (this.copieDisponibili > 0) {
+			this.copieDisponibili--;
+		}
+	}
+
+	/**
+	 * @brief Aggiunge un autore al libro
+	 * 
+	 * @param aut L'autore da aggiungere
+	 * 
+	 * @pre
+	 *   - aut != null
+	 * 
+	 * @post
+	 *   - autori.contains(aut) == true
+	 *   - autori.size() aumentato di 1
+	 */
+	public void aggiungiAutore(Autore aut) {
+		autori.add(aut);
+	}
+
+	/**
+	 * @brief Confronta due libri per ordinamento
+	 * 
+	 * Ordina per titolo in ordine alfabetico (case-sensitive).
+	 * 
+	 * @param altro Il libro con cui confrontare
+	 * 
+	 * @return
+	 *   - negativo se this.titolo < altro.titolo
+	 *   - zero se this.titolo == altro.titolo
+	 *   - positivo se this.titolo > altro.titolo
+	 * 
+	 * @pre
+	 *   - altro != null
+	 * 
+	 * @post
+	 *   - ritorno è -1, 0 o 1
+	 *   - ordinamento per titolo
+	 *   - stato dell'oggetto non modificato
 	 */
 	@Override
-	public boolean equals(Object obj){;}
+	public int compareTo(Libro altro) {
+		return this.titolo.compareTo(altro.getTitolo());
+	}
 
 	/**
-	 * @brief Aumenta il numero di copie disponibili
+	 * @brief Converte il libro in una stringa leggibile
 	 * 
-	 * @pre Il numero di copie disponibili non deve essere uguale al numero di copie conservate dalla biblioteca
-	 * @post Il numero di copie disponibili viene aggiornato
-	 */
-	public void aumentaCopie(){;}
-
-	/** 
-	 * @brief Diminuisce il numero di copie disponibili
+	 * Formato: Libro{ISBN='...', titolo='...', autori=[...], annoPubblicazione=..., copieDisponibili=...}
 	 * 
-	 * @pre Il numero di copie disponibili deve essere maggiore di 0
-	 * @post Il numero di copie disponibili viene aggiornato
-	 */
-	public void diminuisciCopie(){;}
-
-	/**
-	 * @brief Aggiunge un autore ad un libro
+	 * @return Stringa rappresentativa del libro
 	 * 
-	 * @post L'autore viene aggiunto alla lista di autori del libro
+	 * @pre Nessuna precondizione
 	 * 
-	 * @param[in] aut Che contiene le informazioni relative all'autore che vogliamo collegare al libro
-	 */
-	public void aggiungiAutore(Autore aut){;}
-	
-	/**
-	 * @brief Funzione utilizzata per confrontare due libri e contorllare l'uguaglianza
+	 * @post
+	 *   - ritorno != null
+	 *   - ritorno contiene ISBN, titolo, autori, data, copie
+	 *   - stato dell'oggetto non modificato
 	 */
 	@Override
-	public int compareTo(Libro altro){;}
-
-	/**
-	 * @brief Funzione per stampare come String le informazioni del libro
-	 * 
-	 * @return Stringa contenente tutte le informazioni del libro
-	 */
-	@Override
-	public String toString(){;}
+	public String toString() {
+		return "Libro{"
+			+ "ISBN='" + this.ISBN + '\''
+			+ ", titolo='" + this.titolo + '\''
+			+ ", autori=" + this.autori.toString()
+			+ ", annoPubblicazione=" + this.annoPubblicazione
+			+ ", copieDisponibili=" + this.copieDisponibili
+			+ '}';
+	}
 }

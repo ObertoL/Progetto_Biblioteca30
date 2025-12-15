@@ -11,31 +11,30 @@ import javafx.stage.Stage;
 import java.io.IOException;
 
 /**
- * Classe App che contiene gli elementi principali dell'interfaccia
+ * JavaFX App
  */
 public class App extends Application {
 
-    /** Scena condivisa tra le diverse schermate dell'app. */
     private static Scene scene;
 
-    /**
-     * @brief Inizializza e avvia la schermata principale dell'applicazione
-     */
     @Override
-    public void start(Stage stage) throws IOException {;}
+    public void start(Stage stage) throws IOException {
+        scene = new Scene(loadFXML("schermataIniziale"), 640, 480);
+        stage.setScene(scene);
+	stage.setMaximized(true);
+        stage.show();
+    }
 
-    /** 
-     * @brief Cambia la schermata visualizzata mantenendo la stessa Scene 
-     */
-    static void setRoot(String fxml) throws IOException {;}
+    static void setRoot(String fxml) throws IOException {
+        scene.setRoot(loadFXML(fxml));
+    }
 
-    /**
-     * @brief Carica un file FXML e lo convere in componenti JavaFX
-     */
-    private static Parent loadFXML(String fxml) throws IOException {;}
+    private static Parent loadFXML(String fxml) throws IOException {
+        FXMLLoader fxmlLoader = new FXMLLoader(App.class.getResource(fxml + ".fxml"));
+        return fxmlLoader.load();
+    }
 
-    /**
-     * @brief Main dell'applicazione
-     */
-    public static void main(String[] args) {;}
+    public static void main(String[] args) {
+        launch();
+    }
 }

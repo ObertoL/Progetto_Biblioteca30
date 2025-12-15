@@ -5,64 +5,102 @@
 <?import javafx.scene.control.Label?>
 <?import javafx.scene.control.TableColumn?>
 <?import javafx.scene.control.TableView?>
+<?import javafx.scene.control.TextField?>
 <?import javafx.scene.layout.HBox?>
 <?import javafx.scene.layout.VBox?>
+<?import javafx.scene.text.Font?>
 
-<HBox maxHeight="-Infinity" maxWidth="-Infinity" minHeight="-Infinity" minWidth="-Infinity" prefHeight="400.0" prefWidth="600.0" xmlns="http://javafx.com/javafx/25" xmlns:fx="http://javafx.com/fxml/1" fx:controller="com.mycompany.progettogestionebiblioteca.ElencoController">
+<HBox maxHeight="-Infinity" maxWidth="-Infinity" minHeight="-Infinity" minWidth="-Infinity" prefHeight="480.0" prefWidth="640.0" xmlns="http://javafx.com/javafx/25" xmlns:fx="http://javafx.com/fxml/1" fx:controller="com.mycompany.progettogestionebiblioteca.ElencoController">
    <children>
-      <VBox prefHeight="400.0" prefWidth="426.0" HBox.hgrow="ALWAYS">
+      <VBox prefHeight="400.0" prefWidth="471.0" HBox.hgrow="ALWAYS">
          <children>
-            <Label text="Elenco studenti registrati" VBox.vgrow="ALWAYS">
+            <HBox prefHeight="100.0" prefWidth="200.0">
+               <children>
+                  <Label text="Barra di ricerca: " HBox.hgrow="ALWAYS">
+                     <font>
+                        <Font size="18.0" />
+                     </font>
+                  </Label>
+                  <TextField fx:id="barraDiRicerca" HBox.hgrow="ALWAYS" />
+               </children>
+               <padding>
+                  <Insets bottom="20.0" left="20.0" right="20.0" top="30.0" />
+               </padding>
+            </HBox>
+            <Label prefHeight="18.0" prefWidth="247.0" text="Elenco studenti registrati" VBox.vgrow="ALWAYS">
                <VBox.margin>
-                  <Insets bottom="10.0" left="10.0" right="10.0" top="10.0" />
+                  <Insets bottom="10.0" left="20.0" right="10.0" top="20.0" />
                </VBox.margin>
+               <font>
+                  <Font size="18.0" />
+               </font>
             </Label>
-            <TableView fx:id="elencoStudentiTable" maxHeight="1.7976931348623157E308" maxWidth="1.7976931348623157E308" prefHeight="366.0" prefWidth="376.0">
+            <TableView fx:id="elencoStudentiTable" maxHeight="1.7976931348623157E308" maxWidth="1.7976931348623157E308" prefHeight="366.0" prefWidth="376.0" VBox.vgrow="ALWAYS">
                <VBox.margin>
-                  <Insets bottom="20.0" left="20.0" top="20.0" />
+                  <Insets bottom="20.0" left="20.0" top="10.0" />
                </VBox.margin>
                <columnResizePolicy>
                   <TableView fx:constant="CONSTRAINED_RESIZE_POLICY" />
                </columnResizePolicy>
                <columns>
-                  <TableColumn prefWidth="75.0" text="Matricola" />
-                  <TableColumn prefWidth="75.0" text="Nome" />
-                  <TableColumn prefWidth="75.0" text="Cognome" />
-                  <TableColumn prefWidth="75.0" text="E-mail" />
-                  <TableColumn prefWidth="75.0" text="Libri in prestito" />
-                  <TableColumn prefWidth="75.0" text="Column X" />
+                  <TableColumn fx:id="matricolaColumn" prefWidth="75.0" text="Matricola" />
+                  <TableColumn fx:id="cognomeColumn" prefWidth="75.0" text="Cognome" />
+                  <TableColumn fx:id="nomeColumn" prefWidth="75.0" text="Nome" />
+                  <TableColumn fx:id="emailColumn" prefWidth="75.0" text="E-mail" />
                </columns>
             </TableView>
          </children>
       </VBox>
-      <VBox prefHeight="400.0" prefWidth="274.0" HBox.hgrow="ALWAYS">
+      <VBox prefHeight="400.0" prefWidth="274.0" spacing="10.0" HBox.hgrow="ALWAYS">
          <children>
-            <Button fx:id="registraNuovoStudenteBTN" maxHeight="1.0E29" maxWidth="1.0E22" mnemonicParsing="false" prefWidth="267.0" text="Registra nuovo studente" textAlignment="CENTER" VBox.vgrow="ALWAYS">
+            <Button fx:id="registraNuovoStudenteBTN" maxHeight="100.0" maxWidth="1.7976931348623157E308" mnemonicParsing="false" onAction="#handleRegistraNuovoStudente" prefWidth="267.0" text="Registra nuovo studente" textAlignment="CENTER" VBox.vgrow="ALWAYS">
+               <VBox.margin>
+                  <Insets bottom="20.0" left="20.0" right="20.0" top="20.0" />
+               </VBox.margin>
+               <font>
+                  <Font name="System Bold" size="18.0" />
+               </font></Button>
+            <Button fx:id="modificaDatiBTN" maxHeight="100.0" maxWidth="1.7976931348623157E308" mnemonicParsing="false" onAction="#handleModificaDati" prefWidth="271.0" text="Modifica i dati di uno studente" wrapText="true" VBox.vgrow="ALWAYS">
+               <VBox.margin>
+                  <Insets bottom="20.0" left="20.0" right="20.0" top="20.0" />
+               </VBox.margin>
+               <font>
+                  <Font name="System Bold" size="18.0" />
+               </font></Button>
+            <Button fx:id="eliminaDatiBTN" maxHeight="100.0" maxWidth="1.7976931348623157E308" mnemonicParsing="false" onAction="#handleEliminaDati" prefWidth="274.0" text="Elimina i dati di uno studente" wrapText="true" VBox.vgrow="ALWAYS">
+               <VBox.margin>
+                  <Insets bottom="20.0" left="20.0" right="20.0" top="20.0" />
+               </VBox.margin>
+               <font>
+                  <Font name="System Bold" size="18.0" />
+               </font></Button>
+            <Button fx:id="areaCatalogoBTN" maxHeight="100.0" maxWidth="1.7976931348623157E308" mnemonicParsing="false" onAction="#handleAreaCatalogo" text="Area Catalogo" VBox.vgrow="ALWAYS">
+               <font>
+                  <Font name="System Bold" size="18.0" />
+               </font>
                <VBox.margin>
                   <Insets bottom="20.0" left="20.0" right="20.0" top="20.0" />
                </VBox.margin>
             </Button>
-            <Button fx:id="modificaDatiBTN" maxHeight="1.0E29" maxWidth="1.0E22" mnemonicParsing="false" prefWidth="271.0" text="Modifica i dati di uno studente" VBox.vgrow="ALWAYS">
+            <Button fx:id="areaPrestitiBTN" maxHeight="100.0" maxWidth="1.7976931348623157E308" mnemonicParsing="false" onAction="#handleAreaPrestiti" text="Area Prestiti" VBox.vgrow="ALWAYS">
+               <font>
+                  <Font name="System Bold" size="18.0" />
+               </font>
                <VBox.margin>
                   <Insets bottom="20.0" left="20.0" right="20.0" top="20.0" />
                </VBox.margin>
             </Button>
-            <Button fx:id="eliminaDatiBTN" maxHeight="1.0E29" maxWidth="1.0E22" mnemonicParsing="false" prefWidth="274.0" text="Elimina i dati di uno studente" VBox.vgrow="ALWAYS">
+            <Button fx:id="indietroBTN" maxHeight="100.0" maxWidth="1.7976931348623157E308" mnemonicParsing="false" onAction="#handleIndietroBTN" prefWidth="185.0" text="Schermata Principale" VBox.vgrow="ALWAYS">
                <VBox.margin>
                   <Insets bottom="20.0" left="20.0" right="20.0" top="20.0" />
                </VBox.margin>
-            </Button>
-            <Button fx:id="ricercaStudenteBTN" maxHeight="1.0E29" maxWidth="1.0E22" mnemonicParsing="false" prefWidth="290.0" text="Ricerca studenti" VBox.vgrow="ALWAYS">
-               <VBox.margin>
-                  <Insets bottom="20.0" left="20.0" right="20.0" top="20.0" />
-               </VBox.margin>
-            </Button>
-            <Button fx:id="indietroBTN" maxHeight="1.0E28" maxWidth="1.0E29" mnemonicParsing="false" onAction="#handleIndietroBTN" prefWidth="185.0" text="Schermata principale" VBox.vgrow="ALWAYS">
-               <VBox.margin>
-                  <Insets bottom="20.0" left="20.0" right="20.0" top="20.0" />
-               </VBox.margin>
-            </Button>
+               <font>
+                  <Font name="System Bold" size="18.0" />
+               </font></Button>
          </children>
+         <HBox.margin>
+            <Insets bottom="20.0" left="20.0" right="20.0" top="20.0" />
+         </HBox.margin>
       </VBox>
    </children>
 </HBox>
